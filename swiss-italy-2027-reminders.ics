@@ -19,66 +19,63 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:notify-bro@swiss-italy-2027
 DTSTAMP:20261124T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20261125T200000
-DTEND;TZID=Asia/Hong_Kong:20261125T203000
-SUMMARY:🚨 通知細佬+女朋友 —— 改行瑞士段
-DESCRIPTION:✅ 機票已經格好價(2026/11/24 查):\n去程 6/11(五) 
- 00:25 香港 → 07:30 蘇黎世 —— 國泰執飛,【同我哋同一
- 班機】\n回程 6/16(三) 22:30 蘇黎世 → 6/17(四) 16:35 香港 
- —— 瑞航執飛\n💰 HK$7,339 來回/人(經濟艙連稅,一張單
- 過),兩個人 ≈ HK$14,678。Google 標住比平時平 HK$2,415。\n\n
- 📅 請假 5 日:6/11、6/14、6/15、6/16、6/17(6/12、6/13 係六日
- )。7 日假仲剩 2 日。\n\n🎫 佢哋要自己搞:\n1. 🔴 格林
- 德瓦 3 晚(6/11–6/14)—— 我哋嗰間 Apartment Renata 係整個 
- 6 人公寓,加唔到人,最急\n2. 策馬特多 1 間房(6/14–6/16)
- —— email Hotel Butterfly 問,易搞\n3. ✈️ 機票(上面嗰個
- 組合)\n4. 🎫 Swiss Half Fare Card ×2,3/10 前買,開始日揀 6/11\
- n\n🔴 少女峰唔好俾佢哋自己買 —— 3/12 我哋一單過買
-  8 張,先確保同一個時段。\n\n⚠️ 落單前睇清楚行李額
- (瑞航段同國泰段規則可能唔同)。
+DTSTART;TZID=Asia/Hong_Kong:20261201T200000
+DTEND;TZID=Asia/Hong_Kong:20261201T203000
+SUMMARY:🟡 問細佬 —— 19 號定 21 號到羅馬？
+DESCRIPTION:🔄 細佬唔跟瑞士段喇,改為自己飛羅馬 join 意
+ 大利段,6/26 一齊由米蘭返香港。女朋友唔嚟。\n\n✈️ 
+ 國泰香港→羅馬直飛唔係日日有:\n6/18(五) 冇直飛 / 6/20(
+ 日) 冇直飛\n得 6/19(六) HK$7,117 或 6/21(一) HK$5,687 兩個揀\
+ n\n✅ 重點:兩個方案請嘅假一樣(5 日平日 21–25)。CX 01:0
+ 5 起飛,前一晚去機場,19 號嗰個星期五照返足工。佢冇
+ 星期六日假放,所以 19 號純粹用 HK$1,430 買多兩日佛羅倫
+ 斯,假期成本零。佢有 7 日額度,兩個都用唔晒。\n\n🔴 
+ 死線 2027/2/2 —— 嗰日搶烏菲茲+Accademia,19 號方案要買 7
+  張唔係 6 張,記名唔退唔轉,事後補唔到。最遲 1 月尾要
+ 有答案。\n\n🅰️ 19 號要自己上佛羅倫斯:FCO→Termini(Leo
+ nardo Express 32 分)→Firenze(Frecciarossa 1h35),約 11:30–12:00 到
+ ,趕得切 14:00 烏菲茲。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚨 通知細佬+女朋友 —— 改行瑞士段
+DESCRIPTION:🟡 問細佬 —— 19 號定 21 號到羅馬？
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚨 通知細佬+女朋友 —— 改行瑞士段
+DESCRIPTION:🟡 問細佬 —— 19 號定 21 號到羅馬？
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚨 通知細佬+女朋友 —— 改行瑞士段
+DESCRIPTION:🟡 問細佬 —— 19 號定 21 號到羅馬？
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bro-swiss-hotel@swiss-italy-2027
 DTSTAMP:20261124T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20261201T200000
-DTEND;TZID=Asia/Hong_Kong:20261201T203000
-SUMMARY:🏨 跟進細佬兩個嘅瑞士住宿（格林德瓦＋策馬特
- ）
-DESCRIPTION:🔴 格林德瓦 6/11–6/14（3 晚）—— 我哋嗰間 J
- ungfrau Lodge Apartment Renata 係「整個 6 人公寓」，塞唔落
- 多兩個。佢哋要自己訂。可以先問 Jungfrau Lodge 有冇另
- 一個單位（同一棟最方便）。\n\n🏨 策馬特 6/14–6/16（
- 2 晚）—— 我哋訂咗 Hotel Butterfly 3 間房，直接 email 問
- 加多 1 間。同一間酒店加房通常易搞，但 6 月中係馬特
- 洪峰旺季，唔好等。\n\n⚠️ 瑞士 6 月中住宿一爆就好
- 難補，呢兩樣係成件事最早要落實嘅。
+DTSTART;TZID=Asia/Hong_Kong:20270115T200000
+DTEND;TZID=Asia/Hong_Kong:20270115T203000
+SUMMARY:🏨 細佬加房 —— 羅馬 + 米蘭 (+佛羅倫斯？)
+DESCRIPTION:🟡 等細佬覆咗 19 定 21 號先做,但唔好拖過 2 
+ 月。\n\n兩個方案都要加:\n🔴 羅馬 Genova Hotel 6/21–6/24 (
+ Agoda 2067072921)\n🔴 米蘭 HD8 Hotel Milano 6/24–6/26 (Agoda 69192
+ 2027)\n\n淨係 19 號方案先要:\n🟡 佛羅倫斯 斯卡拉酒店 6
+ /19、6/20 兩晚 (Booking)\n\n✅ 瑞士五間 + 蘇黎世 + 威尼斯
+ 完全唔使郁,維持 6 人 3 間房。\n\n三間都係免費取消,但
+  6 月旺季房會走,覆到就即刻做。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏨 跟進細佬兩個嘅瑞士住宿
+DESCRIPTION:🏨 細佬加房 —— 羅馬 + 米蘭
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏨 跟進細佬兩個嘅瑞士住宿
+DESCRIPTION:🏨 細佬加房 —— 羅馬 + 米蘭
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -216,12 +213,12 @@ DESCRIPTION:6/12(六)。jungfrau.ch —— 出發前【3 個月】開賣,
   來回程嘅訂位【只可以網上做】,售票處淨係賣單程訂
  位\n• 強制訂位費 CHF 10/人(5/1–10/31),【唔打折】\n• 
  兩條路線格一格:Grindelwald Terminal 經 Eiger Express vs 傳統
- 路線 —— 8 個人可以差成 HK$5,300\n\n🔴 今次要買【8 張
- 】—— 連細佬＋女朋友。一單過買，先確保 8 個人同
- 一個時段。\n\n✅ 半價卡 3/10 已經買定（8 張），所以
- 今日落單直接揀到「半價」。\n\n💡 另一招:可以先買 C
- HF 10 座位預留,出發前睇實天氣同高山 webcam 先買正票(
- 見 6/10 嗰個提醒)。
+ 路線 —— 6 個人可以差成 HK$4,000\n\n🔴 買【6 張】——
+  細佬唔跟瑞士段，唔係 8 張。一單過買，先確保同一
+ 個時段。\n\n✅ 半價卡 3/10 已經買定（6 張），所以今
+ 日落單直接揀到「半價」。\n\n💡 另一招:可以先買 CHF 
+ 10 座位預留,出發前睇實天氣同高山 webcam 先買正票(見 6
+ /10 嗰個提醒)。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -345,10 +342,11 @@ DESCRIPTION:6/25（五）。cenacolovinciano.org 每三個月放一次飛
  ，5–8 月嗰季一般係 3 月尾星期二中午 12:00 開賣（2026 
  年就係 3/24 星期二）。\n香港時間 19:00（3 月底歐洲未
  轉夏令時）。\n\n• 網上 lastsupper.shop —— 最多 5 張\n
- • 電話 +39 02 92800360 —— 最多 9 張\n我哋得返 6 個人（
- 細佬兩個唔去意大利）→ 打電話可以一次過買 6 張；
- 網上就要分兩單（5＋1）。\n\n⏰ 提早 15 分鐘開定電腦
- 、login 定、信用卡擺喺手邊。分鐘計就賣曬。
+ • 電話 +39 02 92800360 —— 最多 9 張\n我哋 6 個，細佬可
+ 能 join 變 7 個（19 定 21 號未定）→ 打電話一次過買得
+ 晒（上限 9 張）；網上上限 5 張要分單。\n\n⏰ 提早 15 
+ 分鐘開定電腦、login 定、信用卡擺喺手邊。分鐘計就賣
+ 曬。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -540,36 +538,34 @@ UID:halffare@swiss-italy-2027
 DTSTAMP:20261001T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270310T200000
 DTEND;TZID=Asia/Hong_Kong:20270310T204500
-SUMMARY:🇨🇭 買 Swiss Half Fare Card × 8(少女峰搶飛前兩日)
+SUMMARY:🇨🇭 買 Swiss Half Fare Card × 6(少女峰搶飛前兩日)
 DESCRIPTION:🔴 一定要喺 3/12 少女峰搶飛【之前】買起,先
  至揀得到「半價」。\n\n官方規則係:買折扣票嗰陣唔需
  要已經持有半價卡,旅行當日有效就得。但早買冇任何
  代價(價錢一樣、開始日另外揀),所以唔值得喺搶飛當日
  先賭個結帳系統。\n\n【買咩】Swiss Half Fare Card,CHF 150/人
-  × 8 = CHF 1,200 ≈ HK$11,580\n🔴 今次係 8 張 —— 細佬＋
- 女朋友改咗行瑞士段,佢哋都要。佢哋自己買都得,但要
- 記住開始日同樣揀 2027-06-11。\n【喺邊買】sbb.ch 或 swissr
- ailways.com,PDF／手機票即時收\n🔴【最緊要】有效期一個
- 月,開始日自己揀 —— 要揀 2027-06-11(抵達蘇黎世嗰日),
- 唔好用落單嗰日做開始日,系統預設會揀錯。\n(可提前
- 約 180 日買,即 2026 年 12 月中已經買得,今日買實穩陣。)
- \n\n【點解唔買 STP】已逐程計過:半價卡贏 Swiss Travel Pass
- ,每人慳 HK$759–1,093(8 人慳 HK$6,072–8,747)。STP 貴 CHF 249,
- 但我哋全程點對點車船全票先 CHF 391,補唔返差價;而且
- 少女峰 STP 得 25% 折、半價卡有 50%。\n\n【買完即刻做】
- 3/12 少女峰搶飛(揀半價,8 張),之後 gornergrat.ch 買 6/15 來
- 回 e-ticket(8 張)。\n⚠️ 上車要帶得出半價卡本身,查票
- 會睇。
+  × 6 = CHF 900 ≈ HK$8,685\n✅ 6 張 —— 細佬唔跟瑞士段，
+ 唔係 8 張。\n【喺邊買】sbb.ch 或 swissrailways.com,PDF／手
+ 機票即時收\n🔴【最緊要】有效期一個月,開始日自己
+ 揀 —— 要揀 2027-06-11(抵達蘇黎世嗰日),唔好用落單嗰
+ 日做開始日,系統預設會揀錯。\n(可提前約 180 日買,即 2
+ 026 年 12 月中已經買得,今日買實穩陣。)\n\n【點解唔買 
+ STP】已逐程計過:半價卡贏 Swiss Travel Pass,每人慳 HK$759–
+ 1,093(8 人慳 HK$6,072–8,747)。STP 貴 CHF 249,但我哋全程點對
+ 點車船全票先 CHF 391,補唔返差價;而且少女峰 STP 得 25% 
+ 折、半價卡有 50%。\n\n【買完即刻做】3/12 少女峰搶飛(
+ 揀半價,6 張),之後 gornergrat.ch 買 6/15 來回 e-ticket(6 張)。
+ \n⚠️ 上車要帶得出半價卡本身,查票會睇。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🇨🇭 買瑞士交通證 × 8 張
+DESCRIPTION:🇨🇭 買瑞士交通證 × 6 張
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🇨🇭 買瑞士交通證 × 8 張
+DESCRIPTION:🇨🇭 買瑞士交通證 × 6 張
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -634,24 +630,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:seats-out@swiss-italy-2027
 DTSTAMP:20260910T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20270609T120000
-DTEND;TZID=Asia/Hong_Kong:20270609T123000
-SUMMARY:💺 CX383 揀位 —— 🔴 而家有三個 PNR 要一齊搞
-DESCRIPTION:CX383 6/11(五) 00:25 香港 → 07:30 蘇黎世。出發前 
- 48 小時免費揀位。\n\n🔴 而家【三個 PNR】:我哋兩個 + 
- 細佬一個。三張單一齊搞先至坐得埋。\n\n⚠️ 細佬張
- 單係【瑞航出票、國泰執飛】—— 揀位可能要去國泰
- 網站用 booking reference 做,唔係喺瑞航度。
+DTSTART;TZID=Asia/Hong_Kong:20270610T001500
+DTEND;TZID=Asia/Hong_Kong:20270610T004500
+SUMMARY:💺 CX383 揀位 —— 🔴 00:25 一開就要搶
+DESCRIPTION:🔴 唔係 6 月 9 日! 呢班係【瑞航出票(724)、國
+ 泰執飛】嘅 codeshare —— 國泰官網白紙黑字寫明呢類票
+ 用唔到預先揀位(advance seat reservation),只可以喺網上 check
+ -in 開放嗰刻免費揀。\n\nCX383 6/11(五) 00:25 起飛 → check-i
+ n 開放 = 起飛前 24 小時 = 【6/10(四) 00:25】。\n\n⏰ 設咗 
+ 00:15 提自己,開電腦等。\n⚠️ 兩個 PNR 要同一時間開兩
+ 個窗做,先坐得埋一齊。\n🌐 去國泰網站/App,用 booking re
+ ference + 姓氏。\n🧳 順便睇清楚行李額(瑞航段同國泰段
+ 規則可能唔同)。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:💺 CX383 揀位（出發前 48 小時免費）
+DESCRIPTION:💺 CX383 揀位 —— 00:25 check-in 一開就要搶
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:💺 CX383 揀位（出發前 48 小時免費）
+DESCRIPTION:💺 CX383 揀位 —— 00:25 check-in 一開就要搶
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -760,29 +760,32 @@ END:VEVENT
 BEGIN:VEVENT
 UID:zurich-hotel@swiss-italy-2027
 DTSTAMP:20261124T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20261215T200000
-DTEND;TZID=Asia/Hong_Kong:20261215T204500
-SUMMARY:🏨 訂蘇黎世 6/16 一晚(3 間房,一定要免費取消)
-DESCRIPTION:🔄 6/16 改咗喺蘇黎世過夜 —— Simplon 修路已
- 證實(2027/6/13–7/22 Domodossola–米蘭冇火車)。\n\n📅 6/16(
- 三) 一晚,3 間房,住【中央站 Zürich HB 附近】。\n\n🔴 一
- 定要揀【免費取消】—— 2027 年 4–5 月 RFI 出確認版先
- 落閘。萬一改期、直達車返生,可以甩。\n\n💰 6 月旺季
- ,3 間房預 CHF 700–1,000(約 HK$6,800–9,700)。蘇黎世供應多,
- 唔似格林德瓦咁緊,但都唔好拖。\n\n📍 點解住中央站
- 附近:① 12:58 到就即刻放低喼 ② 舊城、Limmat 河、Bahnhof
- strasse 全部行得到 ③ 細佬兩個 19:00 由中央站搭火車入
- 機場,13 分鐘直達。
+DTSTART;TZID=Asia/Hong_Kong:20261207T200000
+DTEND;TZID=Asia/Hong_Kong:20261207T203000
+SUMMARY:✉️ email 威尼斯新酒店 —— 問有冇𨋢 / 要低層
+ 房
+DESCRIPTION:✅ 蘇黎世已訂:Hotel City Zürich Design & Lifestyle,6/1
+ 6–6/17,3 間房,CHF 785.70,Agoda 2071561120,免費取消到 2027/6/14
+ 。\n\n⚠️ 但威尼斯換咗做 Venice Maggior Consiglio 之後,Book
+ ing 嘅房間設施仍然寫住【僅可走樓梯抵達高樓層】。\n
+ \n原本換酒店就係因為 Ca' Lucrezia 冇𨋢,而細佬而家改咗
+  6/21 先喺羅馬 join —— 唔會嚟威尼斯。即係 6/17 入住
+ 嗰晚,六個人(四位長輩)六個喼要自己搞掂。\n\n要問:\n
+ ① 有冇𨋢?\n② 冇嘅話三間房可唔可以全部安排喺地下
+ /一樓,要書面確認\n③ 有冇 porter / 搬運服務\n④ 唔得就
+ 趁入住前 3 日免費取消,轉有𨋢嘅\n\n📍 好消息:新舊兩
+ 間同一條巷(76 號 vs 73-74 號),離 Santa Lucia 火車站一樣咁
+ 近,一條橋都唔使過。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏨 訂蘇黎世 6/16 一晚(3 間房,一定要免費取消)
+DESCRIPTION:✉️ email 威尼斯新酒店 —— 問有冇𨋢
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏨 訂蘇黎世 6/16 一晚(3 間房,一定要免費取消)
+DESCRIPTION:✉️ email 威尼斯新酒店 —— 問有冇𨋢
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
