@@ -824,4 +824,40 @@ DESCRIPTION:🔴 取消米蘭 HD8 6/16 + 威尼斯第一晚(6月11日前!
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:brienz-rothorn@swiss-italy-2027
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270106T200000
+DTEND;TZID=Asia/Hong_Kong:20270106T203000
+SUMMARY:🚂 決定去唔去 Brienz Rothorn 蒸氣火車(6/13)
+DESCRIPTION:✅ 2027 年時刻表已經出咗,官網 brienz-rothorn-bahn.
+ ch (舊網址 brb.ch 會跳過去)。\n\n【班次】6/5–10/24 行到
+ 山頂 Rothorn Kulm,一日 8 班 —— 我哋 6/13 喺期內。\n布里
+ 恩茨開(上山約 55 分鐘):08:36 / 09:40 / 10:45 / 11:45 / 12:58 / 1
+ 3:58 / 14:58 / 16:36\n山頂落(約 65 分鐘):09:38 / 11:15 / 12:20 / 1
+ 3:28 / 14:28 / 15:28 / 16:28 / 17:40\n⚠️ 07:36 上 / 09:06 落嗰班
+ 淨係 7、8、9 月週六日行,6 月冇。\n\n【價錢】半價卡來
+ 回 CHF 49(全票 98)+ 強制訂位 CHF 8 = 【CHF 57/人】,6 人 CHF 3
+ 42 ≈ HK$3,300。\n\n【🔴 風險】天氣好嗰啲日子經常爆滿
+ ,冇 seat guarantee 可能上唔到車。網上買飛自動包訂位。
+ 買咗唔退唔轉。\nSBB 飛同 RailAway 唔包訂位,開唔到閘機
+ 。\n半價卡唔喺「只買 CHF 8 訂位」嗰張名單,所以我哋
+ 係 49 + 8。\n\n【⏱️ 時間】連上落山要 2.5–3 粒鐘。6/1
+ 3 朝早 First + 下午坐船經 Iseltwald 去布里恩茨,到埗已經
+ 唔早 —— 去嘅話成日次序要重排。\n\n【👵 Carman 姨姨
+ 】唔使行路(火車直上山頂),但海拔 2,244 米,而且蒸氣機
+ 車有煤煙煤灰,呼吸道敏感要諗清楚。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚂 Brienz Rothorn —— 網上書店開賣,決定去唔去
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚂 Brienz Rothorn —— 決定去唔去(6/13)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
