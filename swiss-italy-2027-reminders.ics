@@ -860,4 +860,42 @@ DESCRIPTION:🚂 Brienz Rothorn —— 決定去唔去(6/13)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:dup-hotel-decide@swiss-italy-2027
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270202T200000
+DTEND;TZID=Asia/Hong_Kong:20270202T203000
+SUMMARY:🏨 死線：退其中一張酒店單（6 人 vs 7 人）
+DESCRIPTION:今日 17:00 搶完烏菲茲，即係一定知道細佬去唔
+ 去。而家要埋單決定邊張酒店單留、邊張退。\n\n【點
+ 解今日要做】如果當時同時揸住「6 人 3 房」舊單同「7
+  人 4 房」新單，兩張都免費取消，但唔可以就咁拖。20
+ 26 年 9 月就係因為幾張重複訂單搞到要做全面稽查（里
+ 斯登 ×2、Genova 新舊單、威尼斯懷疑雙重扣錢）。\n\n【
+ 點揀】\n細佬 6/21 到 → 羅馬（6/21–6/24）同米蘭（6/24
+ –6/26）轉 7 人 4 房；佛羅倫斯斯卡拉維持 6 人，唔使
+ 郁。\n細佬唔去 → 全部維持 6 人 3 房，退晒新單。\n\n
+ 【免費取消死線，唔好搞錯】\nHotel Garda（米蘭 7 人 4 
+ 房）：2027-06-21\nVolturno Apartments（羅馬 7 人 4 房）：2027-
+ 06-20\nHotel Genova（羅馬 6 人）：2027-06-18\nHD8 Hotel Milano（
+ 米蘭 6 人）：2027-06-21\nHotel la Scala（佛羅倫斯）：2027-06
+ -15\n\n【退之前 check】\n① 收到書面取消確認 email 先當
+ 完成，screenshot 存低。\n② 新舊單唔好用同一間酒店，
+ 否則酒店當你 double book。\n③ Volturno 落單前一定要問到
+ 「有冇𨋢」嘅書面答覆 —— 四位長輩，威尼斯已經中
+ 過一次。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏨 一個禮拜後要決定退邊張酒店單
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏨 今晚要退其中一張酒店單 —— 搶完烏菲茲
+ 就知細佬去唔去
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
