@@ -898,4 +898,118 @@ DESCRIPTION:🏨 今晚要退其中一張酒店單 —— 搶完烏菲茲
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:ticket-window-0611@swiss-italy-2027
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20261211T200000
+DTEND;TZID=Asia/Hong_Kong:20261211T203000
+SUMMARY:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
+DESCRIPTION:SBB 國內票最早 6 個月前開賣\,今日 6/11 嗰程開
+ 窗。\n格兩樣:普通點對點飛 vs Saver Day Pass。\nSaver Day Pas
+ s 唔綁班次(全日全網\,到翌日05:00)\,平過就買。\n唔好買
+  Supersaver 點對點飛——綁死指定班次\,誤點報銷。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ticket-window-0614@swiss-italy-2027
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20261214T200000
+DTEND;TZID=Asia/Hong_Kong:20261214T203000
+SUMMARY:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
+DESCRIPTION:09:17 開 → 12:14 到\,轉 3 次車(Interlaken Ost / Spiez 
+ / Visp)。\n兩個轉車位各得 5 分鐘\,所以更加唔好買綁班
+ 次嘅 Supersaver。\n格 Saver Day Pass:點對點半價飛 CHF 47\,Day 
+ Pass 平過就買。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ticket-window-0616@swiss-italy-2027
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20261216T200000
+DTEND;TZID=Asia/Hong_Kong:20261216T203000
+SUMMARY:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
+DESCRIPTION:呢程最值得格 Saver Day Pass:點對點半價飛約 CHF 6
+ 8\,\nSaver Day Pass 可以低至 CHF 39\,6 個人分別可達 CHF 174。
+ \n旺季價錢會跳級\,平過先買。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hfc-cancel-decide@swiss-italy-2027
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270608T200000
+DTEND;TZID=Asia/Hong_Kong:20270608T203000
+SUMMARY:🇨🇭 半價卡：決定去唔去（取消死線前兩日）
+DESCRIPTION:半價卡 6 張買咗 Flex Cancellation\,6月10日前可全
+ 額退 USD 1\,008.90\,\n只蝕 USD 23 Flex 費。6月11日零時起一
+ 蚊都冇。\n取消要交請求(確認電郵條連結或 contact form)\
+ ,唔係即時\,所以今日就決定。\n香港支援:STC 尖沙咀 Ocea
+ n Centre +852 3428 8734
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇨🇭 半價卡：決定去唔去（取消死線前兩日
+ ）
+TRIGGER:-P2D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🇨🇭 半價卡：決定去唔去（取消死線前兩日
+ ）
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hfc-cancel-deadline@swiss-italy-2027
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270610T120000
+DTEND;TZID=Asia/Hong_Kong:20270610T123000
+SUMMARY:🔴 死線：半價卡最後免費取消日（今日之內）
+DESCRIPTION:過咗今日\,6 張半價卡 USD 1\,008.90 一蚊都退唔
+ 返。\n如果行程照去就當冇事\,唔使做嘢。\nSTC 香港 +852
+  3428 8734 / asia@stc.ch
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內
+ ）
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內
+ ）
+TRIGGER:-PT6H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內
+ ）
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
