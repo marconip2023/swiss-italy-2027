@@ -904,10 +904,15 @@ DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261211T200000
 DTEND;TZID=Asia/Hong_Kong:20261211T203000
 SUMMARY:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
-DESCRIPTION:SBB 國內票最早 6 個月前開賣\,今日 6/11 嗰程開
- 窗。\n格兩樣:普通點對點飛 vs Saver Day Pass。\nSaver Day Pas
- s 唔綁班次(全日全網\,到翌日05:00)\,平過就買。\n唔好買
-  Supersaver 點對點飛——綁死指定班次\,誤點報銷。
+DESCRIPTION:SBB 國內票最早 6 個月前開賣，今日 6/11 嗰程開
+ 窗。\n🔴 由蘇黎世機場上車，唔好去中央站：08:46 Züri
+ ch Flughafen 月台 4，IC 直達 Interlaken Ost，再轉 R61 → 格林
+ 德瓦 11:40。全程只轉 1 次。\n呢班車兩個鐘先一班（機
+ 場 06:46 / 08:46 / 10:46）。落機 07:30，得 76 分鐘過關取行
+ 李。\n接唔到就坐 09:09（轉 2 次），12:10 到，只遲 30 分
+ 鐘。\n揀二等。機場→Interlaken Ost 嗰程訂位 CHF 5/位 × 6 
+ = CHF 30。\n格 Saver Day Pass vs 點對點半價飛，平過就買。
+ 唔好買 Supersaver。
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
@@ -925,10 +930,16 @@ DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261214T200000
 DTEND;TZID=Asia/Hong_Kong:20261214T203000
 SUMMARY:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
-DESCRIPTION:09:17 開 → 12:14 到\,轉 3 次車(Interlaken Ost / Spiez 
- / Visp)。\n兩個轉車位各得 5 分鐘\,所以更加唔好買綁班
- 次嘅 Supersaver。\n格 Saver Day Pass:點對點半價飛 CHF 47\,Day 
- Pass 平過就買。
+DESCRIPTION:09:17 開 → 12:14 到，轉 3 次車（Interlaken Ost / Spi
+ ez / Visp）。\n💺 揀二等——半價卡唔分等級，等級係
+ 買飛嗰陣先揀。\n🎟️ 訂位 CHF 5/位（頭等二等同價）
+ ：IC 81（Interlaken Ost→Spiez）＋ IC 6（Spiez→Visp）兩段，C
+ HF 5 × 6 人 × 2 程 = CHF 60。R61 同 R41 係區域車，冇得訂
+ 位。\n⚠️ 兩個轉車位各得 5 分鐘，所以唔好買綁班次
+ 嘅 Supersaver。訂位接唔到會作廢，但張飛照用。\n接唔
+ 到：Interlaken Ost 蝕足 1 個鐘（13:14 到）；Visp 只蝕 33 分
+ 鐘（12:47 到）。\n格 Saver Day Pass：點對點半價飛 CHF 47，
+ Day Pass 平過就買。
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
