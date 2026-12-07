@@ -961,9 +961,18 @@ DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261216T200000
 DTEND;TZID=Asia/Hong_Kong:20261216T203000
 SUMMARY:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
-DESCRIPTION:呢程最值得格 Saver Day Pass:點對點半價飛約 CHF 6
- 8\,\nSaver Day Pass 可以低至 CHF 39\,6 個人分別可達 CHF 174。
- \n旺季價錢會跳級\,平過先買。
+DESCRIPTION:R 41 策馬特 09:33（月台 5）→ Visp 10:45（月台 3
+ ）＝ IC 817 10:54（月台 4，隔籬）→ 蘇黎世中央站 12:58
+ （月台 34）。3 個 25 分，只轉一次。\n⏱️ 下一班「只
+ 轉一次」係 11:33（14:58 到），隔兩個鐘，瑞士蓮 14:20 
+ 嗰場會報銷。中間 10:33 轉 2 次，13:58 到。\n💺 揀二等
+ 。訂位：Visp→蘇黎世 IC 817 坐足 2 個鐘，CHF 5 × 6 = CHF 3
+ 0，今日訂定冇風險（由策馬特酒店出發，時間自己控
+ 制）。\n🧳 揀位揀車卡兩頭近門口嗰排，瑞士 IC 大行
+ 李架喺嗰度。R41 係區域車冇得訂位。\n💰 呢程最值得
+ 格 Saver Day Pass：點對點半價飛約 CHF 68，Saver Day Pass 可
+ 以低至 CHF 39，6 個人差額可達 CHF 174。旺季價錢會跳級
+ ，平過先買。\n🔴 唔好買 Supersaver。
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
