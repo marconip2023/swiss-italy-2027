@@ -918,16 +918,23 @@ DESCRIPTION:✅ 2026-12-09 決定:買 6 日 Swiss Travel Pass\,退半價
  卡\,唔好掉轉。淨新錢 ≈ USD 1\,692 ≈ HK$13\,200。\n\n🔴 1
  2/11、12/12、12/13、12/16 四個開窗日全部取消 —— 唔使
  再搶 Saver Day Pass。十二月淨係剩低今日買 STP 同 12/19 買
- 威尼斯飛。\n\n⚠️ STP 唔包嘅嘢(照樣要另外買):少女峰
- (只有 25% 折\,≈CHF 170／人)、First CHF 38、Gornergrat CHF 66、
- Sunnegga CHF 15、Lindt 入場 CHF 17、訂位 CHF 5／單。\n✅ STP 
- 包嘅:6/11–6/16 所有火車、湖船、電車、巴士\,連圖恩湖
- 船、布里恩茨湖船、蘇黎世電車同 165 巴士去 Kilchberg;
- 再附送 Swiss Museum Pass(Spiez 城堡等 500+ 間免費)。\n❌ 6/17
-  蘇黎世→威尼斯唔包(STP 05:00 就到期)。\n\n🛂 護照正
- 本照樣日日要帶(STP 同半價卡一樣規定)。\n📱 STP 入唔
- 到 SBB App —— 買完即刻將 PDF 下載落每個人部電話。\n
- 💳 收 Visa／Mastercard／Amex。
+ 威尼斯飛。\n\n⚠️ STP 唔包嘅嘢(照樣要另外買\, 2026-12-
+ 09 逐個查實官網):少女峰(只有 25% 折\,≈CHF 170／人)、Fir
+ st CHF 40(STP 固定價\,仲平過半價卡 43.20)、Gornergrat CHF 66(5
+ 0%)、Sunnegga CHF 18(50%\, 2027 夏季全票 36)、🔴 Giessbach 纜
+ 車 CHF 14 來回(官方價目表列明 STP not valid\, 要畀現金)、
+ Lindt 入場 CHF 17、訂位 CHF 5／單。\n✅ STP 包嘅:6/11–6/16 
+ 所有火車、湖船、電車、巴士\,連圖恩湖船、布里恩茨
+ 湖船、蘇黎世電車同 165 巴士去 Kilchberg;再附送 Swiss Muse
+ um Pass(500+ 間免費)。行程內免費入場嘅:圖恩城堡 CHF 10(6
+ /12\, 每日 10-17)、Spiez 城堡 CHF 12、奧伯霍芬城堡 CHF 15(
+ 逢一閂)、Matterhorn Museum CHF 12(6/14\, 每日 14-18)、蘇黎世
+ 國家博物館 CHF 18(6/16 週三\, 逢一閂)。🔴 Kunsthaus Zürich
+  官網明寫唔接受 STP\, 唔好去。\n❌ 6/17 蘇黎世→威尼
+ 斯唔包(STP 05:00 就到期)。\n\n🛂 護照正本照樣日日要帶
+ (STP 同半價卡一樣規定)。\n📱 STP 入唔到 SBB App —— 買
+ 完即刻將 PDF 下載落每個人部電話。\n💳 收 Visa／Masterc
+ ard／Amex。
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🇨🇭🔴 買 6 日 Swiss Travel Pass ×6(促銷碼今日
@@ -1050,6 +1057,45 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🎟️ 訂晒三程 SBB 位(6 人 · CHF 90)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:free-museums@swiss-italy-2027
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270609T200000
+DTEND;TZID=Asia/Hong_Kong:20270609T203000
+SUMMARY:🎁 瑞士段行前備忘:免費博物館 ＋ 要畀現金嘅位
+DESCRIPTION:🎫 Swiss Travel Pass 送咗 Swiss Museum Pass —— 以下
+ 全部免費入場\, 出示張 pass 就得:\n• 6/12 圖恩城堡 Schlo
+ ss Thun(原價 CHF 10)—— 4-6 月每日 10:00-17:00\, 閂館前 30 
+ 分鐘停收。碼頭行上去係石級斜路。\n• 6/12 Spiez 城堡(
+ CHF 12)、奧伯霍芬城堡(CHF 15\, 二-日 10:00-17:00\, 逢一閂)\n
+ • 6/14 Matterhorn Museum - Zermatlantis(CHF 12)—— 2027/6/1-9/30 
+ 每日 14:00-18:00\, 村中心教堂廣場地底。室內平路\, 幾乎
+ 唔使行。\n• 6/16 蘇黎世國家博物館 Landesmuseum(CHF 18)—
+ — 中央站後面\, 二-日 10:00-17:00\, 6/16 係週三開。\n• 6/
+ 13 Ballenberg 露天博物館(CHF 32)都係免費\, 但要半日\, 當
+ 日排唔落。\n\n🔴 STP 唔包、要另外畀錢:\n• 6/13 Giessbac
+ h 纜車 CHF 7 單程／CHF 14 來回 —— 官方價目表白紙黑字
+ 寫 not valid(GA、半價卡、Swiss Travel Pass、Eurail 全部唔得)
+ 。六個人來回 CHF 84。瀑布步道本身免費但係上坡。\n•
+  6/16 Kunsthaus Zürich CHF 24 —— 官網 FAQ 明寫 not accepted: Sw
+ iss Travel Pass / Museum Pass。唔好去。\n• 6/16 Lindt Home of Cho
+ colate CHF 17。\n\n📱 山上飛:Gornergrat 上 gornergrat.ch 網上
+ 買最抵做(QR 碼直接過閘)。First 同 Sunnegga 唔綁班次\, 即
+ 場買就得。\n🛂 護照正本日日要帶\, 查飛要同 STP 一齊
+ 出示。STP 係 PDF\, 入唔到 SBB App。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 瑞士段行前備忘:免費博物館 ＋ 要畀現金
+ 嘅位
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 瑞士段行前備忘:免費博物館 ＋ 要畀現金
+ 嘅位
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
