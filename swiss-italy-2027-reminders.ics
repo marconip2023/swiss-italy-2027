@@ -947,11 +947,15 @@ DESCRIPTION:SBB 國內票最早 6 個月前開賣，今日 6/11 嗰程開
  個「Additional offers.」(唔係幫助頁寫嗰個 Additional services
  ) → 揀「Seat reservation only CHF 5.00」→ 撳卡入面「Seat res
  ervation」掣 → 每段車撳「Select seat」出車廂圖(可揀車
- 廂、上下層、座位) → Accept → 付款。\n🔴 揀 2027 年 6 
- 月而家一定搵唔到 —— SBB 會寫「The selected date is outsid
- e the advance booking period」\,成版冇飛。要等今日開窗先做
- 得。\n⚠️ SBB 訂位唔改得唔退得:「not be changed after book
- ing. No exchange or refunds.」
+ 廂、上下層、座位) → Accept → 付款。\n🔴 訂位同車票
+ 唔同期開!2026-12-09 逐日試過:2027-03-10 有「Seat reservation o
+ nly」\,2027-03-12 已經冇 —— 即係 SBB 國內訂位大約【3 
+ 個月】前先開\,唔係 6 個月。所以今日(12 月)買得日票\,
+ 但買唔到位。\n👉 訂位要【2027 年 3 月中】返嚟做:6/11 
+ 約 3 月 11 日開、6/14 約 3 月 14 日、6/16 約 3 月 16 日。3 
+ 月 16 日一次過訂晒三程最方便(啱啱同 3/12 少女峰搶飛
+ 同一個星期)。\n⚠️ SBB 訂位唔改得唔退得:「not be chang
+ ed after booking. No exchange or refunds.」
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
@@ -1011,11 +1015,15 @@ DESCRIPTION:09:17 開 → 12:14 到，轉 3 次車（Interlaken Ost / Spi
  ditional offers.」(唔係幫助頁寫嗰個 Additional services) → 
  揀「Seat reservation only CHF 5.00」→ 撳卡入面「Seat reservati
  on」掣 → 每段車撳「Select seat」出車廂圖(可揀車廂、
- 上下層、座位) → Accept → 付款。\n🔴 揀 2027 年 6 月而
- 家一定搵唔到 —— SBB 會寫「The selected date is outside the 
- advance booking period」\,成版冇飛。要等今日開窗先做得。
- \n⚠️ SBB 訂位唔改得唔退得:「not be changed after booking. N
- o exchange or refunds.」
+ 上下層、座位) → Accept → 付款。\n🔴 訂位同車票唔同
+ 期開!2026-12-09 逐日試過:2027-03-10 有「Seat reservation only」
+ \,2027-03-12 已經冇 —— 即係 SBB 國內訂位大約【3 個月
+ 】前先開\,唔係 6 個月。所以今日(12 月)買得日票\,但買
+ 唔到位。\n👉 訂位要【2027 年 3 月中】返嚟做:6/11 約 3 
+ 月 11 日開、6/14 約 3 月 14 日、6/16 約 3 月 16 日。3 月 16
+  日一次過訂晒三程最方便(啱啱同 3/12 少女峰搶飛同一
+ 個星期)。\n⚠️ SBB 訂位唔改得唔退得:「not be changed aft
+ er booking. No exchange or refunds.」
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
@@ -1078,11 +1086,15 @@ DESCRIPTION:R 41 策馬特 09:33（月台 5）→ Visp 10:45（月台 3
  ional offers.」(唔係幫助頁寫嗰個 Additional services) → 揀
  「Seat reservation only CHF 5.00」→ 撳卡入面「Seat reservation
  」掣 → 每段車撳「Select seat」出車廂圖(可揀車廂、上
- 下層、座位) → Accept → 付款。\n🔴 揀 2027 年 6 月而家
- 一定搵唔到 —— SBB 會寫「The selected date is outside the adv
- ance booking period」\,成版冇飛。要等今日開窗先做得。\n
- ⚠️ SBB 訂位唔改得唔退得:「not be changed after booking. No 
- exchange or refunds.」
+ 下層、座位) → Accept → 付款。\n🔴 訂位同車票唔同期
+ 開!2026-12-09 逐日試過:2027-03-10 有「Seat reservation only」\,2
+ 027-03-12 已經冇 —— 即係 SBB 國內訂位大約【3 個月】
+ 前先開\,唔係 6 個月。所以今日(12 月)買得日票\,但買唔
+ 到位。\n👉 訂位要【2027 年 3 月中】返嚟做:6/11 約 3 月
+  11 日開、6/14 約 3 月 14 日、6/16 約 3 月 16 日。3 月 16 
+ 日一次過訂晒三程最方便(啱啱同 3/12 少女峰搶飛同一
+ 個星期)。\n⚠️ SBB 訂位唔改得唔退得:「not be changed aft
+ er booking. No exchange or refunds.」
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
@@ -1144,6 +1156,40 @@ ACTION:DISPLAY
 DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內
  ）
 TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seat-reservation-window-march@swiss-italy-2027
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270316T200000
+DTEND;TZID=Asia/Hong_Kong:20270316T203000
+SUMMARY:🎟️ 訂晒三程 SBB 位(6 人 · CHF 90)
+DESCRIPTION:SBB 國內訂位大約 3 個月前先開(2026-12-09 實測:20
+ 27-03-10 有\,03-12 冇)\,所以 12 月買日票嗰陣係訂唔到位嘅
+ 。今日三程全部開齊。\n\n🎟️ 三程\,每程 CHF 5／人(一
+ 單包晒成程\,中間轉車都包):\n• 6/11 IC 81 蘇黎世機場 10
+ :46 → Interlaken Ost 12:59 —— CHF 30(6 人)\n• 6/14 IC 81 Interl
+ aken Ost 09:59 ＋ IC 6 Spiez 10:38 —— 【一單】CHF 30(6 人)\n
+ • 6/16 IC 817 Visp 10:54 → 蘇黎世中央站 12:58 —— CHF 30(6 
+ 人)\n合共 CHF 90 ≈ HK$870。\n\n🖱️ sbb.ch 點揀位:時刻表
+ 揀班車 → 「Select tickets」→ 喺「Enter passengers」改做 6 
+ 人 → 捲到成版最底個「Additional offers.」→ 揀「Seat rese
+ rvation only CHF 5.00」→ 撳卡入面「Seat reservation」掣 → 
+ 每段車撳「Select seat」出車廂圖 → Accept → 付款。\n🧳
+  揀車卡兩頭近門口嗰排 —— 瑞士 IC 大行李架喺嗰度\,
+ 六件喼唔使搬過車卡。\n⚠️ SBB 訂位唔改得唔退得:「n
+ ot be changed after booking. No exchange or refunds.」\n🚫 R61(格林
+ 德瓦線)同 R41(策馬特線)係區域車\,根本冇訂位\,唔使搵
+ 。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎟️ 訂晒三程 SBB 位(6 人 · CHF 90)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎟️ 訂晒三程 SBB 位(6 人 · CHF 90)
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
