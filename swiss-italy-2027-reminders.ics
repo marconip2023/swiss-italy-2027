@@ -212,21 +212,25 @@ UID:jungfrau@swiss-italy-2027
 DTSTAMP:20261002T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270312T160000
 DTEND;TZID=Asia/Hong_Kong:20270312T164500
-SUMMARY:🚠 少女峰訂飛開窗(正好 3 個月前)—— 搶朝早時
- 段
+SUMMARY:🚠 少女峰訂飛開窗 —— 搶朝早時段(STP 價\, ≈CH
+ F 170／人)
 DESCRIPTION:6/12(六)。jungfrau.ch —— 出發前【3 個月】開賣,
  今日正好開窗。\n\n⚠️ 要早買嘅原因唔係會賣曬,係【
  搶朝早時段】—— 6 月中山上落晝好易起雲,朝早班次
  能見度最好,而朝早位最先冇。\n\n【落單要點】\n• 🔴
   來回程嘅訂位【只可以網上做】,售票處淨係賣單程訂
  位\n• 強制訂位費 CHF 10/人(5/1–10/31),【唔打折】\n• 
- 兩條路線格一格:Grindelwald Terminal 經 Eiger Express vs 傳統
- 路線 —— 6 個人可以差成 HK$4,000\n\n🔴 買【6 張】——
-  細佬唔跟瑞士段，唔係 8 張。一單過買，先確保同一
- 個時段。\n\n✅ 半價卡 3/10 已經買定（6 張），所以今
- 日落單直接揀到「半價」。\n\n💡 另一招:可以先買 CHF 
- 10 座位預留,出發前睇實天氣同高山 webcam 先買正票(見 6
- /10 嗰個提醒)。
+ 🔴 2026-12-09 改咗價:我哋揸 Swiss Travel Pass,唔係半價卡。
+ 官方計算機實測 Interlaken Ost ⇄ 少女峰來回:半價卡 CHF 1
+ 12.80 vs 【STP CHF 151.20】(STP 山上段只有 25% 折,半價卡有 5
+ 0%)。連 CHF 10 訂位,預【≈ CHF 170/人】,6 人 ≈ CHF 1,020 ≈
+  HK$9,840\n• 兩條路線格一格:Grindelwald Terminal 經 Eiger Expr
+ ess vs 傳統路線 —— 6 個人可以差成 HK$4,000\n\n🔴 買【6
+  張】—— 細佬唔跟瑞士段，唔係 8 張。一單過買，先
+ 確保同一個時段。\n\n🎫 落單時揀【Swiss Travel Pass】做
+ 折扣證(唔係半價卡 —— 半價卡已經喺 2026 年 12 月退
+ 咗)。\n\n💡 另一招:可以先買 CHF 10 座位預留,出發前睇
+ 實天氣同高山 webcam 先買正票(見 6/10 嗰個提醒)。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -542,7 +546,7 @@ UID:halffare@swiss-italy-2027
 DTSTAMP:20261001T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270310T200000
 DTEND;TZID=Asia/Hong_Kong:20270310T204500
-SUMMARY:🇨🇭 買 Swiss Half Fare Card × 6(少女峰搶飛前兩日)
+SUMMARY:⬛ 已作廢:買半價卡(2026-12-09 改咗買 6 日 STP)
 DESCRIPTION:🔴 一定要喺 3/12 少女峰搶飛【之前】買起,先
  至揀得到「半價」。\n\n官方規則係:買折扣票嗰陣唔需
  要已經持有半價卡,旅行當日有效就得。但早買冇任何
@@ -893,216 +897,72 @@ TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ticket-window-0611@swiss-italy-2027
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20261211T200000
-DTEND;TZID=Asia/Hong_Kong:20261211T203000
-SUMMARY:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
-DESCRIPTION:SBB 國內票最早 6 個月前開賣，今日 6/11 嗰程開
- 窗。\n🚆 10:46 Zürich Flughafen 月台 4 = IC 81 直達 Interlaken 
- Ost 12:59（月台 5）= R61 13:04（月台 2B）→ 格林德瓦 13:40
- 。2 個 54 分，只轉 1 次。\n🧘 揀 10:46 唔揀 08:46：落機 
- 07:30 有 3 個 16 分過關攞行李。08:46 得 76 分鐘，太緊。0
- 9:46 早半個鐘但要轉 2 次車，唔抵。\n🔴 由機場上車，
- 唔好入中央站（11:02 嗰班係同一列車）。唔好行經琉森
- （Brünig 線）——另一條路，張飛唔 cover。\n💺 揀二等
- 。訂位：IC 81 坐足 2 個 13 分，CHF 5 × 6 = CHF 30，今日訂
- 定（揀車卡兩頭近門口嗰排，行李架喺嗰度）。R61 冇
- 得訂位。\n格 Saver Day Pass vs 點對點半價飛，平過就買。
- 唔好買 Supersaver。\n🎫 開窗當日就買，唔好等：Saver Day
-  Pass 有配額，賣完跳價。CHF 29 起（半價卡價），登入
- 買 30 分鐘內可免費退，過咗就冇得退。\n🔗 sbb.ch/en/off
- ers/saver-day-pass ｜ 半價卡 Day Pass（CHF 81，可全退）：sbb.
- ch/en/offers/day-pass-for-the-half-fare-travelcard\n\n📅 順手:6/12 
- 嘅窗 12月12日開。Saver Day Pass 更正做 CHF 29 起之後\,已經
- 貼近當日逐程總和(半價卡價約 CHF 35–39.5)\,而且包埋圖
- 恩湖船\,值得格一格。少女峰唔包\,照樣要喺 jungfrau.ch 
- 買(半價卡 50% 照計)。\n🎟️ 買咗 Day Pass 一樣訂得位:Ad
- ditional services ＞ Seat reservation only\,淨買訂位唔使買飛。
- 但 6/12 得 Interlaken Ost ⇄ 圖恩／Spiez 嗰段 IC 訂得\,R61 區
- 域車根本冇訂位。\n\n🇨🇭 一句講晒:五日買 Saver Day Pa
- ss\,6/15 唔買。\n• 6/11 Day Pass ＋ 訂位 IC 81(CHF 30／6 人)\n
- • 6/12 Day Pass ＋ 少女峰 jungfrau.ch(半價卡 CHF 129.6／人)\n
- • 6/13 Day Pass ＋ First 纜車(半價卡 CHF 38／人)\n• 6/14 Day
-  Pass ＋ 訂位 1 單包兩程(CHF 30／6 人)\n• 6/15 咩都唔使
- 買。Gornergrat 來回 CHF 66／人 ＋ Sunnegga CHF 15／人\,即場
- 買\n• 6/16 Day Pass ＋ 訂位 IC 817(CHF 30／6 人)\n\n💰 五張 
- Day Pass = CHF 145–195／人\,對住逐程買 CHF 234／人\,6 人慳 
- HK$2\,300–5\,200。\n🧮 呢兩個數都未計訂位費。訂位 3 
- 單／人(6/11、6/14、6/16 各一單)× CHF 5 = CHF 15／人(6 人 CHF
-  90)\,買唔買 Day Pass 都一樣要畀\,所以慳嗰個差額唔變。
- \n💰 加返落去\,瑞士段火車實數:Day Pass 路線 CHF 160–210
- ／人 vs 逐程 CHF 249／人。\n🚠 山上嗰啲兩邊都一樣要
- 畀:少女峰 129.6 ＋ First 38 ＋ Gornergrat 66 ＋ Sunnegga 15 = CHF
-  248.6／人。瑞士六日全部交通埋單 ≈ CHF 409–459／人 
- ≈ HK$3\,940–4\,430／人。\n🟡 唯一例外:6/12(逐程 ≈CHF 34
- )同 6/13(CHF 31.5)夠平\,開窗當日 Day Pass 貴過呢個數就改
- 逐程買。\n🔴 6/15 千祈唔好買日票 —— Gornergrat 同 Sunn
- egga 都唔喺範圍。\n🔴 瑞士點對點飛綁路線唔綁班次:
- 格林德瓦直去策馬特係【一張飛】包晒所有轉車。\n💳
-  Visa／Mastercard／Amex 全部收。但要「可自助免費退」就
- 一定要用 SwissPass 戶口登入買\,唔好用 guest。\n\n🖱️ sb
- b.ch 點揀位(2026-12-09 實測):時刻表揀班車 → 撳「Select ti
- ckets」→ 喺「Enter passengers」改做 6 人 → 捲到成版最底
- 個「Additional offers.」(唔係幫助頁寫嗰個 Additional services
- ) → 揀「Seat reservation only CHF 5.00」→ 撳卡入面「Seat res
- ervation」掣 → 每段車撳「Select seat」出車廂圖(可揀車
- 廂、上下層、座位) → Accept → 付款。\n🔴 訂位同車票
- 唔同期開!2026-12-09 逐日試過:2027-03-10 有「Seat reservation o
- nly」\,2027-03-12 已經冇 —— 即係 SBB 國內訂位大約【3 
- 個月】前先開\,唔係 6 個月。所以今日(12 月)買得日票\,
- 但買唔到位。\n👉 訂位要【2027 年 3 月中】返嚟做:6/11 
- 約 3 月 11 日開、6/14 約 3 月 14 日、6/16 約 3 月 16 日。3 
- 月 16 日一次過訂晒三程最方便(啱啱同 3/12 少女峰搶飛
- 同一個星期)。\n⚠️ SBB 訂位唔改得唔退得:「not be chang
- ed after booking. No exchange or refunds.」
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
-TRIGGER:-PT2H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ticket-window-0614@swiss-italy-2027
-DTSTAMP:20261207T000000Z
+UID:stp-buy@swiss-italy-2027
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261214T200000
 DTEND;TZID=Asia/Hong_Kong:20261214T203000
-SUMMARY:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
-DESCRIPTION:09:17 開 → 12:14 到，轉 3 次車（Interlaken Ost / Spi
- ez / Visp）。\n💺 揀二等——半價卡唔分等級，等級係
- 買飛嗰陣先揀。\n🎟️ 訂位 CHF 5/位（頭等二等同價）
- ：IC 81（Interlaken Ost→Spiez）＋ IC 6（Spiez→Visp）兩段，C
- HF 5 × 6 人 = CHF 30 —— 2026-12-09 喺 sbb.ch 實測\,一單「格
- 林德瓦→策馬特」CHF 5 已經包晒兩段 IC\,唔使逐程畀。R
- 61 同 R41 係區域車，冇得訂位。\n⚠️ 兩個轉車位各得 
- 5 分鐘，所以唔好買綁班次嘅 Supersaver。訂位接唔到會
- 作廢，但張飛照用。\n接唔到：Interlaken Ost 蝕足 1 個鐘
- （13:14 到）；Visp 只蝕 33 分鐘（12:47 到）。\n格 Saver Day
-  Pass：點對點半價飛 CHF 47，Day Pass 平過就買。\n🎫 開
- 窗當日就買，唔好等：Saver Day Pass 有配額，賣完跳價。
- CHF 29 起（半價卡價），登入買 30 分鐘內可免費退，過
- 咗就冇得退。\n🔗 sbb.ch/en/offers/saver-day-pass ｜ 半價卡 D
- ay Pass（CHF 81，可全退）：sbb.ch/en/offers/day-pass-for-the-half
- -fare-travelcard\n\n🇨🇭 一句講晒:五日買 Saver Day Pass\,6/15
-  唔買。\n• 6/11 Day Pass ＋ 訂位 IC 81(CHF 30／6 人)\n• 6/12
-  Day Pass ＋ 少女峰 jungfrau.ch(半價卡 CHF 129.6／人)\n• 6/13
-  Day Pass ＋ First 纜車(半價卡 CHF 38／人)\n• 6/14 Day Pass 
- ＋ 訂位 1 單包兩程(CHF 30／6 人)\n• 6/15 咩都唔使買。Go
- rnergrat 來回 CHF 66／人 ＋ Sunnegga CHF 15／人\,即場買\n• 6
- /16 Day Pass ＋ 訂位 IC 817(CHF 30／6 人)\n\n💰 五張 Day Pass =
-  CHF 145–195／人\,對住逐程買 CHF 234／人\,6 人慳 HK$2\,300
- –5\,200。\n🧮 呢兩個數都未計訂位費。訂位 3 單／人(6
- /11、6/14、6/16 各一單)× CHF 5 = CHF 15／人(6 人 CHF 90)\,買
- 唔買 Day Pass 都一樣要畀\,所以慳嗰個差額唔變。\n💰 
- 加返落去\,瑞士段火車實數:Day Pass 路線 CHF 160–210／人 
- vs 逐程 CHF 249／人。\n🚠 山上嗰啲兩邊都一樣要畀:少
- 女峰 129.6 ＋ First 38 ＋ Gornergrat 66 ＋ Sunnegga 15 = CHF 248.6
- ／人。瑞士六日全部交通埋單 ≈ CHF 409–459／人 ≈ HK$3
- \,940–4\,430／人。\n🟡 唯一例外:6/12(逐程 ≈CHF 34)同 6/1
- 3(CHF 31.5)夠平\,開窗當日 Day Pass 貴過呢個數就改逐程買
- 。\n🔴 6/15 千祈唔好買日票 —— Gornergrat 同 Sunnegga 都
- 唔喺範圍。\n🔴 瑞士點對點飛綁路線唔綁班次:格林德
- 瓦直去策馬特係【一張飛】包晒所有轉車。\n💳 Visa／M
- astercard／Amex 全部收。但要「可自助免費退」就一定要
- 用 SwissPass 戶口登入買\,唔好用 guest。\n\n🖱️ sbb.ch 點
- 揀位(2026-12-09 實測):時刻表揀班車 → 撳「Select tickets」
- → 喺「Enter passengers」改做 6 人 → 捲到成版最底個「Ad
- ditional offers.」(唔係幫助頁寫嗰個 Additional services) → 
- 揀「Seat reservation only CHF 5.00」→ 撳卡入面「Seat reservati
- on」掣 → 每段車撳「Select seat」出車廂圖(可揀車廂、
- 上下層、座位) → Accept → 付款。\n🔴 訂位同車票唔同
- 期開!2026-12-09 逐日試過:2027-03-10 有「Seat reservation only」
- \,2027-03-12 已經冇 —— 即係 SBB 國內訂位大約【3 個月
- 】前先開\,唔係 6 個月。所以今日(12 月)買得日票\,但買
- 唔到位。\n👉 訂位要【2027 年 3 月中】返嚟做:6/11 約 3 
- 月 11 日開、6/14 約 3 月 14 日、6/16 約 3 月 16 日。3 月 16
-  日一次過訂晒三程最方便(啱啱同 3/12 少女峰搶飛同一
- 個星期)。\n⚠️ SBB 訂位唔改得唔退得:「not be changed aft
- er booking. No exchange or refunds.」
+SUMMARY:🇨🇭🔴 買 6 日 Swiss Travel Pass ×6(促銷碼今日到
+ 期)
+DESCRIPTION:✅ 2026-12-09 決定:買 6 日 Swiss Travel Pass\,退半價
+ 卡。揀佢唔係為慳錢(實際每人貴約 HK$500–1\,000)\,係為
+ 四位長輩:一人一張證用足六日、唔使日日派新飛、誤
+ 點改路線零成本、天氣想對調邊日都得。\n\n🔴 促銷碼
+  EARLY27STC 今日到期(官方:bookings between 23.11.2026 and 14.12.20
+ 26)。\n\n🛒 落單參數(swissrailways.com):\n• 6 日(唔係 8 日)
+  —— 有效 2027-06-11 00:00 → 06-17 05:00\n• 二等　• 6 張(
+ 細佬唔跟瑞士段)　• 開始日 2027-06-11\n• 促銷碼 EARLY27
+ STC(−5%)　• 加 Flex Cancellation(上次成張單先 USD 23)\n\n
+ 💰 牌價 CHF 399(二等成人 6 日)。減 5% ≈ USD 446／人\,6 
+ 人 ≈ USD 2\,678 ≈ HK$20\,900。\n🔁 買完即刻退半價卡:全
+ 額退 USD 1\,008.90\,只蝕 Flex 費 USD 23。先買 STP、後退半價
+ 卡\,唔好掉轉。淨新錢 ≈ USD 1\,692 ≈ HK$13\,200。\n\n🔴 1
+ 2/11、12/12、12/13、12/16 四個開窗日全部取消 —— 唔使
+ 再搶 Saver Day Pass。十二月淨係剩低今日買 STP 同 12/19 買
+ 威尼斯飛。\n\n⚠️ STP 唔包嘅嘢(照樣要另外買):少女峰
+ (只有 25% 折\,≈CHF 170／人)、First CHF 38、Gornergrat CHF 66、
+ Sunnegga CHF 15、Lindt 入場 CHF 17、訂位 CHF 5／單。\n✅ STP 
+ 包嘅:6/11–6/16 所有火車、湖船、電車、巴士\,連圖恩湖
+ 船、布里恩茨湖船、蘇黎世電車同 165 巴士去 Kilchberg;
+ 再附送 Swiss Museum Pass(Spiez 城堡等 500+ 間免費)。\n❌ 6/17
+  蘇黎世→威尼斯唔包(STP 05:00 就到期)。\n\n🛂 護照正
+ 本照樣日日要帶(STP 同半價卡一樣規定)。\n📱 STP 入唔
+ 到 SBB App —— 買完即刻將 PDF 下載落每個人部電話。\n
+ 💳 收 Visa／Mastercard／Amex。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
+DESCRIPTION:🇨🇭🔴 買 6 日 Swiss Travel Pass ×6(促銷碼今日
+ 到期)
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
+DESCRIPTION:🇨🇭🔴 買 6 日 Swiss Travel Pass ×6(促銷碼今日
+ 到期)
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ticket-window-0616@swiss-italy-2027
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20261216T200000
-DTEND;TZID=Asia/Hong_Kong:20261216T203000
-SUMMARY:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
-DESCRIPTION:R 41 策馬特 09:33（月台 5）→ Visp 10:45（月台 3
- ）＝ IC 817 10:54（月台 4，隔籬）→ 蘇黎世中央站 12:58
- （月台 34）。3 個 25 分，只轉一次。\n⏱️ 下一班「只
- 轉一次」係 11:33（14:58 到），隔兩個鐘，瑞士蓮 14:20 
- 嗰場會報銷。中間 10:33 轉 2 次，13:58 到。\n💰 三揀一
- （半價卡價）：\n　· Saver Day Pass CHF 39 — 唔綁班次（
- 全日全網），但唔退得\n　· 普通點對點 CHF 68 — 唔綁
- 班次，用之前退得（CHF 10 手續費／單）\n　· Supersaver 
- — 最平但綁死班次兼唔退，唔好買\n🔑 Saver Day Pass 唔
- 綁班次，所以「接唔到車」同普通飛一樣安全。多畀 CH
- F 29（6 人 HK$1\,680）買嘅係「成個行程取消都退到錢」
- 。行程定實就 CHF 39 夠。\n💺 揀二等。訂位：IC 817 坐
- 足 2 個鐘，CHF 5 × 6 = CHF 30，今日訂定冇風險。揀車卡
- 兩頭近門口嗰排（行李架）。R41 冇得訂位。\n🎫 開窗
- 當日就買，唔好等：Saver Day Pass 有配額，賣完跳價。CHF
-  29 起（半價卡價），登入買 30 分鐘內可免費退，過咗
- 就冇得退。\n🔗 sbb.ch/en/offers/saver-day-pass ｜ 半價卡 Day 
- Pass（CHF 81，可全退）：sbb.ch/en/offers/day-pass-for-the-half-fa
- re-travelcard\n\n🇨🇭 一句講晒:五日買 Saver Day Pass\,6/15 
- 唔買。\n• 6/11 Day Pass ＋ 訂位 IC 81(CHF 30／6 人)\n• 6/12 
- Day Pass ＋ 少女峰 jungfrau.ch(半價卡 CHF 129.6／人)\n• 6/13 
- Day Pass ＋ First 纜車(半價卡 CHF 38／人)\n• 6/14 Day Pass ＋
-  訂位 1 單包兩程(CHF 30／6 人)\n• 6/15 咩都唔使買。Gorne
- rgrat 來回 CHF 66／人 ＋ Sunnegga CHF 15／人\,即場買\n• 6/16
-  Day Pass ＋ 訂位 IC 817(CHF 30／6 人)\n\n💰 五張 Day Pass = CH
- F 145–195／人\,對住逐程買 CHF 234／人\,6 人慳 HK$2\,300–5
- \,200。\n🧮 呢兩個數都未計訂位費。訂位 3 單／人(6/11
- 、6/14、6/16 各一單)× CHF 5 = CHF 15／人(6 人 CHF 90)\,買唔
- 買 Day Pass 都一樣要畀\,所以慳嗰個差額唔變。\n💰 加
- 返落去\,瑞士段火車實數:Day Pass 路線 CHF 160–210／人 vs 
- 逐程 CHF 249／人。\n🚠 山上嗰啲兩邊都一樣要畀:少女
- 峰 129.6 ＋ First 38 ＋ Gornergrat 66 ＋ Sunnegga 15 = CHF 248.6／
- 人。瑞士六日全部交通埋單 ≈ CHF 409–459／人 ≈ HK$3\,9
- 40–4\,430／人。\n🟡 唯一例外:6/12(逐程 ≈CHF 34)同 6/13(C
- HF 31.5)夠平\,開窗當日 Day Pass 貴過呢個數就改逐程買。\
- n🔴 6/15 千祈唔好買日票 —— Gornergrat 同 Sunnegga 都唔
- 喺範圍。\n🔴 瑞士點對點飛綁路線唔綁班次:格林德瓦
- 直去策馬特係【一張飛】包晒所有轉車。\n💳 Visa／Mast
- ercard／Amex 全部收。但要「可自助免費退」就一定要用 
- SwissPass 戶口登入買\,唔好用 guest。\n\n🖱️ sbb.ch 點揀
- 位(2026-12-09 實測):時刻表揀班車 → 撳「Select tickets」→
-  喺「Enter passengers」改做 6 人 → 捲到成版最底個「Addit
- ional offers.」(唔係幫助頁寫嗰個 Additional services) → 揀
- 「Seat reservation only CHF 5.00」→ 撳卡入面「Seat reservation
- 」掣 → 每段車撳「Select seat」出車廂圖(可揀車廂、上
- 下層、座位) → Accept → 付款。\n🔴 訂位同車票唔同期
- 開!2026-12-09 逐日試過:2027-03-10 有「Seat reservation only」\,2
- 027-03-12 已經冇 —— 即係 SBB 國內訂位大約【3 個月】
- 前先開\,唔係 6 個月。所以今日(12 月)買得日票\,但買唔
- 到位。\n👉 訂位要【2027 年 3 月中】返嚟做:6/11 約 3 月
-  11 日開、6/14 約 3 月 14 日、6/16 約 3 月 16 日。3 月 16 
- 日一次過訂晒三程最方便(啱啱同 3/12 少女峰搶飛同一
- 個星期)。\n⚠️ SBB 訂位唔改得唔退得:「not be changed aft
- er booking. No exchange or refunds.」
+UID:hfc-refund@swiss-italy-2027
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20261215T200000
+DTEND;TZID=Asia/Hong_Kong:20261215T203000
+SUMMARY:🔁 退 6 張半價卡(買完 STP 之後)
+DESCRIPTION:買咗 6 日 STP 之後\,呢 6 張半價卡就冇用\,即刻
+ 退。\n\n💰 買咗 Flex:全額退 USD 1\,008.90\,只蝕 Flex 費 USD 
+ 23(≈HK$179)。\n⚠️ 唔好等到 2027 年 6 月死線 —— 而家
+ 做\,一做咗就唔使記住。\n\n👉 做法:喺 swissrailways.com 
+ 確認電郵條連結\,或者 contact form 交取消請求。唔係即
+ 時\,由 Switzerland Travel Centre 人手處理。\n🇭🇰 香港支
+ 援:Switzerland Travel Centre Ltd\, RM1123 Ocean Centre\, 5 Canton Road\
+ , 尖沙咀。☎️ +852 3428 8734 ／ asia@stc.ch
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
+DESCRIPTION:🔁 退 6 張半價卡(買完 STP 之後)
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
+DESCRIPTION:🔁 退 6 張半價卡(買完 STP 之後)
 TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
@@ -1111,7 +971,7 @@ UID:hfc-cancel-decide@swiss-italy-2027
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270608T200000
 DTEND;TZID=Asia/Hong_Kong:20270608T203000
-SUMMARY:🇨🇭 半價卡：決定去唔去（取消死線前兩日）
+SUMMARY:⬛ 應該用唔着:半價卡取消決定日(12 月已經退咗)
 DESCRIPTION:半價卡 6 張買咗 Flex Cancellation\,6月10日前可全
  額退 USD 1\,008.90\,\n只蝕 USD 23 Flex 費。6月11日零時起一
  蚊都冇。\n取消要交請求(確認電郵條連結或 contact form)\
@@ -1135,7 +995,8 @@ UID:hfc-cancel-deadline@swiss-italy-2027
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270610T120000
 DTEND;TZID=Asia/Hong_Kong:20270610T123000
-SUMMARY:🔴 死線：半價卡最後免費取消日（今日之內）
+SUMMARY:⬛ 後備死線:半價卡最後免費取消日(正常 12 月已
+ 退)
 DESCRIPTION:過咗今日\,6 張半價卡 USD 1\,008.90 一蚊都退唔返
  。\n如果行程照去就當冇事\,唔使做嘢。\nSTC 香港 +852 34
  28 8734 / asia@stc.ch
