@@ -924,24 +924,34 @@ DESCRIPTION:SBB 國內票最早 6 個月前開賣，今日 6/11 嗰程開
  ss\,6/15 唔買。\n• 6/11 Day Pass ＋ 訂位 IC 81(CHF 30／6 人)\n
  • 6/12 Day Pass ＋ 少女峰 jungfrau.ch(半價卡 CHF 129.6／人)\n
  • 6/13 Day Pass ＋ First 纜車(半價卡 CHF 38／人)\n• 6/14 Day
-  Pass ＋ 訂位 2 程(CHF 60／6 人)\n• 6/15 咩都唔使買。Gorne
- rgrat 來回 CHF 66／人 ＋ Sunnegga CHF 15／人\,即場買\n• 6/16
-  Day Pass ＋ 訂位 IC 817(CHF 30／6 人)\n\n💰 五張 Day Pass = CH
- F 145–195／人\,對住逐程買 CHF 234／人\,6 人慳 HK$2\,300–5
- \,200。\n🧮 呢兩個數都未計訂位費。訂位一共 4 個位／
- 人(6/11 一程、6/14 兩程、6/16 一程)× CHF 5 = CHF 20／人(6 
- 人 CHF 120)\,買唔買 Day Pass 都一樣要畀\,所以慳嗰個差額
- 唔變。\n💰 加返落去\,瑞士段火車實數:Day Pass 路線 CHF 
- 165–215／人 vs 逐程 CHF 254／人。\n🚠 山上嗰啲兩邊都
- 一樣要畀:少女峰 129.6 ＋ First 38 ＋ Gornergrat 66 ＋ Sunnegga
-  15 = CHF 248.6／人。瑞士六日全部交通埋單 ≈ CHF 414–464
- ／人 ≈ HK$4\,000–4\,480／人。\n🟡 唯一例外:6/12(逐程 
- ≈CHF 34)同 6/13(CHF 31.5)夠平\,開窗當日 Day Pass 貴過呢個
- 數就改逐程買。\n🔴 6/15 千祈唔好買日票 —— Gornergrat
-  同 Sunnegga 都唔喺範圍。\n🔴 瑞士點對點飛綁路線唔綁
- 班次:格林德瓦直去策馬特係【一張飛】包晒所有轉車
- 。\n💳 Visa／Mastercard／Amex 全部收。但要「可自助免費
- 退」就一定要用 SwissPass 戶口登入買\,唔好用 guest。
+  Pass ＋ 訂位 1 單包兩程(CHF 30／6 人)\n• 6/15 咩都唔使
+ 買。Gornergrat 來回 CHF 66／人 ＋ Sunnegga CHF 15／人\,即場
+ 買\n• 6/16 Day Pass ＋ 訂位 IC 817(CHF 30／6 人)\n\n💰 五張 
+ Day Pass = CHF 145–195／人\,對住逐程買 CHF 234／人\,6 人慳 
+ HK$2\,300–5\,200。\n🧮 呢兩個數都未計訂位費。訂位 3 
+ 單／人(6/11、6/14、6/16 各一單)× CHF 5 = CHF 15／人(6 人 CHF
+  90)\,買唔買 Day Pass 都一樣要畀\,所以慳嗰個差額唔變。
+ \n💰 加返落去\,瑞士段火車實數:Day Pass 路線 CHF 160–210
+ ／人 vs 逐程 CHF 249／人。\n🚠 山上嗰啲兩邊都一樣要
+ 畀:少女峰 129.6 ＋ First 38 ＋ Gornergrat 66 ＋ Sunnegga 15 = CHF
+  248.6／人。瑞士六日全部交通埋單 ≈ CHF 409–459／人 
+ ≈ HK$3\,940–4\,430／人。\n🟡 唯一例外:6/12(逐程 ≈CHF 34
+ )同 6/13(CHF 31.5)夠平\,開窗當日 Day Pass 貴過呢個數就改
+ 逐程買。\n🔴 6/15 千祈唔好買日票 —— Gornergrat 同 Sunn
+ egga 都唔喺範圍。\n🔴 瑞士點對點飛綁路線唔綁班次:
+ 格林德瓦直去策馬特係【一張飛】包晒所有轉車。\n💳
+  Visa／Mastercard／Amex 全部收。但要「可自助免費退」就
+ 一定要用 SwissPass 戶口登入買\,唔好用 guest。\n\n🖱️ sb
+ b.ch 點揀位(2026-12-09 實測):時刻表揀班車 → 撳「Select ti
+ ckets」→ 喺「Enter passengers」改做 6 人 → 捲到成版最底
+ 個「Additional offers.」(唔係幫助頁寫嗰個 Additional services
+ ) → 揀「Seat reservation only CHF 5.00」→ 撳卡入面「Seat res
+ ervation」掣 → 每段車撳「Select seat」出車廂圖(可揀車
+ 廂、上下層、座位) → Accept → 付款。\n🔴 揀 2027 年 6 
+ 月而家一定搵唔到 —— SBB 會寫「The selected date is outsid
+ e the advance booking period」\,成版冇飛。要等今日開窗先做
+ 得。\n⚠️ SBB 訂位唔改得唔退得:「not be changed after book
+ ing. No exchange or refunds.」
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/11 蘇黎世→格林德瓦（6人）
@@ -963,38 +973,49 @@ DESCRIPTION:09:17 開 → 12:14 到，轉 3 次車（Interlaken Ost / Spi
  ez / Visp）。\n💺 揀二等——半價卡唔分等級，等級係
  買飛嗰陣先揀。\n🎟️ 訂位 CHF 5/位（頭等二等同價）
  ：IC 81（Interlaken Ost→Spiez）＋ IC 6（Spiez→Visp）兩段，C
- HF 5 × 6 人 × 2 程 = CHF 60。R61 同 R41 係區域車，冇得訂
- 位。\n⚠️ 兩個轉車位各得 5 分鐘，所以唔好買綁班次
- 嘅 Supersaver。訂位接唔到會作廢，但張飛照用。\n接唔
- 到：Interlaken Ost 蝕足 1 個鐘（13:14 到）；Visp 只蝕 33 分
- 鐘（12:47 到）。\n格 Saver Day Pass：點對點半價飛 CHF 47，
- Day Pass 平過就買。\n🎫 開窗當日就買，唔好等：Saver Da
- y Pass 有配額，賣完跳價。CHF 29 起（半價卡價），登入
- 買 30 分鐘內可免費退，過咗就冇得退。\n🔗 sbb.ch/en/off
- ers/saver-day-pass ｜ 半價卡 Day Pass（CHF 81，可全退）：sbb.
- ch/en/offers/day-pass-for-the-half-fare-travelcard\n\n🇨🇭 一句講
- 晒:五日買 Saver Day Pass\,6/15 唔買。\n• 6/11 Day Pass ＋ 訂
- 位 IC 81(CHF 30／6 人)\n• 6/12 Day Pass ＋ 少女峰 jungfrau.ch(
- 半價卡 CHF 129.6／人)\n• 6/13 Day Pass ＋ First 纜車(半價卡
-  CHF 38／人)\n• 6/14 Day Pass ＋ 訂位 2 程(CHF 60／6 人)\n• 
- 6/15 咩都唔使買。Gornergrat 來回 CHF 66／人 ＋ Sunnegga CHF 1
- 5／人\,即場買\n• 6/16 Day Pass ＋ 訂位 IC 817(CHF 30／6 人)\
- n\n💰 五張 Day Pass = CHF 145–195／人\,對住逐程買 CHF 234
- ／人\,6 人慳 HK$2\,300–5\,200。\n🧮 呢兩個數都未計訂位
- 費。訂位一共 4 個位／人(6/11 一程、6/14 兩程、6/16 一
- 程)× CHF 5 = CHF 20／人(6 人 CHF 120)\,買唔買 Day Pass 都一樣
- 要畀\,所以慳嗰個差額唔變。\n💰 加返落去\,瑞士段火
- 車實數:Day Pass 路線 CHF 165–215／人 vs 逐程 CHF 254／人。
- \n🚠 山上嗰啲兩邊都一樣要畀:少女峰 129.6 ＋ First 38 
- ＋ Gornergrat 66 ＋ Sunnegga 15 = CHF 248.6／人。瑞士六日全部
- 交通埋單 ≈ CHF 414–464／人 ≈ HK$4\,000–4\,480／人。\n
- 🟡 唯一例外:6/12(逐程 ≈CHF 34)同 6/13(CHF 31.5)夠平\,開窗
- 當日 Day Pass 貴過呢個數就改逐程買。\n🔴 6/15 千祈唔
- 好買日票 —— Gornergrat 同 Sunnegga 都唔喺範圍。\n🔴 瑞
- 士點對點飛綁路線唔綁班次:格林德瓦直去策馬特係【
- 一張飛】包晒所有轉車。\n💳 Visa／Mastercard／Amex 全部
- 收。但要「可自助免費退」就一定要用 SwissPass 戶口登
- 入買\,唔好用 guest。
+ HF 5 × 6 人 = CHF 30 —— 2026-12-09 喺 sbb.ch 實測\,一單「格
+ 林德瓦→策馬特」CHF 5 已經包晒兩段 IC\,唔使逐程畀。R
+ 61 同 R41 係區域車，冇得訂位。\n⚠️ 兩個轉車位各得 
+ 5 分鐘，所以唔好買綁班次嘅 Supersaver。訂位接唔到會
+ 作廢，但張飛照用。\n接唔到：Interlaken Ost 蝕足 1 個鐘
+ （13:14 到）；Visp 只蝕 33 分鐘（12:47 到）。\n格 Saver Day
+  Pass：點對點半價飛 CHF 47，Day Pass 平過就買。\n🎫 開
+ 窗當日就買，唔好等：Saver Day Pass 有配額，賣完跳價。
+ CHF 29 起（半價卡價），登入買 30 分鐘內可免費退，過
+ 咗就冇得退。\n🔗 sbb.ch/en/offers/saver-day-pass ｜ 半價卡 D
+ ay Pass（CHF 81，可全退）：sbb.ch/en/offers/day-pass-for-the-half
+ -fare-travelcard\n\n🇨🇭 一句講晒:五日買 Saver Day Pass\,6/15
+  唔買。\n• 6/11 Day Pass ＋ 訂位 IC 81(CHF 30／6 人)\n• 6/12
+  Day Pass ＋ 少女峰 jungfrau.ch(半價卡 CHF 129.6／人)\n• 6/13
+  Day Pass ＋ First 纜車(半價卡 CHF 38／人)\n• 6/14 Day Pass 
+ ＋ 訂位 1 單包兩程(CHF 30／6 人)\n• 6/15 咩都唔使買。Go
+ rnergrat 來回 CHF 66／人 ＋ Sunnegga CHF 15／人\,即場買\n• 6
+ /16 Day Pass ＋ 訂位 IC 817(CHF 30／6 人)\n\n💰 五張 Day Pass =
+  CHF 145–195／人\,對住逐程買 CHF 234／人\,6 人慳 HK$2\,300
+ –5\,200。\n🧮 呢兩個數都未計訂位費。訂位 3 單／人(6
+ /11、6/14、6/16 各一單)× CHF 5 = CHF 15／人(6 人 CHF 90)\,買
+ 唔買 Day Pass 都一樣要畀\,所以慳嗰個差額唔變。\n💰 
+ 加返落去\,瑞士段火車實數:Day Pass 路線 CHF 160–210／人 
+ vs 逐程 CHF 249／人。\n🚠 山上嗰啲兩邊都一樣要畀:少
+ 女峰 129.6 ＋ First 38 ＋ Gornergrat 66 ＋ Sunnegga 15 = CHF 248.6
+ ／人。瑞士六日全部交通埋單 ≈ CHF 409–459／人 ≈ HK$3
+ \,940–4\,430／人。\n🟡 唯一例外:6/12(逐程 ≈CHF 34)同 6/1
+ 3(CHF 31.5)夠平\,開窗當日 Day Pass 貴過呢個數就改逐程買
+ 。\n🔴 6/15 千祈唔好買日票 —— Gornergrat 同 Sunnegga 都
+ 唔喺範圍。\n🔴 瑞士點對點飛綁路線唔綁班次:格林德
+ 瓦直去策馬特係【一張飛】包晒所有轉車。\n💳 Visa／M
+ astercard／Amex 全部收。但要「可自助免費退」就一定要
+ 用 SwissPass 戶口登入買\,唔好用 guest。\n\n🖱️ sbb.ch 點
+ 揀位(2026-12-09 實測):時刻表揀班車 → 撳「Select tickets」
+ → 喺「Enter passengers」改做 6 人 → 捲到成版最底個「Ad
+ ditional offers.」(唔係幫助頁寫嗰個 Additional services) → 
+ 揀「Seat reservation only CHF 5.00」→ 撳卡入面「Seat reservati
+ on」掣 → 每段車撳「Select seat」出車廂圖(可揀車廂、
+ 上下層、座位) → Accept → 付款。\n🔴 揀 2027 年 6 月而
+ 家一定搵唔到 —— SBB 會寫「The selected date is outside the 
+ advance booking period」\,成版冇飛。要等今日開窗先做得。
+ \n⚠️ SBB 訂位唔改得唔退得:「not be changed after booking. N
+ o exchange or refunds.」
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/14 格林德瓦→策馬特（6人）
@@ -1034,24 +1055,34 @@ DESCRIPTION:R 41 策馬特 09:33（月台 5）→ Visp 10:45（月台 3
  唔買。\n• 6/11 Day Pass ＋ 訂位 IC 81(CHF 30／6 人)\n• 6/12 
  Day Pass ＋ 少女峰 jungfrau.ch(半價卡 CHF 129.6／人)\n• 6/13 
  Day Pass ＋ First 纜車(半價卡 CHF 38／人)\n• 6/14 Day Pass ＋
-  訂位 2 程(CHF 60／6 人)\n• 6/15 咩都唔使買。Gornergrat 來
- 回 CHF 66／人 ＋ Sunnegga CHF 15／人\,即場買\n• 6/16 Day Pass
-  ＋ 訂位 IC 817(CHF 30／6 人)\n\n💰 五張 Day Pass = CHF 145–1
- 95／人\,對住逐程買 CHF 234／人\,6 人慳 HK$2\,300–5\,200。\
- n🧮 呢兩個數都未計訂位費。訂位一共 4 個位／人(6/11 
- 一程、6/14 兩程、6/16 一程)× CHF 5 = CHF 20／人(6 人 CHF 120
- )\,買唔買 Day Pass 都一樣要畀\,所以慳嗰個差額唔變。\n
- 💰 加返落去\,瑞士段火車實數:Day Pass 路線 CHF 165–215
- ／人 vs 逐程 CHF 254／人。\n🚠 山上嗰啲兩邊都一樣要
- 畀:少女峰 129.6 ＋ First 38 ＋ Gornergrat 66 ＋ Sunnegga 15 = CHF
-  248.6／人。瑞士六日全部交通埋單 ≈ CHF 414–464／人 
- ≈ HK$4\,000–4\,480／人。\n🟡 唯一例外:6/12(逐程 ≈CHF 34
- )同 6/13(CHF 31.5)夠平\,開窗當日 Day Pass 貴過呢個數就改
- 逐程買。\n🔴 6/15 千祈唔好買日票 —— Gornergrat 同 Sunn
- egga 都唔喺範圍。\n🔴 瑞士點對點飛綁路線唔綁班次:
- 格林德瓦直去策馬特係【一張飛】包晒所有轉車。\n💳
-  Visa／Mastercard／Amex 全部收。但要「可自助免費退」就
- 一定要用 SwissPass 戶口登入買\,唔好用 guest。
+  訂位 1 單包兩程(CHF 30／6 人)\n• 6/15 咩都唔使買。Gorne
+ rgrat 來回 CHF 66／人 ＋ Sunnegga CHF 15／人\,即場買\n• 6/16
+  Day Pass ＋ 訂位 IC 817(CHF 30／6 人)\n\n💰 五張 Day Pass = CH
+ F 145–195／人\,對住逐程買 CHF 234／人\,6 人慳 HK$2\,300–5
+ \,200。\n🧮 呢兩個數都未計訂位費。訂位 3 單／人(6/11
+ 、6/14、6/16 各一單)× CHF 5 = CHF 15／人(6 人 CHF 90)\,買唔
+ 買 Day Pass 都一樣要畀\,所以慳嗰個差額唔變。\n💰 加
+ 返落去\,瑞士段火車實數:Day Pass 路線 CHF 160–210／人 vs 
+ 逐程 CHF 249／人。\n🚠 山上嗰啲兩邊都一樣要畀:少女
+ 峰 129.6 ＋ First 38 ＋ Gornergrat 66 ＋ Sunnegga 15 = CHF 248.6／
+ 人。瑞士六日全部交通埋單 ≈ CHF 409–459／人 ≈ HK$3\,9
+ 40–4\,430／人。\n🟡 唯一例外:6/12(逐程 ≈CHF 34)同 6/13(C
+ HF 31.5)夠平\,開窗當日 Day Pass 貴過呢個數就改逐程買。\
+ n🔴 6/15 千祈唔好買日票 —— Gornergrat 同 Sunnegga 都唔
+ 喺範圍。\n🔴 瑞士點對點飛綁路線唔綁班次:格林德瓦
+ 直去策馬特係【一張飛】包晒所有轉車。\n💳 Visa／Mast
+ ercard／Amex 全部收。但要「可自助免費退」就一定要用 
+ SwissPass 戶口登入買\,唔好用 guest。\n\n🖱️ sbb.ch 點揀
+ 位(2026-12-09 實測):時刻表揀班車 → 撳「Select tickets」→
+  喺「Enter passengers」改做 6 人 → 捲到成版最底個「Addit
+ ional offers.」(唔係幫助頁寫嗰個 Additional services) → 揀
+ 「Seat reservation only CHF 5.00」→ 撳卡入面「Seat reservation
+ 」掣 → 每段車撳「Select seat」出車廂圖(可揀車廂、上
+ 下層、座位) → Accept → 付款。\n🔴 揀 2027 年 6 月而家
+ 一定搵唔到 —— SBB 會寫「The selected date is outside the adv
+ ance booking period」\,成版冇飛。要等今日開窗先做得。\n
+ ⚠️ SBB 訂位唔改得唔退得:「not be changed after booking. No 
+ exchange or refunds.」
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🚆 開窗：買 6/16 策馬特→蘇黎世（6人）
