@@ -38,61 +38,63 @@ UID:notify-bro@swiss-italy-2027
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261201T200000
 DTEND;TZID=Asia/Hong_Kong:20261201T203000
-SUMMARY:🟡 問細佬 —— 19 號定 21 號到羅馬？
-DESCRIPTION:🔄 細佬唔跟瑞士段喇,改為自己飛羅馬 join 意
- 大利段,6/26 一齊由米蘭返香港。女朋友唔嚟。\n\n✈️ 
- 國泰香港→羅馬直飛唔係日日有:\n6/18(五) 冇直飛 / 6/20(
- 日) 冇直飛\n得 6/19(六) HK$7,117 或 6/21(一) HK$5,687 兩個揀\
- n\n✅ 重點:兩個方案請嘅假一樣(5 日平日 21–25)。CX 01:0
- 5 起飛,前一晚去機場,19 號嗰個星期五照返足工。佢冇
- 星期六日假放,所以 19 號純粹用 HK$1,430 買多兩日佛羅倫
- 斯,假期成本零。佢有 7 日額度,兩個都用唔晒。\n\n🔴 
- 死線 2027/2/2 —— 嗰日搶烏菲茲+Accademia,19 號方案要買 7
-  張唔係 6 張,記名唔退唔轉,事後補唔到。最遲 1 月尾要
- 有答案。\n\n🅰️ 19 號要自己上佛羅倫斯:FCO→Termini(Leo
- nardo Express 32 分)→Firenze(Frecciarossa 1h35),約 11:30–12:00 到
- ,趕得切 14:00 烏菲茲。
+SUMMARY:✅ 已解決:細佬請咗 6/19–6/26(記錄)
+DESCRIPTION:2026-12-12:細佬確定請咗 6/19–6/26,搭 6/19 直航到
+ 羅馬\n同日羅馬同佛羅倫斯對調咗
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🟡 問細佬 —— 19 號定 21 號到羅馬？
+DESCRIPTION:2026-12-12:細佬確定請咗 6/19–6/26,搭 6/19 直航到
+ 羅馬\n同日羅馬同佛羅倫斯對調咗
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🟡 問細佬 —— 19 號定 21 號到羅馬？
+DESCRIPTION:2026-12-12:細佬確定請咗 6/19–6/26,搭 6/19 直航到
+ 羅馬\n同日羅馬同佛羅倫斯對調咗
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🟡 問細佬 —— 19 號定 21 號到羅馬？
+DESCRIPTION:2026-12-12:細佬確定請咗 6/19–6/26,搭 6/19 直航到
+ 羅馬\n同日羅馬同佛羅倫斯對調咗
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bro-swiss-hotel@swiss-italy-2027
 DTSTAMP:20261124T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20270115T200000
+DTSTART;TZID=Asia/Hong_Kong:20261220T200000
 DTEND;TZID=Asia/Hong_Kong:20270115T203000
-SUMMARY:🏨 細佬加房 —— 羅馬 + 米蘭 (+佛羅倫斯？)
-DESCRIPTION:🟡 等細佬覆咗 19 定 21 號先做,但唔好拖過 2 
- 月。\n\n兩個方案都要加:\n🔴 羅馬 Genova Hotel 6/21–6/24 (
- Agoda 2067072921)\n🔴 米蘭 HD8 Hotel Milano 6/24–6/26 (Agoda 69192
- 2027)\n\n淨係 19 號方案先要:\n🟡 佛羅倫斯 斯卡拉酒店 6
- /19、6/20 兩晚 (Booking)\n\n✅ 瑞士五間 + 蘇黎世 + 威尼斯
- 完全唔使郁,維持 6 人 3 間房。\n\n三間都係免費取消,但
-  6 月旺季房會走,覆到就即刻做。
+SUMMARY:🏨🔴 三間意大利酒店重訂 —— 日期對調 + 加到
+  7 人
+DESCRIPTION:🔴 唔單止加人,連日期都要郁:\n\n1. 羅馬 Hotel G
+ enova(Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   細佬加 6/
+ 19、6/20 兩晚\n\n2. 佛羅倫斯 Hotel la Scala\n   6/18–6/21 → 6
+ /21–6/24\n   三晚都係 7 人\n\n3. 米蘭 HD8(Agoda 691922027)\n   
+ 日期不變 6/24–6/26,兩晚加人\n\n✅ 瑞士五間 + 蘇黎世 + 
+ 威尼斯唔使郁\n💡 7 人開 4 房好過有人連續三晚瞓梳化
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏨 細佬加房 —— 羅馬 + 米蘭
+DESCRIPTION:🔴 唔單止加人,連日期都要郁:\n\n1. 羅馬 Hotel G
+ enova(Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   細佬加 6/
+ 19、6/20 兩晚\n\n2. 佛羅倫斯 Hotel la Scala\n   6/18–6/21 → 6
+ /21–6/24\n   三晚都係 7 人\n\n3. 米蘭 HD8(Agoda 691922027)\n   
+ 日期不變 6/24–6/26,兩晚加人\n\n✅ 瑞士五間 + 蘇黎世 + 
+ 威尼斯唔使郁\n💡 7 人開 4 房好過有人連續三晚瞓梳化
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏨 細佬加房 —— 羅馬 + 米蘭
+DESCRIPTION:🔴 唔單止加人,連日期都要郁:\n\n1. 羅馬 Hotel G
+ enova(Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   細佬加 6/
+ 19、6/20 兩晚\n\n2. 佛羅倫斯 Hotel la Scala\n   6/18–6/21 → 6
+ /21–6/24\n   三晚都係 7 人\n\n3. 米蘭 HD8(Agoda 691922027)\n   
+ 日期不變 6/24–6/26,兩晚加人\n\n✅ 瑞士五間 + 蘇黎世 + 
+ 威尼斯唔使郁\n💡 7 人開 4 房好過有人連續三晚瞓梳化
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -164,35 +166,40 @@ UID:uffizi@swiss-italy-2027
 DTSTAMP:20260910T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270202T170000
 DTEND;TZID=Asia/Hong_Kong:20270202T180000
-SUMMARY:🎨 Uffizi + 走廊 + Accademia 開賣 —— 🔴 三樣要同
- 一日(6/19)
-DESCRIPTION:🔴 改咗:【烏菲茲 + 瓦薩里走廊 同 Accademia 而
- 家要訂同一日 —— 6月19日(六)】\n\n朝早 Accademia 睇大
- 衛像,14:00 入烏菲茲,16:00 瓦薩里走廊(最後一團 16:35 離
- 場)。\n\n原因:6/18 要留返威尼斯朝早做總督宮同聖馬可,
- 14:00 先開車去佛羅倫斯,16:00 到 —— 趕唔切 14:00 嘅烏
- 菲茲。\n\n⚠️ 官方係【逐批放飛】,唔係一次過放晒全
- 年。搶唔到要再 check。\n\n🎟️ 走廊唔可以單買,必須
- 連烏菲茲(預訂約 €47、即場 €43)。記名、唔退唔轉。\
- n\n📍 官網 uffizi.it
+SUMMARY:🎨 Uffizi + 走廊 + Accademia 開賣 —— 🔴 7 張\, 同
+ 一日(6/22)
+DESCRIPTION:🔴 2026-12-12 對調之後搬咗去 6/22(週二)\n兩間都
+ 係星期一閂\, 6/23 要去比薩 → 綁死 6/22\n\n🔴 要買 7 張
+ (細佬 6/19 喺羅馬加入)\n🔴 瓦薩里走廊記名、唔退唔轉
+  → 今日之前要攞到細佬護照姓名\n\n朝早 Accademia + 14:00
+  Uffizi + 16:00 走廊\n走廊最後一團 16:35 離場
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🎨 Uffizi + 瓦薩里走廊 + Accademia 開賣（全年一
- 次過放）
+DESCRIPTION:🔴 2026-12-12 對調之後搬咗去 6/22(週二)\n兩間都
+ 係星期一閂\, 6/23 要去比薩 → 綁死 6/22\n\n🔴 要買 7 張
+ (細佬 6/19 喺羅馬加入)\n🔴 瓦薩里走廊記名、唔退唔轉
+  → 今日之前要攞到細佬護照姓名\n\n朝早 Accademia + 14:00
+  Uffizi + 16:00 走廊\n走廊最後一團 16:35 離場
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🎨 Uffizi + 瓦薩里走廊 + Accademia 開賣（全年一
- 次過放）
+DESCRIPTION:🔴 2026-12-12 對調之後搬咗去 6/22(週二)\n兩間都
+ 係星期一閂\, 6/23 要去比薩 → 綁死 6/22\n\n🔴 要買 7 張
+ (細佬 6/19 喺羅馬加入)\n🔴 瓦薩里走廊記名、唔退唔轉
+  → 今日之前要攞到細佬護照姓名\n\n朝早 Accademia + 14:00
+  Uffizi + 16:00 走廊\n走廊最後一團 16:35 離場
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🎨 Uffizi + 瓦薩里走廊 + Accademia 開賣（全年一
- 次過放）
+DESCRIPTION:🔴 2026-12-12 對調之後搬咗去 6/22(週二)\n兩間都
+ 係星期一閂\, 6/23 要去比薩 → 綁死 6/22\n\n🔴 要買 7 張
+ (細佬 6/19 喺羅馬加入)\n🔴 瓦薩里走廊記名、唔退唔轉
+  → 今日之前要攞到細佬護照姓名\n\n朝早 Accademia + 14:00
+  Uffizi + 16:00 走廊\n走廊最後一團 16:35 離場
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -201,68 +208,81 @@ UID:trains-watch@swiss-italy-2027
 DTSTAMP:20260910T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270201T090000
 DTEND;TZID=Asia/Hong_Kong:20270201T093000
-SUMMARY:🚆 開始每兩星期 check 意大利火車（有時刻表換
- 季陷阱）
-DESCRIPTION:⚠️ 2027-06-12 係歐洲時刻表換季日（6 月第二
- 個星期六）。我哋 4 程意大利火車（6/16、6/18、6/21、6/2
- 4）全部喺換季之後。\n\n換季之後嘅日子，訂票窗口可
- 能由正常 90–120 日縮到最短 30 日。所以 2 月見唔到 6 
- 月中之後嘅班次係正常，唔係網站壞。\n\n做法：2 月起
- 每兩星期 check trenitalia.com 一次，一開就訂。
+SUMMARY:🚆 開始每兩星期 check 意大利火車(對調後新路線)
+DESCRIPTION:🔁 2026-12-12 對調後要訂嘅係:\n· 威尼斯 → 羅
+ 馬 (6/18, 3h45, 6 張)\n· 羅馬 → 佛羅倫斯 (6/21, 1h30, 7 張)\
+ n· 佛羅倫斯 → 米蘭 (6/24, 1h50, 7 張)\n\n⚠️ 2027年6月12
+ 日係歐洲時刻表換季日,窗口可能縮到 30 日
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚆 開始每兩星期 check 意大利火車（有時刻表
- 換季陷阱）
+DESCRIPTION:🔁 2026-12-12 對調後要訂嘅係:\n· 威尼斯 → 羅
+ 馬 (6/18, 3h45, 6 張)\n· 羅馬 → 佛羅倫斯 (6/21, 1h30, 7 張)\
+ n· 佛羅倫斯 → 米蘭 (6/24, 1h50, 7 張)\n\n⚠️ 2027年6月12
+ 日係歐洲時刻表換季日,窗口可能縮到 30 日
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚆 開始每兩星期 check 意大利火車（有時刻表
- 換季陷阱）
+DESCRIPTION:🔁 2026-12-12 對調後要訂嘅係:\n· 威尼斯 → 羅
+ 馬 (6/18, 3h45, 6 張)\n· 羅馬 → 佛羅倫斯 (6/21, 1h30, 7 張)\
+ n· 佛羅倫斯 → 米蘭 (6/24, 1h50, 7 張)\n\n⚠️ 2027年6月12
+ 日係歐洲時刻表換季日,窗口可能縮到 30 日
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:jungfrau@swiss-italy-2027
 DTSTAMP:20261002T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20270312T160000
+DTSTART;TZID=Asia/Hong_Kong:20261214T200000
 DTEND;TZID=Asia/Hong_Kong:20270312T164500
-SUMMARY:🚠 少女峰訂飛開窗 —— 搶朝早時段(STP 價\, ≈CH
- F 170／人)
-DESCRIPTION:6/12(六)。jungfrau.ch —— 出發前【3 個月】開賣,
- 今日正好開窗。\n\n⚠️ 要早買嘅原因唔係會賣曬,係【
- 搶朝早時段】—— 6 月中山上落晝好易起雲,朝早班次
- 能見度最好,而朝早位最先冇。\n\n【落單要點】\n• 🔴
-  來回程嘅訂位【只可以網上做】,售票處淨係賣單程訂
- 位\n• 強制訂位費 CHF 10/人(5/1–10/31),【唔打折】\n• 
- 🔴 2026-12-09 改咗價:我哋揸 Swiss Travel Pass,唔係半價卡。
- 官方計算機實測 Interlaken Ost ⇄ 少女峰來回:半價卡 CHF 1
- 12.80 vs 【STP CHF 151.20】(STP 山上段只有 25% 折,半價卡有 5
- 0%)。連 CHF 10 訂位,預【≈ CHF 170/人】,6 人 ≈ CHF 1,020 ≈
-  HK$9,840\n• 兩條路線格一格:Grindelwald Terminal 經 Eiger Expr
- ess vs 傳統路線 —— 6 個人可以差成 HK$4,000\n\n🔴 買【6
-  張】—— 細佬唔跟瑞士段，唔係 8 張。一單過買，先
- 確保同一個時段。\n\n🎫 落單時揀【Swiss Travel Pass】做
- 折扣證(唔係半價卡 —— 半價卡已經喺 2026 年 12 月退
- 咗)。\n\n💡 另一招:可以先買 CHF 10 座位預留,出發前睇
- 實天氣同高山 webcam 先買正票(見 6/10 嗰個提醒)。
+SUMMARY:🚠🔴 少女峰開賣 —— 180 日窗口今日開(唔係 3 
+ 月!)
+DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
+ 當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
+  Grindelwald(唔好揀 Terminal)\n· 班次 07:46 或 08:16\n· 回程
+ 「Plan individual itinerary」→ via Lauterbrunnen\n· 折扣證 Swiss
+  Travel Pass\n· 6 張\n\n💰 CHF 196／人(車飛 186 + 訂位 10)\n6 
+ 人 CHF 1,176 ≈ HK$11,350\n\n✅ 買咗仲可以前一日 23:59 前免
+ 費全額退 → 一開就買,零代價\n🔴 今日同時係 STP 促銷
+ 碼死線
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚠 少女峰訂飛開窗
+DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
+ 當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
+  Grindelwald(唔好揀 Terminal)\n· 班次 07:46 或 08:16\n· 回程
+ 「Plan individual itinerary」→ via Lauterbrunnen\n· 折扣證 Swiss
+  Travel Pass\n· 6 張\n\n💰 CHF 196／人(車飛 186 + 訂位 10)\n6 
+ 人 CHF 1,176 ≈ HK$11,350\n\n✅ 買咗仲可以前一日 23:59 前免
+ 費全額退 → 一開就買,零代價\n🔴 今日同時係 STP 促銷
+ 碼死線
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚠 少女峰訂飛開窗
+DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
+ 當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
+  Grindelwald(唔好揀 Terminal)\n· 班次 07:46 或 08:16\n· 回程
+ 「Plan individual itinerary」→ via Lauterbrunnen\n· 折扣證 Swiss
+  Travel Pass\n· 6 張\n\n💰 CHF 196／人(車飛 186 + 訂位 10)\n6 
+ 人 CHF 1,176 ≈ HK$11,350\n\n✅ 買咗仲可以前一日 23:59 前免
+ 費全額退 → 一開就買,零代價\n🔴 今日同時係 STP 促銷
+ 碼死線
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🚠 少女峰訂飛開窗
+DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
+ 當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
+  Grindelwald(唔好揀 Terminal)\n· 班次 07:46 或 08:16\n· 回程
+ 「Plan individual itinerary」→ via Lauterbrunnen\n· 折扣證 Swiss
+  Travel Pass\n· 6 張\n\n💰 CHF 196／人(車飛 186 + 訂位 10)\n6 
+ 人 CHF 1,176 ≈ HK$11,350\n\n✅ 買咗仲可以前一日 23:59 前免
+ 費全額退 → 一開就買,零代價\n🔴 今日同時係 STP 促銷
+ 碼死線
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -297,9 +317,11 @@ UID:duomo-fi@swiss-italy-2027
 DTSTAMP:20260910T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270320T160000
 DTEND;TZID=Asia/Hong_Kong:20270320T163000
-SUMMARY:⛪ 佛羅倫斯 Duomo —— 買 Ghiberti Pass €15（唔使搶
- ）
-DESCRIPTION:6/20（日）15:00。duomo.firenze.it
+SUMMARY:⛪ 佛羅倫斯 Duomo —— Ghiberti Pass €15 × 7(改 6/23)
+DESCRIPTION:🔴 舊版擺咗 6/20 星期日係錯\n官網:Sundays & reli
+ gious celebrations: closed\, due to worship\n大殿週日唔對外開放
+ \n\n✅ 對調之後落 6/23 週三\, 10:15–15:45\n⚠️ 訂之前再
+  check:洗禮堂穹頂馬賽克 2026 年修復中
 ✅ 已決定唔爬圓頂、唔上喬托鐘樓（頂層全部鐵絲網，
  影唔到相，414 級白爬）。
 所以呢個唔再係搶飛項目 —— **只有圓頂攀登需要固定
@@ -317,42 +339,47 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⛪ 佛羅倫斯 Duomo —— 買 Ghiberti Pass €15（唔
- 使搶）
+DESCRIPTION:🔴 舊版擺咗 6/20 星期日係錯\n官網:Sundays & reli
+ gious celebrations: closed\, due to worship\n大殿週日唔對外開放
+ \n\n✅ 對調之後落 6/23 週三\, 10:15–15:45\n⚠️ 訂之前再
+  check:洗禮堂穹頂馬賽克 2026 年修復中
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⛪ 佛羅倫斯 Duomo —— 買 Ghiberti Pass €15（唔
- 使搶）
+DESCRIPTION:🔴 舊版擺咗 6/20 星期日係錯\n官網:Sundays & reli
+ gious celebrations: closed\, due to worship\n大殿週日唔對外開放
+ \n\n✅ 對調之後落 6/23 週三\, 10:15–15:45\n⚠️ 訂之前再
+  check:洗禮堂穹頂馬賽克 2026 年修復中
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pisa@swiss-italy-2027
 DTSTAMP:20260910T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20270322T150000
+DTSTART;TZID=Asia/Hong_Kong:20270325T150000
 DTEND;TZID=Asia/Hong_Kong:20270322T153000
-SUMMARY:🗼 比薩斜塔爬塔開賣（正好 90 日前）
-DESCRIPTION:opapisa.it/en/tickets/buy —— 只此一家官方價 €20
- （塔+主教座堂）。\n⚠️ 6–8 月週末嘅早上時段，90 
- 日窗口一開 48 小時內就會賣曬。6/20 係星期日，一定要
- 即日搶。\n其他網站全部係二手加價。
+SUMMARY:🗼 比薩斜塔爬塔開賣 —— 改咗 6/23 週三\, 7 張
+DESCRIPTION:90 日前開窗(6/23 倒數 90 日 = 3/25)\nopapisa.it,€20,
+ 7 張\n\n✅ 由星期日變咗星期三,平日時段鬆過週末
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🗼 比薩斜塔爬塔開賣（正好 90 日前）
+DESCRIPTION:90 日前開窗(6/23 倒數 90 日 = 3/25)\nopapisa.it,€20,
+ 7 張\n\n✅ 由星期日變咗星期三,平日時段鬆過週末
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🗼 比薩斜塔爬塔開賣（正好 90 日前）
+DESCRIPTION:90 日前開窗(6/23 倒數 90 日 = 3/25)\nopapisa.it,€20,
+ 7 張\n\n✅ 由星期日變咗星期三,平日時段鬆過週末
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🗼 比薩斜塔爬塔開賣（正好 90 日前）
+DESCRIPTION:90 日前開窗(6/23 倒數 90 日 = 3/25)\nopapisa.it,€20,
+ 7 張\n\n✅ 由星期日變咗星期三,平日時段鬆過週末
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -478,32 +505,42 @@ END:VEVENT
 BEGIN:VEVENT
 UID:vatican@swiss-italy-2027
 DTSTAMP:20260910T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20270424T060000
+DTSTART;TZID=Asia/Hong_Kong:20270420T060000
 DTEND;TZID=Asia/Hong_Kong:20270424T070000
-SUMMARY:⛪ 梵蒂岡博物館開賣（正好 60 日前，歐洲午夜放
- ）
-DESCRIPTION:6/23（三）。museivaticani.va —— 官方 60 日前午
- 夜（中歐時間）放飛，即係香港時間今朝 06:00。\n半個
- 鐘一個時段。訂早上時段，落晝好熱好逼。\n6 人一齊
- 訂。
+SUMMARY:⛪🔴 梵蒂岡開賣 —— 改咗 6/19 週六 14:00 場\, 7 
+ 張
+DESCRIPTION:60 日前歐洲午夜放飛(6/19 倒數 60 日 = 4/20)\n\n
+ 🔴 6/19 係唯一揀得嘅日子:\n· 官網 Closures: Sunday → 6/20
+  閂門\n· 6/21 我哋離開羅馬\n\n訂 14:00 場 → 細佬 07:35 
+ 落機可以瞓返個朝早\n跟 Percorso Breve 短路線\n\n✅ 對調
+ 順便避開咗週三教宗公開接見
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⛪ 梵蒂岡博物館開賣（正好 60 日前，歐洲午
- 夜放）
+DESCRIPTION:60 日前歐洲午夜放飛(6/19 倒數 60 日 = 4/20)\n\n
+ 🔴 6/19 係唯一揀得嘅日子:\n· 官網 Closures: Sunday → 6/20
+  閂門\n· 6/21 我哋離開羅馬\n\n訂 14:00 場 → 細佬 07:35 
+ 落機可以瞓返個朝早\n跟 Percorso Breve 短路線\n\n✅ 對調
+ 順便避開咗週三教宗公開接見
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⛪ 梵蒂岡博物館開賣（正好 60 日前，歐洲午
- 夜放）
+DESCRIPTION:60 日前歐洲午夜放飛(6/19 倒數 60 日 = 4/20)\n\n
+ 🔴 6/19 係唯一揀得嘅日子:\n· 官網 Closures: Sunday → 6/20
+  閂門\n· 6/21 我哋離開羅馬\n\n訂 14:00 場 → 細佬 07:35 
+ 落機可以瞓返個朝早\n跟 Percorso Breve 短路線\n\n✅ 對調
+ 順便避開咗週三教宗公開接見
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⛪ 梵蒂岡博物館開賣（正好 60 日前，歐洲午
- 夜放）
+DESCRIPTION:60 日前歐洲午夜放飛(6/19 倒數 60 日 = 4/20)\n\n
+ 🔴 6/19 係唯一揀得嘅日子:\n· 官網 Closures: Sunday → 6/20
+  閂門\n· 6/21 我哋離開羅馬\n\n訂 14:00 場 → 細佬 07:35 
+ 落機可以瞓返個朝早\n跟 Percorso Breve 短路線\n\n✅ 對調
+ 順便避開咗週三教宗公開接見
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -597,36 +634,34 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rome-tickets@swiss-italy-2027
 DTSTAMP:20260910T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20270523T150000
+DTSTART;TZID=Asia/Hong_Kong:20270521T150000
 DTEND;TZID=Asia/Hong_Kong:20270523T160000
-SUMMARY:🏛️ 鬥獸場開賣（30 日前，唔係 60 日！）＋ 萬
- 神殿
-DESCRIPTION:6/22（二）鬥獸場。⚠️ 官方售票 2024/4 已由 Co
- opCulture 轉做 **ticketing.colosseo.it**。\n30 日前放飛，羅馬
- 朝早放 = 香港下晝。訂早上時段（下晝冇遮陰，曬到暈
- ）。連 Roman Forum + Palatine Hill 嗰款。\n\n⚠️ 順手訂萬
- 神殿（Pantheon）—— 而家**強制預約**，€7，portale.musei
- italiani.it。\n🔴 萬神殿 19:00 閂、18:30 最後入場 —— 原
- 本行程寫「黃昏去萬神殿」係入唔到嘅，要改訂 17:00–
- 18:00 時段，或者當淨係喺外面睇。
+SUMMARY:🏛️ 鬥獸場開賣(30 日前)＋ 萬神殿 —— 改咗 6/2
+ 0\, 7 張
+DESCRIPTION:6/20 倒數 30 日 = 5/21\nticketing.colosseo.it,訂早上時
+ 段\n\n✅ 6/20 星期日照開,而且唔係每月第一個週日(免費
+ 日)\n⚠️ 萬神殿強制預約 €7,19:00 閂、18:30 最後入場
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏛️ 鬥獸場開賣（30 日前，唔係 60 日！）＋ 
- 萬神殿
+DESCRIPTION:6/20 倒數 30 日 = 5/21\nticketing.colosseo.it,訂早上時
+ 段\n\n✅ 6/20 星期日照開,而且唔係每月第一個週日(免費
+ 日)\n⚠️ 萬神殿強制預約 €7,19:00 閂、18:30 最後入場
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏛️ 鬥獸場開賣（30 日前，唔係 60 日！）＋ 
- 萬神殿
+DESCRIPTION:6/20 倒數 30 日 = 5/21\nticketing.colosseo.it,訂早上時
+ 段\n\n✅ 6/20 星期日照開,而且唔係每月第一個週日(免費
+ 日)\n⚠️ 萬神殿強制預約 €7,19:00 閂、18:30 最後入場
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏛️ 鬥獸場開賣（30 日前，唔係 60 日！）＋ 
- 萬神殿
+DESCRIPTION:6/20 倒數 30 日 = 5/21\nticketing.colosseo.it,訂早上時
+ 段\n\n✅ 6/20 星期日照開,而且唔係每月第一個週日(免費
+ 日)\n⚠️ 萬神殿強制預約 €7,19:00 閂、18:30 最後入場
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -895,36 +930,21 @@ UID:dup-hotel-decide@swiss-italy-2027
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270202T200000
 DTEND;TZID=Asia/Hong_Kong:20270202T203000
-SUMMARY:🏨 死線：退其中一張酒店單（6 人 vs 7 人）
-DESCRIPTION:今日 17:00 搶完烏菲茲，即係一定知道細佬去唔
- 去。而家要埋單決定邊張酒店單留、邊張退。\n\n【點
- 解今日要做】如果當時同時揸住「6 人 3 房」舊單同「7
-  人 4 房」新單，兩張都免費取消，但唔可以就咁拖。20
- 26 年 9 月就係因為幾張重複訂單搞到要做全面稽查（里
- 斯登 ×2、Genova 新舊單、威尼斯懷疑雙重扣錢）。\n\n【
- 點揀】\n細佬 6/21 到 → 羅馬（6/21–6/24）同米蘭（6/24
- –6/26）轉 7 人 4 房；佛羅倫斯斯卡拉維持 6 人，唔使
- 郁。\n細佬唔去 → 全部維持 6 人 3 房，退晒新單。\n\n
- 【免費取消死線，唔好搞錯】\nHotel Garda（米蘭 7 人 4 
- 房）：2027-06-21\nVolturno Apartments（羅馬 7 人 4 房）：2027-
- 06-20\nHotel Genova（羅馬 6 人）：2027-06-18\nHD8 Hotel Milano（
- 米蘭 6 人）：2027-06-21\nHotel la Scala（佛羅倫斯）：2027-06
- -15\n\n【退之前 check】\n① 收到書面取消確認 email 先當
- 完成，screenshot 存低。\n② 新舊單唔好用同一間酒店，
- 否則酒店當你 double book。\n③ Volturno 落單前一定要問到
- 「有冇𨋢」嘅書面答覆 —— 四位長輩，威尼斯已經中
- 過一次。
+SUMMARY:🏨 死線:退其中一張酒店單(7 人已定)
+DESCRIPTION:細佬 6/19 到 → 羅馬 2 晚 + 佛羅倫斯 3 晚 + 米
+ 蘭 2 晚 = 7 晚
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏨 一個禮拜後要決定退邊張酒店單
+DESCRIPTION:細佬 6/19 到 → 羅馬 2 晚 + 佛羅倫斯 3 晚 + 米
+ 蘭 2 晚 = 7 晚
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏨 今晚要退其中一張酒店單 —— 搶完烏菲茲
- 就知細佬去唔去
+DESCRIPTION:細佬 6/19 到 → 羅馬 2 晚 + 佛羅倫斯 3 晚 + 米
+ 蘭 2 晚 = 7 晚
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
