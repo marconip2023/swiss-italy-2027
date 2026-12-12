@@ -67,34 +67,52 @@ UID:bro-swiss-hotel@swiss-italy-2027
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261220T200000
 DTEND;TZID=Asia/Hong_Kong:20270115T203000
-SUMMARY:🏨🔴 三間意大利酒店重訂 —— 日期對調 + 加到
-  7 人
-DESCRIPTION:🔴 唔單止加人,連日期都要郁:\n\n1. 羅馬 Hotel G
- enova(Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   細佬加 6/
- 19、6/20 兩晚\n\n2. 佛羅倫斯 Hotel la Scala\n   6/18–6/21 → 6
- /21–6/24\n   三晚都係 7 人\n\n3. 米蘭 HD8(Agoda 691922027)\n   
- 日期不變 6/24–6/26,兩晚加人\n\n✅ 瑞士五間 + 蘇黎世 + 
- 威尼斯唔使郁\n💡 7 人開 4 房好過有人連續三晚瞓梳化
+SUMMARY:🏨🔴 三間意大利酒店重訂 —— 先訂新單後退舊
+ 單!
+DESCRIPTION:🔴 2026-12-12 實測: 先訂新單,後退舊單!\n\n1. 羅
+ 馬 Genova (Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   ⚠️
+  得返 4 間 Classic Double,啱啱夠\n   已有 2 款房型賣晒\n   
+ 7 人 4 房 $2\,013/房/晚\n   拆開訂平 $3\,587:\n   6 人 3 房 $1
+ \,899 + 細佬 6/19–6/21 單人 $1\,739\n\n2. 佛羅倫斯 la Scala (B
+ ooking.com)\n   6/18–6/21 → 6/21–6/24\n   ✅ 仲有 6 間,最穩
+ 陣\n   Triple x1 + Standard Double x3 = $23\,882\n   免費取消到 6/
+ 18\n\n3. 米蘭 HD8 (Agoda 691922027)\n   6/24–6/26 不變,加到 7 
+ 人 4 房\n   🟢 最鬆動,冇 last room 警告\n   含早餐版 $2\,0
+ 14/房/晚 反而抵\n   免費取消到 6/20\n\n✅ 瑞士五間 + 蘇
+ 黎世 + 威尼斯唔使郁\n🔑 搜法: 1 房 3 人 / 2 房 4 人,唔
+ 好一次搜 7 人
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 唔單止加人,連日期都要郁:\n\n1. 羅馬 Hotel G
- enova(Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   細佬加 6/
- 19、6/20 兩晚\n\n2. 佛羅倫斯 Hotel la Scala\n   6/18–6/21 → 6
- /21–6/24\n   三晚都係 7 人\n\n3. 米蘭 HD8(Agoda 691922027)\n   
- 日期不變 6/24–6/26,兩晚加人\n\n✅ 瑞士五間 + 蘇黎世 + 
- 威尼斯唔使郁\n💡 7 人開 4 房好過有人連續三晚瞓梳化
+DESCRIPTION:🔴 2026-12-12 實測: 先訂新單,後退舊單!\n\n1. 羅
+ 馬 Genova (Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   ⚠️
+  得返 4 間 Classic Double,啱啱夠\n   已有 2 款房型賣晒\n   
+ 7 人 4 房 $2\,013/房/晚\n   拆開訂平 $3\,587:\n   6 人 3 房 $1
+ \,899 + 細佬 6/19–6/21 單人 $1\,739\n\n2. 佛羅倫斯 la Scala (B
+ ooking.com)\n   6/18–6/21 → 6/21–6/24\n   ✅ 仲有 6 間,最穩
+ 陣\n   Triple x1 + Standard Double x3 = $23\,882\n   免費取消到 6/
+ 18\n\n3. 米蘭 HD8 (Agoda 691922027)\n   6/24–6/26 不變,加到 7 
+ 人 4 房\n   🟢 最鬆動,冇 last room 警告\n   含早餐版 $2\,0
+ 14/房/晚 反而抵\n   免費取消到 6/20\n\n✅ 瑞士五間 + 蘇
+ 黎世 + 威尼斯唔使郁\n🔑 搜法: 1 房 3 人 / 2 房 4 人,唔
+ 好一次搜 7 人
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 唔單止加人,連日期都要郁:\n\n1. 羅馬 Hotel G
- enova(Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   細佬加 6/
- 19、6/20 兩晚\n\n2. 佛羅倫斯 Hotel la Scala\n   6/18–6/21 → 6
- /21–6/24\n   三晚都係 7 人\n\n3. 米蘭 HD8(Agoda 691922027)\n   
- 日期不變 6/24–6/26,兩晚加人\n\n✅ 瑞士五間 + 蘇黎世 + 
- 威尼斯唔使郁\n💡 7 人開 4 房好過有人連續三晚瞓梳化
+DESCRIPTION:🔴 2026-12-12 實測: 先訂新單,後退舊單!\n\n1. 羅
+ 馬 Genova (Agoda 2067072921)\n   6/21–6/24 → 6/18–6/21\n   ⚠️
+  得返 4 間 Classic Double,啱啱夠\n   已有 2 款房型賣晒\n   
+ 7 人 4 房 $2\,013/房/晚\n   拆開訂平 $3\,587:\n   6 人 3 房 $1
+ \,899 + 細佬 6/19–6/21 單人 $1\,739\n\n2. 佛羅倫斯 la Scala (B
+ ooking.com)\n   6/18–6/21 → 6/21–6/24\n   ✅ 仲有 6 間,最穩
+ 陣\n   Triple x1 + Standard Double x3 = $23\,882\n   免費取消到 6/
+ 18\n\n3. 米蘭 HD8 (Agoda 691922027)\n   6/24–6/26 不變,加到 7 
+ 人 4 房\n   🟢 最鬆動,冇 last room 警告\n   含早餐版 $2\,0
+ 14/房/晚 反而抵\n   免費取消到 6/20\n\n✅ 瑞士五間 + 蘇
+ 黎世 + 威尼斯唔使郁\n🔑 搜法: 1 房 3 人 / 2 房 4 人,唔
+ 好一次搜 7 人
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
