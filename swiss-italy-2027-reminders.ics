@@ -188,43 +188,55 @@ DTSTAMP:20260910T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270202T170000
 DTEND;TZID=Asia/Hong_Kong:20270202T180000
 SUMMARY:🎨 Uffizi + 走廊 + Accademia 開賣 —— 🔴 7 張\, 同
- 一日(6/19)
-DESCRIPTION:🔴 三樣綁死 6/19(週六)\n兩間博物館星期一閂\,
-  6/21 我哋走\, 6/20 去比薩\n\n時段:12:30 Accademia + 14:00 Uffiz
- i + 16:00 走廊\n走廊最後一團 16:35 離場\n💡 Accademia 唔好
- 訂朝早場 —— 細佬約 11:45 先由羅馬機場到\n\n🔴 要買
-  7 張\n🔴 瓦薩里走廊記名、唔退唔轉\n細佬姓名(酒店
- 單填嘅):Wing Him Nip\n→ 訂飛前同護照機讀區核一次串法
+ 一日(6/20)
+DESCRIPTION:🔴 三樣綁死 6/20(週日)\n兩間博物館星期一閂\,
+  6/21 我哋走\, 6/19 行 Duomo + 落午比薩\n✅ 走廊官網:From T
+ uesday to Sunday\, 星期日有團\n✅ 6/20 唔係每月第一個星期
+ 日(6/6 先係)\n\n時段:09:15 Accademia + 12:30 Uffizi + 14:30 走廊\
+ n走廊要早 2 鐘入 Uffizi\, 最後一團 16:45 離場\n💡 2026-12-
+ 13 對調之後 Accademia 訂返朝早場\n   (舊版細佬當日中午
+ 先到\, 被迫訂 12:30)\n\n🔴 要買 7 張\n🔴 瓦薩里走廊記
+ 名、唔退唔轉\n細佬姓名(酒店單填嘅):Wing Him Nip\n→ 訂
+ 飛前同護照機讀區核一次串法
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 三樣綁死 6/19(週六)\n兩間博物館星期一閂\,
-  6/21 我哋走\, 6/20 去比薩\n\n時段:12:30 Accademia + 14:00 Uffiz
- i + 16:00 走廊\n走廊最後一團 16:35 離場\n💡 Accademia 唔好
- 訂朝早場 —— 細佬約 11:45 先由羅馬機場到\n\n🔴 要買
-  7 張\n🔴 瓦薩里走廊記名、唔退唔轉\n細佬姓名(酒店
- 單填嘅):Wing Him Nip\n→ 訂飛前同護照機讀區核一次串法
+DESCRIPTION:🔴 三樣綁死 6/20(週日)\n兩間博物館星期一閂\,
+  6/21 我哋走\, 6/19 行 Duomo + 落午比薩\n✅ 走廊官網:From T
+ uesday to Sunday\, 星期日有團\n✅ 6/20 唔係每月第一個星期
+ 日(6/6 先係)\n\n時段:09:15 Accademia + 12:30 Uffizi + 14:30 走廊\
+ n走廊要早 2 鐘入 Uffizi\, 最後一團 16:45 離場\n💡 2026-12-
+ 13 對調之後 Accademia 訂返朝早場\n   (舊版細佬當日中午
+ 先到\, 被迫訂 12:30)\n\n🔴 要買 7 張\n🔴 瓦薩里走廊記
+ 名、唔退唔轉\n細佬姓名(酒店單填嘅):Wing Him Nip\n→ 訂
+ 飛前同護照機讀區核一次串法
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 三樣綁死 6/19(週六)\n兩間博物館星期一閂\,
-  6/21 我哋走\, 6/20 去比薩\n\n時段:12:30 Accademia + 14:00 Uffiz
- i + 16:00 走廊\n走廊最後一團 16:35 離場\n💡 Accademia 唔好
- 訂朝早場 —— 細佬約 11:45 先由羅馬機場到\n\n🔴 要買
-  7 張\n🔴 瓦薩里走廊記名、唔退唔轉\n細佬姓名(酒店
- 單填嘅):Wing Him Nip\n→ 訂飛前同護照機讀區核一次串法
+DESCRIPTION:🔴 三樣綁死 6/20(週日)\n兩間博物館星期一閂\,
+  6/21 我哋走\, 6/19 行 Duomo + 落午比薩\n✅ 走廊官網:From T
+ uesday to Sunday\, 星期日有團\n✅ 6/20 唔係每月第一個星期
+ 日(6/6 先係)\n\n時段:09:15 Accademia + 12:30 Uffizi + 14:30 走廊\
+ n走廊要早 2 鐘入 Uffizi\, 最後一團 16:45 離場\n💡 2026-12-
+ 13 對調之後 Accademia 訂返朝早場\n   (舊版細佬當日中午
+ 先到\, 被迫訂 12:30)\n\n🔴 要買 7 張\n🔴 瓦薩里走廊記
+ 名、唔退唔轉\n細佬姓名(酒店單填嘅):Wing Him Nip\n→ 訂
+ 飛前同護照機讀區核一次串法
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 三樣綁死 6/19(週六)\n兩間博物館星期一閂\,
-  6/21 我哋走\, 6/20 去比薩\n\n時段:12:30 Accademia + 14:00 Uffiz
- i + 16:00 走廊\n走廊最後一團 16:35 離場\n💡 Accademia 唔好
- 訂朝早場 —— 細佬約 11:45 先由羅馬機場到\n\n🔴 要買
-  7 張\n🔴 瓦薩里走廊記名、唔退唔轉\n細佬姓名(酒店
- 單填嘅):Wing Him Nip\n→ 訂飛前同護照機讀區核一次串法
+DESCRIPTION:🔴 三樣綁死 6/20(週日)\n兩間博物館星期一閂\,
+  6/21 我哋走\, 6/19 行 Duomo + 落午比薩\n✅ 走廊官網:From T
+ uesday to Sunday\, 星期日有團\n✅ 6/20 唔係每月第一個星期
+ 日(6/6 先係)\n\n時段:09:15 Accademia + 12:30 Uffizi + 14:30 走廊\
+ n走廊要早 2 鐘入 Uffizi\, 最後一團 16:45 離場\n💡 2026-12-
+ 13 對調之後 Accademia 訂返朝早場\n   (舊版細佬當日中午
+ 先到\, 被迫訂 12:30)\n\n🔴 要買 7 張\n🔴 瓦薩里走廊記
+ 名、唔退唔轉\n細佬姓名(酒店單填嘅):Wing Him Nip\n→ 訂
+ 飛前同護照機讀區核一次串法
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -342,18 +354,18 @@ UID:duomo-fi@swiss-italy-2027
 DTSTAMP:20260910T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270320T160000
 DTEND;TZID=Asia/Hong_Kong:20270320T163000
-SUMMARY:⛪ 佛羅倫斯 Duomo —— Ghiberti Pass €15 × 7(6/21 朝
+SUMMARY:⛪ 佛羅倫斯 Duomo —— Ghiberti Pass €15 × 6(6/19 朝
  早)
-DESCRIPTION:🔴 一定要擺 6/21 星期一朝早\n官網:Monday to Satu
- rday 10:15–15:45\nSundays & religious celebrations: closed\, due to wo
- rship\n\n· 6/18 五:15:50 先到\, 大殿 15:45 已收\n· 6/19 六:三
- 張記名飛綁死\n· 6/20 日:閂門\n→ 得返 6/21 朝早 10:15 開
- 門即入\, 中午退房去羅馬\n\n⚠️ 訂之前再 check:洗禮堂
- 穹頂馬賽克 2026 年修復中\n⚠️ 主教座堂博物館逢每月
- 第一個星期二閂(6/21 係星期一\, 冇影響)\n\n🔴 當日流
- 程:酒店退房 06:00–10:30\, 大殿 10:15 先開\n09:45 前退晒房
-  → 七個喼寄存前台 → 行 11 分鐘去 Duomo\n12:30 返酒店
- 攞喼 → 行 6 分鐘落 SMN → ~14:00 火車
+DESCRIPTION:✅ 2026-12-13:6/19 同 6/20 對調咗\nDuomo 擺 6/19 星期
+ 六朝早\n\n官網:Monday to Saturday 10:15–15:45\nSundays & religiou
+ s celebrations: closed\, due to worship\n→ 6/20 星期日入唔到\, 
+ 所以唔可以擺嗰日\n\n當日:10:15 大殿(免費) → 10:50 洗禮
+ 堂\n→ 12:30 主教座堂博物館 → 13:45 落 SMN 去比薩\n\n💡
+  買 6 張唔係 7 張\n   細佬 11:45 先到\, 朝早兩個景點趕
+ 唔切\n   12:30 博物館先會合\, 佢嗰張到咗先買\n\n⚠️ 
+ 訂之前再 check:洗禮堂穹頂馬賽克 2026 年修復中\n⚠️ 
+ 主教座堂博物館逢每月第一個星期二閂(6/19 係星期六\, 
+ 冇影響)
 ✅ 已決定唔爬圓頂、唔上喬托鐘樓（頂層全部鐵絲網，
  影唔到相，414 級白爬）。
 所以呢個唔再係搶飛項目 —— **只有圓頂攀登需要固定
@@ -371,76 +383,75 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 一定要擺 6/21 星期一朝早\n官網:Monday to Satu
- rday 10:15–15:45\nSundays & religious celebrations: closed\, due to wo
- rship\n\n· 6/18 五:15:50 先到\, 大殿 15:45 已收\n· 6/19 六:三
- 張記名飛綁死\n· 6/20 日:閂門\n→ 得返 6/21 朝早 10:15 開
- 門即入\, 中午退房去羅馬\n\n⚠️ 訂之前再 check:洗禮堂
- 穹頂馬賽克 2026 年修復中\n⚠️ 主教座堂博物館逢每月
- 第一個星期二閂(6/21 係星期一\, 冇影響)\n\n🔴 當日流
- 程:酒店退房 06:00–10:30\, 大殿 10:15 先開\n09:45 前退晒房
-  → 七個喼寄存前台 → 行 11 分鐘去 Duomo\n12:30 返酒店
- 攞喼 → 行 6 分鐘落 SMN → ~14:00 火車
+DESCRIPTION:✅ 2026-12-13:6/19 同 6/20 對調咗\nDuomo 擺 6/19 星期
+ 六朝早\n\n官網:Monday to Saturday 10:15–15:45\nSundays & religiou
+ s celebrations: closed\, due to worship\n→ 6/20 星期日入唔到\, 
+ 所以唔可以擺嗰日\n\n當日:10:15 大殿(免費) → 10:50 洗禮
+ 堂\n→ 12:30 主教座堂博物館 → 13:45 落 SMN 去比薩\n\n💡
+  買 6 張唔係 7 張\n   細佬 11:45 先到\, 朝早兩個景點趕
+ 唔切\n   12:30 博物館先會合\, 佢嗰張到咗先買\n\n⚠️ 
+ 訂之前再 check:洗禮堂穹頂馬賽克 2026 年修復中\n⚠️ 
+ 主教座堂博物館逢每月第一個星期二閂(6/19 係星期六\, 
+ 冇影響)
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 一定要擺 6/21 星期一朝早\n官網:Monday to Satu
- rday 10:15–15:45\nSundays & religious celebrations: closed\, due to wo
- rship\n\n· 6/18 五:15:50 先到\, 大殿 15:45 已收\n· 6/19 六:三
- 張記名飛綁死\n· 6/20 日:閂門\n→ 得返 6/21 朝早 10:15 開
- 門即入\, 中午退房去羅馬\n\n⚠️ 訂之前再 check:洗禮堂
- 穹頂馬賽克 2026 年修復中\n⚠️ 主教座堂博物館逢每月
- 第一個星期二閂(6/21 係星期一\, 冇影響)\n\n🔴 當日流
- 程:酒店退房 06:00–10:30\, 大殿 10:15 先開\n09:45 前退晒房
-  → 七個喼寄存前台 → 行 11 分鐘去 Duomo\n12:30 返酒店
- 攞喼 → 行 6 分鐘落 SMN → ~14:00 火車
+DESCRIPTION:✅ 2026-12-13:6/19 同 6/20 對調咗\nDuomo 擺 6/19 星期
+ 六朝早\n\n官網:Monday to Saturday 10:15–15:45\nSundays & religiou
+ s celebrations: closed\, due to worship\n→ 6/20 星期日入唔到\, 
+ 所以唔可以擺嗰日\n\n當日:10:15 大殿(免費) → 10:50 洗禮
+ 堂\n→ 12:30 主教座堂博物館 → 13:45 落 SMN 去比薩\n\n💡
+  買 6 張唔係 7 張\n   細佬 11:45 先到\, 朝早兩個景點趕
+ 唔切\n   12:30 博物館先會合\, 佢嗰張到咗先買\n\n⚠️ 
+ 訂之前再 check:洗禮堂穹頂馬賽克 2026 年修復中\n⚠️ 
+ 主教座堂博物館逢每月第一個星期二閂(6/19 係星期六\, 
+ 冇影響)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pisa@swiss-italy-2027
 DTSTAMP:20260910T000000Z
-DTSTART;TZID=Asia/Hong_Kong:20270322T150000
-DTEND;TZID=Asia/Hong_Kong:20270322T153000
-SUMMARY:🗼 比薩斜塔爬塔開賣 —— 6/20 週日\, 最難搶嗰
- 日
-DESCRIPTION:90 日前開窗(6/20 倒數 90 日 = 3/22)\nopapisa.it,€20,
- 最多 7 張\n\n🔴 星期日係最難搶嗰日 —— 6–8 月週末
- 早上時段通常 48 小時內賣曬\n開窗當日就落單,訂 10:00
- –11:00 嗰幾場\n\n💡 唔爬塔都值得去:奇跡廣場露天免
- 費\n爬塔 251 級窄螺旋梯、冇𨋢 —— 長輩可以唔爬\, 
- 咁就唔使買咁多張
+DTSTART;TZID=Asia/Hong_Kong:20270321T150000
+DTEND;TZID=Asia/Hong_Kong:20270321T153000
+SUMMARY:🗼 比薩斜塔爬塔開賣 —— 6/19 週六下午場
+DESCRIPTION:90 日前開窗(6/19 倒數 90 日 = 3/21)\nopapisa.it,€20,
+ 最多 7 張\n\n🔴 2026-12-13 改咗落午場\n6/19 朝早行 Duomo\, 
+ 下午先去比薩\n→ 訂 15:30–16:30 嗰幾場\n星期六一樣旺\
+ , 開窗當日就要落單\n\n🔴 下午奇跡廣場冇乜遮陰\, 六
+ 月 15:30–18:00 最曬\n帽、太陽眼鏡、水樽\n爬塔 251 級窄
+ 螺旋梯、冇𨋢 —— 長輩可以唔爬
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:90 日前開窗(6/20 倒數 90 日 = 3/22)\nopapisa.it,€20,
- 最多 7 張\n\n🔴 星期日係最難搶嗰日 —— 6–8 月週末
- 早上時段通常 48 小時內賣曬\n開窗當日就落單,訂 10:00
- –11:00 嗰幾場\n\n💡 唔爬塔都值得去:奇跡廣場露天免
- 費\n爬塔 251 級窄螺旋梯、冇𨋢 —— 長輩可以唔爬\, 
- 咁就唔使買咁多張
+DESCRIPTION:90 日前開窗(6/19 倒數 90 日 = 3/21)\nopapisa.it,€20,
+ 最多 7 張\n\n🔴 2026-12-13 改咗落午場\n6/19 朝早行 Duomo\, 
+ 下午先去比薩\n→ 訂 15:30–16:30 嗰幾場\n星期六一樣旺\
+ , 開窗當日就要落單\n\n🔴 下午奇跡廣場冇乜遮陰\, 六
+ 月 15:30–18:00 最曬\n帽、太陽眼鏡、水樽\n爬塔 251 級窄
+ 螺旋梯、冇𨋢 —— 長輩可以唔爬
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:90 日前開窗(6/20 倒數 90 日 = 3/22)\nopapisa.it,€20,
- 最多 7 張\n\n🔴 星期日係最難搶嗰日 —— 6–8 月週末
- 早上時段通常 48 小時內賣曬\n開窗當日就落單,訂 10:00
- –11:00 嗰幾場\n\n💡 唔爬塔都值得去:奇跡廣場露天免
- 費\n爬塔 251 級窄螺旋梯、冇𨋢 —— 長輩可以唔爬\, 
- 咁就唔使買咁多張
+DESCRIPTION:90 日前開窗(6/19 倒數 90 日 = 3/21)\nopapisa.it,€20,
+ 最多 7 張\n\n🔴 2026-12-13 改咗落午場\n6/19 朝早行 Duomo\, 
+ 下午先去比薩\n→ 訂 15:30–16:30 嗰幾場\n星期六一樣旺\
+ , 開窗當日就要落單\n\n🔴 下午奇跡廣場冇乜遮陰\, 六
+ 月 15:30–18:00 最曬\n帽、太陽眼鏡、水樽\n爬塔 251 級窄
+ 螺旋梯、冇𨋢 —— 長輩可以唔爬
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:90 日前開窗(6/20 倒數 90 日 = 3/22)\nopapisa.it,€20,
- 最多 7 張\n\n🔴 星期日係最難搶嗰日 —— 6–8 月週末
- 早上時段通常 48 小時內賣曬\n開窗當日就落單,訂 10:00
- –11:00 嗰幾場\n\n💡 唔爬塔都值得去:奇跡廣場露天免
- 費\n爬塔 251 級窄螺旋梯、冇𨋢 —— 長輩可以唔爬\, 
- 咁就唔使買咁多張
+DESCRIPTION:90 日前開窗(6/19 倒數 90 日 = 3/21)\nopapisa.it,€20,
+ 最多 7 張\n\n🔴 2026-12-13 改咗落午場\n6/19 朝早行 Duomo\, 
+ 下午先去比薩\n→ 訂 15:30–16:30 嗰幾場\n星期六一樣旺\
+ , 開窗當日就要落單\n\n🔴 下午奇跡廣場冇乜遮陰\, 六
+ 月 15:30–18:00 最曬\n帽、太陽眼鏡、水樽\n爬塔 251 級窄
+ 螺旋梯、冇𨋢 —— 長輩可以唔爬
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
