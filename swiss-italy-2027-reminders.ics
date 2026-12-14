@@ -830,20 +830,27 @@ DTEND;TZID=Europe/Zurich:20270611T193000
 SUMMARY:🚞 少女峰 Go／No-Go —— 瑞士時間 21:59 前撳(訂位
  免費取消死線)
 DESCRIPTION:🌦️ 今晚睇 jungfrau.ch 高山 webcam ＋ 天氣預報\
- , 決定聽日(6/12)上唔上少女峰。\n\n⏰ 死線:瑞士時間【
- 今晚 21:59】—— 官網原文「Seat reservations can be cancelled 
- free of charge until 21:59 h on the day before the day of validity.」\n
- \n📋 規則(2026-12-09 查 jungfrau.ch FAQ):\n• 訂位 CHF 10 per pe
- rson\, 6 月係強制嘅(官網:Seat reservation mandatory 01.05.-31.10.
- 2027)\n• 前一日 21:59 前 → 訂位免費取消\n• 之後仲改
- 得時間\, 去到開車前 45 分鐘為止;再之後唔改得\n• 當
- 日唔退得\n• 自己上 online customer center 改／取消\n\n🔴 
- 但注意:退到嘅只係 CHF 10 訂位。車飛本身網上買咗唔退
- 得(jungfrau.ch GTC 3.6:shopping cart 買嘅嘢 cannot be cancelled or r
- etracted)。\n👉 所以天氣唔掂嘅真正做法係【改時間／
- 改日】\, 唔係攞錢返。6/13 原定 First\, 兩日有得對調。\
- n\n🅱️ Plan B:First 山 ＋ Lauterbrunnen 谷 ＋ Harder Kulm(STP 50
- %)。
+ , 決定聽日(6/12)上唔上少女峰。\n\n⭐ 我哋手上應該有
+ 【兩張飛】:6/12 同 6/13 兩日朝早(12/14 同 12/15 分別買)。
+ \n\n⏰ 今晚死線:瑞士時間【21:59】—— 訂位「cancelled fr
+ ee of charge until 21:59 h on the day before」;車飛本身係 23:59。
+ 用較早嗰個。\n\n📋 四個情況:\n• 6/12 靚 → 乜都唔使
+ 郁\, 聽朝上山\, 返到酒店(18:40)當晚 21:59 前退 6/13\n• 6/
+ 12 差、6/13 靚 → 今晚 21:59 前退 6/12。6/13 嗰張已經喺手
+ \, 唔使搶\n• 兩日都差 → 今晚退 6/12\, 聽晚 21:59 退 6/1
+ 3。兩張全額退晒\n• 預報靚但上到山頂灰濛濛 → 乜都
+ 唔使做\, 6/13 再上多次(呢個就係買兩張嘅意義)\n\n✅ 更
+ 正(2026-12-14):車飛同訂位【兩樣都免費全額退】。車飛 2
+ 3:59、訂位 21:59\, 都係前一日。之前寫「網上買咗唔退
+ 得」(GTC 3.6)係錯 —— 嗰條係通用條款\, 少女峰呢個產
+ 品有自己更鬆嘅政策。\n❌ 當日唔退得:「Cancellations on 
+ the day of validity are not possible」\n❌ 改日唔算改:rebooking 
+ 做唔到\, 要全退再重新買\n✅ 當日仲改得時間:開車前 4
+ 5 分鐘為止 —— 朝早見雲低可以改去下午場\n\n🔁 如
+ 果 6/12 改做圖恩湖城堡日:城堡室內、船有蓋\, 陰天照
+ 玩。6/13 上完少女峰落到 Lauterbrunnen 12:55 → Interlaken Ost 
+ 14:24\, 下午照坐布里恩茨湖船。唯一犧牲係 First(當日先
+ 喺 Klook 買\, 冇蝕)。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1349,6 +1356,76 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:聽日開始對 6/12 vs 6/13 天氣
 TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jfj-backup-buy@swiss-italy-2027
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20261215T200000
+DTEND;TZID=Asia/Hong_Kong:20261215T203000
+SUMMARY:🚠⭐ 買少女峰【6/13 後備飛】×6(今日 180 日窗口
+ 先開到)
+DESCRIPTION:⭐ 2026-12-14 決定:6/12 同 6/13 兩日朝早都買\, 去
+ 完先退。\n\n📅 點解今日:180 日窗口逐日開。12/14 最遠
+ 得 6/12\, 6/13 要今日(12/15)先開到。\n\n🎯 解決緊咩:預報
+ 講好、但上到 3\,454m 山頂灰濛濛 —— 單買一張係冇得
+ 救(當日唔退得、第二日冇飛)。買兩張就淨係「聽日再
+ 上一次」。\n\n⏰ 退款死線唔同日:6/12 嗰張 → 6/11 21:59;
+ 6/13 嗰張 → 6/12 21:59。我哋 6/12 落山返到格林德瓦 18:40\
+ , 仲有 3 個鐘\, 去完先退完全來得切。\n\n💰 壓住約 HK$
+ 22\,700 半年(兩日各 CHF 1\,176 ≈ HK$11\,350)。6/12 晚退一張\
+ , 幾日後返返一半。除此之外冇額外成本 —— 兩張都
+ 免費全額退。\n\n📝 買到一模一樣:出發站 Grindelwald(唔
+ 好揀 Terminal)、回程 via Lauterbrunnen、班次 07:46 或 08:16、6
+  張、折扣證揀 Swiss Travel Pass。\n\n⚠️ 官網冇寫同一個
+  account 連續兩日買得唔得。理論上係兩張獨立飛\, 但系
+ 統彈 warning 就停手問清楚。\n\n🔁 同日順手:退 6 張半
+ 價卡(一定要喺買完 STP 之後)。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚠⭐ 買少女峰【6/13 後備飛】×6(今日 180 日窗
+ 口先開到)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚠⭐ 買少女峰【6/13 後備飛】×6(今日 180 日窗
+ 口先開到)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jfj-backup-refund@swiss-italy-2027
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Zurich:20270612T190000
+DTEND;TZID=Europe/Zurich:20270612T193000
+SUMMARY:🔁🔴 退【6/13 少女峰後備飛】—— 瑞士時間 21:5
+ 9 死線
+DESCRIPTION:🔴 今日去咗少女峰、而且睇得開心 → 即刻退
+  6/13 嗰張後備飛。\n\n⏰ 死線:瑞士時間【今晚 21:59】(
+ 訂位)／23:59(車飛)。用 21:59。我哋 18:40 返到格林德瓦\, 
+ 有成 3 個鐘。\n💰 退返 CHF 1\,176 ≈ HK$11\,350(6 人)。全
+ 額\, 唔使手續費。\n👉 做法:jungfrau.ch online customer servic
+ e center\, 自己撳。\n\n❗ 唔好退嘅情況:今日上到山頂灰
+ 濛濛、乜都睇唔到 → 唔好撳\, 聽日(6/13)再上多次。咁
+ 樣 6/13 就唔去 First(當日先喺 Klook 買\, 一蚊都冇蝕)\, 下
+ 午照坐布里恩茨湖船。\n\n⚠️ 退款到帳可能幾日至一
+ 兩個星期\, 返到香港先見到都唔出奇。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔁🔴 退【6/13 少女峰後備飛】—— 瑞士時間 
+ 21:59 死線
+TRIGGER:-PT30M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔁🔴 退【6/13 少女峰後備飛】—— 瑞士時間 
+ 21:59 死線
+TRIGGER:PT90M
 END:VALARM
 END:VEVENT
 END:VCALENDAR
