@@ -291,8 +291,8 @@ UID:jungfrau@swiss-italy-2027
 DTSTAMP:20261002T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261214T200000
 DTEND;TZID=Asia/Hong_Kong:20270312T164500
-SUMMARY:🚠🔴 少女峰開賣 —— 180 日窗口今日開(唔係 3 
- 月!)
+SUMMARY:🚠🟡 少女峰開窗(已押後:等新信用卡,見每月 10 
+ 號提醒)
 DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
  當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
   Grindelwald(唔好揀 Terminal)\n· 班次 07:46 或 08:16\n· 回程
@@ -1079,8 +1079,7 @@ UID:stp-buy@swiss-italy-2027
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261214T200000
 DTEND;TZID=Asia/Hong_Kong:20261214T203000
-SUMMARY:🇨🇭🔴 買 6 日 Swiss Travel Pass ×6(促銷碼今日到
- 期)
+SUMMARY:✅ 已做:6 張 STP 買咗 —— 記得抄低六個票號
 DESCRIPTION:✅ 2026-12-09 決定:買 6 日 Swiss Travel Pass\,退半價
  卡。揀佢唔係為慳錢(實際每人貴約 HK$500–1\,000)\,係為
  四位長輩:一人一張證用足六日、唔使日日派新飛、誤
@@ -1372,8 +1371,8 @@ UID:jfj-backup-buy@swiss-italy-2027
 DTSTAMP:20261214T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261215T200000
 DTEND;TZID=Asia/Hong_Kong:20261215T203000
-SUMMARY:🚠⭐ 買少女峰【6/13 後備飛】×6(今日 180 日窗口
- 先開到)
+SUMMARY:🚠🟡 少女峰 6/13 後備飛開窗(已押後:同 6/12 一齊
+ 買)
 DESCRIPTION:⭐ 2026-12-14 決定:6/12 同 6/13 兩日朝早都買\, 去
  完先退。\n\n📅 點解今日:180 日窗口逐日開。12/14 最遠
  得 6/12\, 6/13 要今日(12/15)先開到。\n\n🎯 解決緊咩:預報
@@ -1435,6 +1434,37 @@ ACTION:DISPLAY
 DESCRIPTION:🔁🔴 退【6/13 少女峰後備飛】—— 瑞士時間 
  21:59 死線
 TRIGGER:PT90M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jfj-watch@swiss-italy-2027
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Asia/Hong_Kong:20270110T200000
+DTEND;TZID=Asia/Hong_Kong:20270110T203000
+RRULE:FREQ=MONTHLY;BYMONTHDAY=10;UNTIL=20270610T120000Z
+SUMMARY:🚠🟡 查少女峰 6/12 朝早場仲有冇位(卡到咗就即
+ 刻買)
+DESCRIPTION:🟡 2026-12-14 決定:等新信用卡迎新先買少女峰(
+ 兩日共 ≈ HK$22\,700)。\n\n👉 今日做:上 top-of-travel.jungfra
+ u.ch\, 揀 2027年6月12日 Grindelwald → Jungfraujoch\, 睇朝早場
+ 仲有冇位。\n\n🔴 見到以下情況就唔好再等卡\, 即刻用
+ 現有卡買:\n• 07:46 / 08:16 兩班其中一班冇咗\n• 6 個人
+ 揀唔到同一班車\n• 剩返得 1–2 個朝早時段\n\n💡 飛
+ 本身前一日免費全額退\, 所以早買只係佔位\, 唔係鎖死
+ 。退得嘅嘢唔值得賭。\n\n📝 買嘅時候:出發站 Grindelwal
+ d(唔好揀 Terminal)、回程 via Lauterbrunnen、6 張、折扣證揀 
+ Swiss Travel Pass。6/13 後備飛同一日一次過買埋。\n\n⏰ 真
+ 實班次(2026-12-14 喺 SBB 查實):Grindelwald 07:17 月台2 → 少
+ 女峰 08:41;07:47 → 09:11;08:17 → 09:41。張飛印嘅係 Eigerglet
+ scher 上車時間(08:13)\, 唔係村站開車時間 —— 差 56 分
+ 鐘。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚠🟡 查少女峰 6/12 朝早場仲有冇位(卡到咗就
+ 即刻買)
+TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
