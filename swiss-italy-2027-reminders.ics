@@ -1319,4 +1319,36 @@ DESCRIPTION:聽朝:大殿 10:15 + 11:45 火車
 TRIGGER:-PT12H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:jfj-weather-check@swiss-italy-2027
+DTSTAMP:20261214T080000Z
+DTSTART;TZID=Europe/Zurich:20270609T200000
+DTEND;TZID=Europe/Zurich:20270609T203000
+SUMMARY:🌦️ 少女峰天氣對照:6/12 定 6/13?(3 日報告開始準
+ )
+DESCRIPTION:上 jungfrau.ch 睇 6/12 同 6/13 邊日天氣好\n\n🔴 次
+ 序一定要係:先買新嗰張\, 確認有位\, 先至退舊嗰張\n   
+ 官網明文 rebooking 做唔到 —— 退同買係兩件獨立事\n   
+ 6 月旺季\, 六個人要連埋坐\, 朝早場最搶手\n\n⏰ 兩條
+ 死線(瑞士時間):\n   6/12 嗰張 → 6/11 21:59\n   6/13 嗰張 →
+  6/12 21:59\n   (車飛 23:59 / 訂位 21:59\, 統一用較早嗰條)\n\
+ n⚠️ 重疊期間信用卡壓住兩筆 CHF 1\,176 ≈ HK$22\,700\n   
+ 退款要幾日先返 —— 縮短重疊時間\n\n🔁 換到 6/13 就
+ 要重排:\n   6/12 → 圖恩湖城堡日(城堡室內、船有蓋\, 
+ 陰天照玩)\n   6/13 → 朝早少女峰\, 12:55 Lauterbrunnen → 14:
+ 24 Interlaken Ost\n          → 下午照坐布里恩茨湖船\n   犧
+ 牲嘅只有 First —— 本來就當日先買\, 冇蝕過一蚊\n\n
+ 💡 留喺 6/12 都有最後一招:當日開車前 45 分鐘仲改得
+ 去下午場\n   山上成日朝霧午晴\, 唔使一見陰就放棄
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:少女峰 6/12 定 6/13?睇天氣
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:聽日開始對 6/12 vs 6/13 天氣
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
