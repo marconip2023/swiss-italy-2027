@@ -1409,20 +1409,20 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jfj-backup-refund@swiss-italy-2027
 DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Zurich:20270612T190000
-DTEND;TZID=Europe/Zurich:20270612T193000
+DTSTART;TZID=Europe/Zurich:20270612T170000
+DTEND;TZID=Europe/Zurich:20270612T173000
 SUMMARY:🔁🔴 退【6/13 少女峰後備飛】—— 瑞士時間 21:5
  9 死線
 DESCRIPTION:🔴 今日去咗少女峰、而且睇得開心 → 即刻退
   6/13 嗰張後備飛。\n\n⏰ 死線:瑞士時間【今晚 21:59】(
- 訂位)／23:59(車飛)。用 21:59。我哋 18:40 返到格林德瓦\, 
- 有成 3 個鐘。\n💰 退返 CHF 1\,176 ≈ HK$11\,350(6 人)。全
- 額\, 唔使手續費。\n👉 做法:jungfrau.ch online customer servic
- e center\, 自己撳。\n\n❗ 唔好退嘅情況:今日上到山頂灰
- 濛濛、乜都睇唔到 → 唔好撳\, 聽日(6/13)再上多次。咁
- 樣 6/13 就唔去 First(當日先喺 Klook 買\, 一蚊都冇蝕)\, 下
- 午照坐布里恩茨湖船。\n\n⚠️ 退款到帳可能幾日至一
- 兩個星期\, 返到香港先見到都唔出奇。
+ 訂位)／23:59(車飛)。用 21:59。\n🔴 唔好拖到返到酒店先
+ 做!\n　今日行程改咗:18:10 喺 Interlaken West 上傍晚船\, 20:
+ 15 先埋岸 Thun\, 21:40 先返到格林德瓦——離死線得 19 分
+ 鐘\, 仲要喺車站趕車。\n👉 而家(17:00\, 上船前)喺車站
+ ／碼頭用手機撳咗佢\, 最穩陣。\n　退唔切就蝕成 CHF 1\
+ ,176。\n\n💰 退返 CHF 1\,176 ≈ HK$11\,350(6 人)。全額\, 唔
+ 收手續費(網上買先有呢個待遇)。\n🔗 jungfrau.ch 線上客
+ 戶中心自己撳。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1474,6 +1474,46 @@ ACTION:DISPLAY
 DESCRIPTION:🚠🟡 查少女峰 6/12 朝早場仲有冇位(卡到咗就
  即刻買)
 TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:thunersee-sunset@swiss-italy-2027
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Zurich:20270612T164700
+DTEND;TZID=Europe/Zurich:20270612T214000
+SUMMARY:⛵ 圖恩湖 #22 傍晚船 —— 16:47 格林德瓦月台2 出
+ 發
+DESCRIPTION:⛵ 6/12 夜晚:BLS #22 Sonnenuntergangsfahrt / Sunset Cruise
+ \n(bls-schiff.ch 官方 2027 年船期表\, 2026-12-15 逐欄核實。12
+ .6.–19.9. 每日開\, 6/12 係首日)\n\n15:15–16:40 酒店瞓覺\n1
+ 6:47 格林德瓦【月台 2】→ Interlaken West 17:33 (46 分鐘)\n
+ 　⚠️ 碼頭係 Interlaken West\, 唔係 Interlaken Ost!\n17:35 行
+ 去碼頭 Kanalpromenade 1 (車站旁\, 沿運河幾分鐘平路)。18:0
+ 0 前到齊\n\n18:10 Interlaken West 開船\n18:35 Neuhaus ｜ 18:48 Lei
+ ssigen ｜ 19:05 Merligen ｜ 19:20 Faulensee\n19:32 Spiez ｜ 19:44 Gun
+ ten ｜ 19:57 🏰 奧伯霍芬城堡(船上望) ｜ 20:04 Hünibach\n20
+ :15 到 Thun 碼頭 (Seestrasse 9\, 車站隔籬)\n\n🔴 20:24 Thun →
+  格林德瓦 21:40 —— 落船得 9 分鐘!\n　20:05 就執好嘢企
+ 埋門口。蝕咗下一班 21:27 → 22:40。\n\n🍽️ 船上有正
+ 式餐廳(時刻表標 q = Schiffsrestaurant)——晚飯喺船上食。
+ \n　要預先訂枱:schiffcatering-thunersee.event.sv-group.com\n🎟
+ ️ STP 全包\, 免費上船\, 唔使訂位(原價 CHF 36／人)。\n
+ 🚪 想早啲返:19:32 Spiez 落船\, 約 20:50 到格林德瓦——
+ 但冇咗奧伯霍芬嗰段。\n\n⚠️ 6 月其實睇唔到日落:圖
+ 恩日落 21:24\, 我哋 20:15 已落船。見到嘅係柔和斜光。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛵ 16:47 格林德瓦月台2 出發 → Interlaken West 碼
+ 頭(唔係 Ost)
+TRIGGER:-PT20M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🔴 準備落船 —— Thun 20:15 埋岸\, 20:24 開車\, 
+ 得 9 分鐘
+TRIGGER:PT3H18M
 END:VALARM
 END:VEVENT
 END:VCALENDAR
