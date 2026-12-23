@@ -1527,6 +1527,68 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:first-day-20270613@swiss-italy-2027
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Zurich:20270613T081500
+DTEND;TZID=Europe/Zurich:20270613T174000
+SUMMARY:🚠 First ＋ 布里恩茨湖 —— 08:15 睇天氣買 Klook\, 
+ 08:32 巴士
+DESCRIPTION:🚠 6/13 (週日) First Cliff Walk ＋ 布里恩茨湖\n(火
+ 車、巴士、纜車 2026-12-23 SBB 查實;船期 BLS 2027 官方表)\n
+ \n07:50 起身食早餐 ⚠️ 今日星期日\, 瑞士超市全日關
+ 門 —— 食物靠 Day 1 買定\n08:15 📱 望 First webcam ＋ 天
+ 氣 → 手機 Klook 落單 6 張\n　天氣差就唔好撳 —— 一
+ 蚊唔蝕\n08:25 酒店行 5 分鐘去【格林德瓦火車站】(唔係
+ 纜車站)\n08:32 🚌 巴士 Bahnhof → Grindelwald\, Firstbahn 08:35 
+ (3 分鐘\, STP 包)\n　巴士 B121–124 都停 Firstbahn\, 睇電子
+ 牌揀月台字母\n08:40 行 100 米入纜車站 → 🚠 上山 (25 
+ 分鐘)\n09:05 到 First 2\,166m\n\n09:05–10:39 🌉 Cliff Walk (300 
+ 米平路\, 來回 20 分鐘) ＋ 影相 ＋ 飲杯嘢\n\n10:39 🚡 落
+ 山 → Firstbahn 11:04\n11:09 🚌 Firstbahn → Bahnhof 11:12 (Stop B)
+ \n11:17 🚆 格林德瓦【月台 2】R61 242 → Interlaken Ost 11:54
+ 【月台 2B】\n🔴 11:12 落巴士、11:17 開車 —— 得 5 分鐘
+ \, 行 89 米平路\, 唔好磨蹭\n🟢 想鬆啲:10:09 落山\, 可以
+ 喺 Bort (1\,570m) 落車坐低望艾格峰\n⚠️ 11:17 係唯一夾
+ 到 12:07 開船嗰班。蝕咗就冇船。\n\n11:54 行去碼頭 Lanzen
+ en 1 (車站旁\, 13 分鐘緩衝)\n12:07 ⛵ #65 開船 → Bönigen 12
+ :25 → Iseltwald 12:45\n12:45–14:50 🚤 Iseltwald 兩個鐘:愛的
+ 迫降碼頭 (CHF 5) ＋ 湖邊食晏\n14:52 ⛵ 明輪蒸汽船「Löts
+ chberg」#69 (週三至週日先行\, 6/13 啱啱有)\n15:09 💦 船經
+  Giessbach 瀑布正面 —— 唔落船、唔搭纜車 (纜車 STP 唔
+ 包)\n15:20 ⛵ 到布里恩茨 Quai 1 (碼頭同火車站隔籬)\n15:20
+ –16:25 🪵 木雕村、湖邊\n16:37 🚆 布里恩茨【月台 1】
+ → Interlaken Ost 轉 → 格林德瓦 17:40\n~17:50 🍳 返到酒店
+ 煮飯\n\n⭐ 今日呢兩程船係成個瑞士段唯一嘅湖船 (6/12 
+ 圖恩湖黃昏船已經拎走)。船同瀑布兩樣都靠佢。\n👵 C
+ arman 姨姨:全日最長一段行路得 5 分鐘平路。船上同 Isel
+ twald 全部坐得低。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📱 望 First 天氣 → 買 Klook 6 張。天氣差就唔
+ 好撳
+TRIGGER:-PT5M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 08:32 巴士去 Firstbahn —— 喺火車站門口上車
+TRIGGER:PT17M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚡 10:39 落山 —— 11:17 火車係唯一夾到 12:07 
+ 開船嗰班
+TRIGGER:PT2H19M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⛵ 14:52 上返船 (蒸汽船 Lötschberg)\, 15:09 經 Giess
+ bach 瀑布
+TRIGGER:PT6H32M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:jfj-day-20270612@swiss-italy-2027
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Zurich:20270612T083000
