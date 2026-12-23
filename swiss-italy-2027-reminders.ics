@@ -5,8 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:🎟️ 瑞士意大利2027 搶飛提醒
 X-WR-TIMEZONE:Asia/Hong_Kong
-X-WR-CALDESC:所有訂票/搶飛死線。時間已換算做香港時間
- 。
+X-WR-CALDESC:所有訂票/搶飛死線。時間已換算做香港時間。
 BEGIN:VTIMEZONE
 TZID:Asia/Hong_Kong
 BEGIN:STANDARD
@@ -295,48 +294,56 @@ SUMMARY:🚠🟡 少女峰開窗(已押後:等新信用卡,見每月 10
  號提醒)
 DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
  當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
-  Grindelwald(唔好揀 Terminal)\n· 班次【08:17 → 09:41】(村站
- 開車時間;張飛會印 09:13)\n· 回程「Plan individual itinerary
- 」→ via Lauterbrunnen\n· 折扣證 Swiss Travel Pass\n· 6 張\n\n
- 💰 CHF 196／人(車飛 186 + 訂位 10)\n6 人 CHF 1,176 ≈ HK$11,35
- 0\n\n✅ 買咗仲可以前一日 23:59 前免費全額退 → 一開就
- 買,零代價\n🔴 今日同時係 STP 促銷碼死線
+  Grindelwald(唔好揀 Terminal)\n· 班次【08:47 → 10:11】(村站
+ 開車時間;張飛會印 09:43,早 56 分鐘)\n· 回程「Plan individ
+ ual itinerary」→ via Grindelwald , Eiger Express (gondola)\n· 順手
+ 訂埋山頂 Restaurant Crystal 12:00 6 位 (guest.foratable.com)\n· 
+ 折扣證 Swiss Travel Pass\n· 6 張\n\n💰 CHF 196／人(車飛 186 +
+  訂位 10)\n6 人 CHF 1,176 ≈ HK$11,350\n\n✅ 買咗仲可以前一
+ 日 23:59 前免費全額退 → 一開就買,零代價\n🔴 今日同
+ 時係 STP 促銷碼死線
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
  當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
-  Grindelwald(唔好揀 Terminal)\n· 班次【08:17 → 09:41】(村站
- 開車時間;張飛會印 09:13)\n· 回程「Plan individual itinerary
- 」→ via Lauterbrunnen\n· 折扣證 Swiss Travel Pass\n· 6 張\n\n
- 💰 CHF 196／人(車飛 186 + 訂位 10)\n6 人 CHF 1,176 ≈ HK$11,35
- 0\n\n✅ 買咗仲可以前一日 23:59 前免費全額退 → 一開就
- 買,零代價\n🔴 今日同時係 STP 促銷碼死線
+  Grindelwald(唔好揀 Terminal)\n· 班次【08:47 → 10:11】(村站
+ 開車時間;張飛會印 09:43,早 56 分鐘)\n· 回程「Plan individ
+ ual itinerary」→ via Grindelwald , Eiger Express (gondola)\n· 順手
+ 訂埋山頂 Restaurant Crystal 12:00 6 位 (guest.foratable.com)\n· 
+ 折扣證 Swiss Travel Pass\n· 6 張\n\n💰 CHF 196／人(車飛 186 +
+  訂位 10)\n6 人 CHF 1,176 ≈ HK$11,350\n\n✅ 買咗仲可以前一
+ 日 23:59 前免費全額退 → 一開就買,零代價\n🔴 今日同
+ 時係 STP 促銷碼死線
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
  當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
-  Grindelwald(唔好揀 Terminal)\n· 班次【08:17 → 09:41】(村站
- 開車時間;張飛會印 09:13)\n· 回程「Plan individual itinerary
- 」→ via Lauterbrunnen\n· 折扣證 Swiss Travel Pass\n· 6 張\n\n
- 💰 CHF 196／人(車飛 186 + 訂位 10)\n6 人 CHF 1,176 ≈ HK$11,35
- 0\n\n✅ 買咗仲可以前一日 23:59 前免費全額退 → 一開就
- 買,零代價\n🔴 今日同時係 STP 促銷碼死線
+  Grindelwald(唔好揀 Terminal)\n· 班次【08:47 → 10:11】(村站
+ 開車時間;張飛會印 09:43,早 56 分鐘)\n· 回程「Plan individ
+ ual itinerary」→ via Grindelwald , Eiger Express (gondola)\n· 順手
+ 訂埋山頂 Restaurant Crystal 12:00 6 位 (guest.foratable.com)\n· 
+ 折扣證 Swiss Travel Pass\n· 6 張\n\n💰 CHF 196／人(車飛 186 +
+  訂位 10)\n6 人 CHF 1,176 ≈ HK$11,350\n\n✅ 買咗仲可以前一
+ 日 23:59 前免費全額退 → 一開就買,零代價\n🔴 今日同
+ 時係 STP 促銷碼死線
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🔴 2026-12-10 實測:jungfrau.ch 係 180 日窗口\n12/10 
  當日日曆最遠只揀到 6/8 → 6/12 今日開\n\n揀:\n· 出發站
-  Grindelwald(唔好揀 Terminal)\n· 班次【08:17 → 09:41】(村站
- 開車時間;張飛會印 09:13)\n· 回程「Plan individual itinerary
- 」→ via Lauterbrunnen\n· 折扣證 Swiss Travel Pass\n· 6 張\n\n
- 💰 CHF 196／人(車飛 186 + 訂位 10)\n6 人 CHF 1,176 ≈ HK$11,35
- 0\n\n✅ 買咗仲可以前一日 23:59 前免費全額退 → 一開就
- 買,零代價\n🔴 今日同時係 STP 促銷碼死線
+  Grindelwald(唔好揀 Terminal)\n· 班次【08:47 → 10:11】(村站
+ 開車時間;張飛會印 09:43,早 56 分鐘)\n· 回程「Plan individ
+ ual itinerary」→ via Grindelwald , Eiger Express (gondola)\n· 順手
+ 訂埋山頂 Restaurant Crystal 12:00 6 位 (guest.foratable.com)\n· 
+ 折扣證 Swiss Travel Pass\n· 6 張\n\n💰 CHF 196／人(車飛 186 +
+  訂位 10)\n6 人 CHF 1,176 ≈ HK$11,350\n\n✅ 買咗仲可以前一
+ 日 23:59 前免費全額退 → 一開就買,零代價\n🔴 今日同
+ 時係 STP 促銷碼死線
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -371,8 +378,7 @@ UID:duomo-fi@swiss-italy-2027
 DTSTAMP:20260910T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20270320T160000
 DTEND;TZID=Asia/Hong_Kong:20270320T163000
-SUMMARY:⛪ 佛羅倫斯 Duomo —— Ghiberti Pass €15 × 6(6/19 朝
- 早)
+SUMMARY:⛪ 佛羅倫斯 Duomo —— Ghiberti Pass €15 × 6(6/19 朝早)
 DESCRIPTION:✅ Ghiberti Pass 擺 6/19 星期六朝早\n08:30 洗禮堂 
  → 09:00 主教座堂博物館\n(兩樣 08:15–08:30 就開\, 朝早
  人最少)\n→ 10:30 自由 → 12:00 食晏 → 13:08 車去比薩\n\n
@@ -789,8 +795,7 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⛪ 聖馬可大教堂訂 skip-the-line（幾日前訂就夠
- ）
+DESCRIPTION:⛪ 聖馬可大教堂訂 skip-the-line（幾日前訂就夠）
 TRIGGER:-P3D
 END:VALARM
 END:VEVENT
@@ -835,33 +840,33 @@ DESCRIPTION:🌦️ 今晚睇 jungfrau.ch 高山 webcam ＋ 天氣預報\
  \n\n⏰ 今晚死線:瑞士時間【21:59】—— 訂位「cancelled fr
  ee of charge until 21:59 h on the day before」;車飛本身係 23:59。
  用較早嗰個。\n\n📋 四個情況:\n• 6/12 靚 → 乜都唔使
- 郁\, 聽朝上山\, 返到酒店(18:40)當晚 21:59 前退 6/13\n• 6/
- 12 差、6/13 靚 → 今晚 21:59 前退 6/12。6/13 嗰張已經喺手
- \, 唔使搶\n• 兩日都差 → 今晚退 6/12\, 聽晚 21:59 退 6/1
- 3。兩張全額退晒\n• 預報靚但上到山頂灰濛濛 → 乜都
- 唔使做\, 6/13 再上多次(呢個就係買兩張嘅意義)\n\n✅ 更
- 正(2026-12-14):車飛同訂位【兩樣都免費全額退】。車飛 2
- 3:59、訂位 21:59\, 都係前一日。之前寫「網上買咗唔退
- 得」(GTC 3.6)係錯 —— 嗰條係通用條款\, 少女峰呢個產
- 品有自己更鬆嘅政策。\n❌ 當日唔退得:「Cancellations on 
- the day of validity are not possible」\n❌ 改日唔算改:rebooking 
- 做唔到\, 要全退再重新買\n✅ 當日仲改得時間:開車前 4
- 5 分鐘為止 —— 朝早見雲低可以改去下午場\n\n🔴 今
- 晚順手做埋一樣:用 SBB app 查【Grindelwald → Jungfraujoch】
- 聽朝實際班次\, 倒數出門時間。官網原文:「The time shown
-  on your ticket is not always the departure time from the station where 
- your journey begins. For travellers with a seat reservation\, it indicat
- es the boarding time at Eigergletscher or Kleine Scheidegg. If you have 
- purchased tickets from Interlaken Ost\, Wilderswil\, Lauterbrunnen or Gr
- indelwald\, you must depart from these stations at least 30 minutes earl
- ier.」\n👉 已經查實(2027/6/12):村站 Grindelwald 08:17 月台2 
- 開 → 少女峰 09:41。張飛印嘅係 09:13(Eigergletscher)。酒店
-  08:00 出門。\n落山 11:15 → Lauterbrunnen 12:55(經 Wengen\, 唔
- 落車)。落山班次 10:45 / 11:15 / 11:45。\n\n🔁 如果 6/12 改
- 做圖恩湖城堡日:城堡室內、船有蓋\, 陰天照玩。6/13 上
- 完少女峰落到 Lauterbrunnen 12:55 → Interlaken Ost 14:24\, 下午
- 照坐布里恩茨湖船。唯一犧牲係 First(當日先喺 Klook 買\
- , 冇蝕)。
+ 郁\, 聽朝上山\, 14:23 就返到格林德瓦\, 當晚 21:59 前退 6
+ /13\n• 6/12 差、6/13 靚 → 今晚 21:59 前退 6/12。6/13 嗰張
+ 已經喺手\, 唔使搶\n• 兩日都差 → 今晚退 6/12\, 聽晚 2
+ 1:59 退 6/13。兩張全額退晒\n• 預報靚但上到山頂灰濛
+ 濛 → 乜都唔使做\, 6/13 再上多次(呢個就係買兩張嘅意
+ 義)\n\n✅ 更正(2026-12-14):車飛同訂位【兩樣都免費全額
+ 退】。車飛 23:59、訂位 21:59\, 都係前一日。之前寫「網
+ 上買咗唔退得」(GTC 3.6)係錯 —— 嗰條係通用條款\, 少
+ 女峰呢個產品有自己更鬆嘅政策。\n❌ 當日唔退得:「Ca
+ ncellations on the day of validity are not possible」\n❌ 改日唔算
+ 改:rebooking 做唔到\, 要全退再重新買\n✅ 當日仲改得時
+ 間:開車前 45 分鐘為止 —— 朝早見雲低可以改去下午
+ 場\n\n🔴 今晚順手做埋一樣:用 SBB app 查【Grindelwald → J
+ ungfraujoch】聽朝實際班次\, 倒數出門時間。官網原文:「
+ The time shown on your ticket is not always the departure time from the 
+ station where your journey begins. For travellers with a seat reservatio
+ n\, it indicates the boarding time at Eigergletscher or Kleine Scheidegg
+ . If you have purchased tickets from Interlaken Ost\, Wilderswil\, Laute
+ rbrunnen or Grindelwald\, you must depart from these stations at least 3
+ 0 minutes earlier.」\n👉 已經查實(2027/6/12):村站 Grindelwald 0
+ 8:17 月台2 開 → 少女峰 09:41。張飛印嘅係 09:13(Eigergletsc
+ her)。酒店 08:00 出門。\n落山 11:15 → Lauterbrunnen 12:55(經 
+ Wengen\, 唔落車)。落山班次 10:45 / 11:15 / 11:45。\n\n🔁 如
+ 果 6/12 改做圖恩湖城堡日:城堡室內、船有蓋\, 陰天照
+ 玩。6/13 上完少女峰落到 Lauterbrunnen 12:55 → Interlaken Ost 
+ 14:24\, 下午照坐布里恩茨湖船。唯一犧牲係 First(當日先
+ 喺 Klook 買\, 冇蝕)。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -962,8 +967,7 @@ UID:zurich-hotel@swiss-italy-2027
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Asia/Hong_Kong:20261207T200000
 DTEND;TZID=Asia/Hong_Kong:20261207T203000
-SUMMARY:✉️ email 威尼斯新酒店 —— 問有冇𨋢 / 要低層
- 房
+SUMMARY:✉️ email 威尼斯新酒店 —— 問有冇𨋢 / 要低層房
 DESCRIPTION:✅ 蘇黎世已訂:Hotel City Zürich Design & Lifestyle,6/1
  6–6/17,3 間房,CHF 785.70,Agoda 2071561120,免費取消到 2027/6/14
  。\n\n⚠️ 但威尼斯換咗做 Venice Maggior Consiglio 之後,Book
@@ -1007,20 +1011,17 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 取消米蘭 HD8 6/16 + 威尼斯第一晚(6月11日前!
- )
+DESCRIPTION:🔴 取消米蘭 HD8 6/16 + 威尼斯第一晚(6月11日前!)
 TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 取消米蘭 HD8 6/16 + 威尼斯第一晚(6月11日前!
- )
+DESCRIPTION:🔴 取消米蘭 HD8 6/16 + 威尼斯第一晚(6月11日前!)
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 取消米蘭 HD8 6/16 + 威尼斯第一晚(6月11日前!
- )
+DESCRIPTION:🔴 取消米蘭 HD8 6/16 + 威尼斯第一晚(6月11日前!)
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -1165,14 +1166,12 @@ DESCRIPTION:半價卡 6 張買咗 Flex Cancellation\,6月10日前可全
  n Centre +852 3428 8734
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🇨🇭 半價卡：決定去唔去（取消死線前兩日
- ）
+DESCRIPTION:🇨🇭 半價卡：決定去唔去（取消死線前兩日）
 TRIGGER:-P2D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🇨🇭 半價卡：決定去唔去（取消死線前兩日
- ）
+DESCRIPTION:🇨🇭 半價卡：決定去唔去（取消死線前兩日）
 TRIGGER:-PT3H
 END:VALARM
 END:VEVENT
@@ -1188,20 +1187,17 @@ DESCRIPTION:過咗今日\,6 張半價卡 USD 1\,008.90 一蚊都退唔返
  28 8734 / asia@stc.ch
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內
- ）
+DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內）
 TRIGGER:-P1D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內
- ）
+DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內）
 TRIGGER:-PT6H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內
- ）
+DESCRIPTION:🔴 死線：半價卡最後免費取消日（今日之內）
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
@@ -1341,8 +1337,7 @@ UID:jfj-weather-check@swiss-italy-2027
 DTSTAMP:20261214T080000Z
 DTSTART;TZID=Europe/Zurich:20270609T200000
 DTEND;TZID=Europe/Zurich:20270609T203000
-SUMMARY:🌦️ 少女峰天氣對照:6/12 定 6/13?(3 日報告開始準
- )
+SUMMARY:🌦️ 少女峰天氣對照:6/12 定 6/13?(3 日報告開始準)
 DESCRIPTION:上 jungfrau.ch 睇 6/12 同 6/13 邊日天氣好\n\n🔴 次
  序一定要係:先買新嗰張\, 確認有位\, 先至退舊嗰張\n   
  官網明文 rebooking 做唔到 —— 退同買係兩件獨立事\n   
@@ -1381,17 +1376,17 @@ DESCRIPTION:⭐ 2026-12-14 決定:6/12 同 6/13 兩日朝早都買\, 去
  講好、但上到 3\,454m 山頂灰濛濛 —— 單買一張係冇得
  救(當日唔退得、第二日冇飛)。買兩張就淨係「聽日再
  上一次」。\n\n⏰ 退款死線唔同日:6/12 嗰張 → 6/11 21:59;
- 6/13 嗰張 → 6/12 21:59。我哋 6/12 落山返到格林德瓦 18:40\
- , 仲有 3 個鐘\, 去完先退完全來得切。\n\n💰 壓住約 HK$
- 22\,700 半年(兩日各 CHF 1\,176 ≈ HK$11\,350)。6/12 晚退一張\
- , 幾日後返返一半。除此之外冇額外成本 —— 兩張都
- 免費全額退。\n\n📝 買到一模一樣:出發站 Grindelwald(唔
- 好揀 Terminal)、回程 via Lauterbrunnen、班次【08:17 → 09:41
- 】(村站開車時間;張飛會印 09:13)、6 張、折扣證揀 Swiss 
- Travel Pass。\n\n⚠️ 官網冇寫同一個 account 連續兩日買
- 得唔得。理論上係兩張獨立飛\, 但系統彈 warning 就停手
- 問清楚。\n\n🔁 同日順手:退 6 張半價卡(一定要喺買完 
- STP 之後)。
+ 6/13 嗰張 → 6/12 21:59。我哋 6/12 落山返到格林德瓦 14:23\
+ , 仲有 7 個鐘\, 瞓醒就退得\, 完全來得切。\n\n💰 壓住
+ 約 HK$22\,700 半年(兩日各 CHF 1\,176 ≈ HK$11\,350)。6/12 晚退
+ 一張\, 幾日後返返一半。除此之外冇額外成本 —— 兩
+ 張都免費全額退。\n\n📝 買到一模一樣:出發站 Grindelwal
+ d(唔好揀 Terminal)、回程 via Grindelwald , Eiger Express (gondola)
+ 、班次【08:47 → 10:11】(村站開車時間;張飛會印 09:43)、
+ 6 張、折扣證揀 Swiss Travel Pass。\n\n⚠️ 官網冇寫同一
+ 個 account 連續兩日買得唔得。理論上係兩張獨立飛\, 但
+ 系統彈 warning 就停手問清楚。\n\n🔁 同日順手:退 6 張
+ 半價卡(一定要喺買完 STP 之後)。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1410,8 +1405,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:jfj-backup-refund@swiss-italy-2027
 DTSTAMP:20261214T000000Z
-DTSTART;TZID=Europe/Zurich:20270612T170000
-DTEND;TZID=Europe/Zurich:20270612T173000
+DTSTART;TZID=Europe/Zurich:20270612T143000
+DTEND;TZID=Europe/Zurich:20270612T144500
 SUMMARY:🔁🔴 退【6/13 少女峰後備飛】—— 瑞士時間 21:5
  9 死線
 DESCRIPTION:🔴 今日去咗少女峰、而且睇得開心 → 即刻退
@@ -1434,9 +1429,8 @@ TRIGGER:-PT30M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔁🔴 退【6/13 少女峰後備飛】—— 瑞士時間 
- 21:59 死線
-TRIGGER:PT90M
+DESCRIPTION:🔁🔴 仲未退【6/13 少女峰後備飛】? 21:59 死線
+TRIGGER:PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -1451,40 +1445,41 @@ DESCRIPTION:🟡 2026-12-14 決定:等新信用卡迎新先買少女峰(
  兩日共 ≈ HK$22\,700)。\n\n👉 今日做:上 top-of-travel.jungfra
  u.ch\, 揀 2027年6月12日\, 出發站打 Grindelwald(村站\, 唔好
  揀 Grindelwald Terminal)\, 睇朝早場仲有冇位。\n\n🔴 見到
- 以下情況就唔好再等卡\, 即刻用現有卡買:\n• 07:47 / 08:
- 17 兩班其中一班冇咗\n• 6 個人揀唔到同一班車\n• 剩
+ 以下情況就唔好再等卡\, 即刻用現有卡買:\n• 08:17 / 08:
+ 47 兩班其中一班冇咗\n• 6 個人揀唔到同一班車\n• 剩
  返得 1–2 個朝早時段\n\n💡 飛本身前一日免費全額退\,
   所以早買只係佔位\, 唔係鎖死。退得嘅嘢唔值得賭。\n
- \n✅ 班次直接揀【08:17 → 09:41】。出發站揀咗村站 Grind
- elwald\, 訂飛頁就直接列村站開車時間:07:17 / 07:47 / 08:17 /
-  08:47。\n🔧 2026-12-16 更正:之前寫「要揀 08:46、唔好揀 0
- 8:16」係錯 —— 07:46 / 08:16 / 08:46 嗰組係出發站揀咗 Grin
- delwald Terminal 先會出現。\n\n🔴🔴 另外查多樣:回程「vi
- a Lauterbrunnen」出唔出到班次?\n2026-12-16 實測:揀 via Lauterb
- runnen 一定出「Unfortunately\, no connections are available」。原
- 因係 SBB 同 jungfrau.ch 都未載入 2027 夏季 Wengernalpbahn 班
- 表(6/1 至 10/20 整段都冇 Wengen–Kleine Scheidegg 直達)。條
- 線冇封 —— WAB 官方營運期係 05.12.26–07.11.27。\n🟢 202
- 6-12-23 已解決:唔使等 —— 改買【via Grindelwald \, Eiger Exp
- ress (gondola)】。SBB 實測 6/12 少女峰 12:15 月台3 → Eigergle
- tscher → Eiger Express → Terminal 12:21 R61 → Zweilütschinen 12:4
- 7 → Lauterbrunnen 13:56\, 全程 1h41\, 唔經壞咗嗰段 WAB\, Termi
- nal→Lauterbrunnen BOB 線 STP 全免\, 零補錢。代價:唔經 Wenge
- n。\n\n🍽️ 同日順手訂埋山頂飯:Restaurant Crystal(11:00–1
- 4:30\, à la carte\, 要訂枱)。網址 guest.foratable.com/restaurants
- /0cf5a3b3352f847d60efbc071aa0e44c 或者打 +41 33 828 78 88。實測 20
- 27/6/12、6 位、11:00 訂得到\, 要信用卡擔保\, 遲到 10 分
- 鐘收返張枱。Aletsch / Bollywood 自助餐廳唔使訂。\n\n(舊
- 後備)出到就揀 via Lauterbrunnen。仲未出亦可以買 via Grinde
- lwald (Cogwheel railway)\, 價錢一樣\, 落山當日喺 Kleine Scheide
- gg 補返 Kleine Scheidegg→Wengen 嗰一小段(Wengen→Lauterbrunnen 
- STP 全免)。\n\n📝 買嘅時候:出發站 Grindelwald、6 張、折
- 扣證揀 Swiss Travel Pass。6/13 後備飛同一日一次過買埋。\
- n\n⏰ 逐程:Grindelwald 08:17 月台2 → Terminal 08:20 月台1 → E
- iger Express → Eigergletscher → 09:13 月台3(CC 65\, 強制訂位
- 、二等) → 少女峰 09:41 月台3。\n🔴 張飛印嘅係 09:13(Ei
- gergletscher 上車)\, 唔係村站開車時間 —— 差 56 分鐘。
- 酒店 08:00 出門。
+ \n✅ 班次直接揀【08:47 → 10:11】(2026-12-23 由 08:17 改遲
+ 半個鐘)。出發站揀咗村站 Grindelwald\, 訂飛頁就直接列
+ 村站開車時間:07:17 / 07:47 / 08:17 / 08:47 / 09:17。\n🔧 2026-1
+ 2-16 更正:之前寫「要揀 08:46、唔好揀 08:16」係錯 —— 0
+ 7:46 / 08:16 / 08:46 嗰組係出發站揀咗 Grindelwald Terminal 先
+ 會出現。\n\n🔴🔴 另外查多樣:回程「via Lauterbrunnen」
+ 出唔出到班次?\n2026-12-16 實測:揀 via Lauterbrunnen 一定出
+ 「Unfortunately\, no connections are available」。原因係 SBB 同 j
+ ungfrau.ch 都未載入 2027 夏季 Wengernalpbahn 班表(6/1 至 10/20 
+ 整段都冇 Wengen–Kleine Scheidegg 直達)。條線冇封 —— WAB
+  官方營運期係 05.12.26–07.11.27。\n🟢 2026-12-23 已解決:
+ 唔使等 —— 改買【via Grindelwald \, Eiger Express (gondola)】
+ 。SBB 實測 6/12 少女峰 12:15 月台3 → Eigergletscher → Eiger 
+ Express → Terminal 12:21 R61 → Zweilütschinen 12:47 → Lauterbrunn
+ en 13:56\, 全程 1h41\, 唔經壞咗嗰段 WAB\, Terminal→Lauterbrunn
+ en BOB 線 STP 全免\, 零補錢。代價:唔經 Wengen。\n\n🍽️ 
+ 同日順手訂埋山頂飯:Restaurant Crystal(11:00–14:30\, à la car
+ te\, 要訂枱)。網址 guest.foratable.com/restaurants/0cf5a3b3352f847
+ d60efbc071aa0e44c 或者打 +41 33 828 78 88。實測 2027/6/12、6 位
+ 、11:00 訂得到\, 要信用卡擔保\, 遲到 10 分鐘收返張枱
+ 。Aletsch / Bollywood 自助餐廳唔使訂。\n\n(舊後備)出到就
+ 揀 via Lauterbrunnen。仲未出亦可以買 via Grindelwald (Cogwheel 
+ railway)\, 價錢一樣\, 落山當日喺 Kleine Scheidegg 補返 Kleine
+  Scheidegg→Wengen 嗰一小段(Wengen→Lauterbrunnen STP 全免)。\n
+ \n📝 買嘅時候:出發站 Grindelwald、6 張、折扣證揀 Swiss T
+ ravel Pass。6/13 後備飛同一日一次過買埋。\n\n⏰ 逐程:Gri
+ ndelwald 08:17 月台2 → Terminal 08:20 月台1 → Eiger Express → 
+ Eigergletscher → 09:13 月台3(CC 65\, 強制訂位、二等) → 少
+ 女峰 09:41 月台3。\n🔴 張飛印嘅係 09:13(Eigergletscher 上
+ 車)\, 唔係村站開車時間 —— 差 56 分鐘。酒店 08:00 出
+ 門。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1493,81 +1488,130 @@ DESCRIPTION:🟡 2026-12-14 決定:等新信用卡迎新先買少女峰(
  兩日共 ≈ HK$22\,700)。\n\n👉 今日做:上 top-of-travel.jungfra
  u.ch\, 揀 2027年6月12日\, 出發站打 Grindelwald(村站\, 唔好
  揀 Grindelwald Terminal)\, 睇朝早場仲有冇位。\n\n🔴 見到
- 以下情況就唔好再等卡\, 即刻用現有卡買:\n• 07:47 / 08:
- 17 兩班其中一班冇咗\n• 6 個人揀唔到同一班車\n• 剩
+ 以下情況就唔好再等卡\, 即刻用現有卡買:\n• 08:17 / 08:
+ 47 兩班其中一班冇咗\n• 6 個人揀唔到同一班車\n• 剩
  返得 1–2 個朝早時段\n\n💡 飛本身前一日免費全額退\,
   所以早買只係佔位\, 唔係鎖死。退得嘅嘢唔值得賭。\n
- \n✅ 班次直接揀【08:17 → 09:41】。出發站揀咗村站 Grind
- elwald\, 訂飛頁就直接列村站開車時間:07:17 / 07:47 / 08:17 /
-  08:47。\n🔧 2026-12-16 更正:之前寫「要揀 08:46、唔好揀 0
- 8:16」係錯 —— 07:46 / 08:16 / 08:46 嗰組係出發站揀咗 Grin
- delwald Terminal 先會出現。\n\n🔴🔴 另外查多樣:回程「vi
- a Lauterbrunnen」出唔出到班次?\n2026-12-16 實測:揀 via Lauterb
- runnen 一定出「Unfortunately\, no connections are available」。原
- 因係 SBB 同 jungfrau.ch 都未載入 2027 夏季 Wengernalpbahn 班
- 表(6/1 至 10/20 整段都冇 Wengen–Kleine Scheidegg 直達)。條
- 線冇封 —— WAB 官方營運期係 05.12.26–07.11.27。\n🟢 202
- 6-12-23 已解決:唔使等 —— 改買【via Grindelwald \, Eiger Exp
- ress (gondola)】。SBB 實測 6/12 少女峰 12:15 月台3 → Eigergle
- tscher → Eiger Express → Terminal 12:21 R61 → Zweilütschinen 12:4
- 7 → Lauterbrunnen 13:56\, 全程 1h41\, 唔經壞咗嗰段 WAB\, Termi
- nal→Lauterbrunnen BOB 線 STP 全免\, 零補錢。代價:唔經 Wenge
- n。\n\n🍽️ 同日順手訂埋山頂飯:Restaurant Crystal(11:00–1
- 4:30\, à la carte\, 要訂枱)。網址 guest.foratable.com/restaurants
- /0cf5a3b3352f847d60efbc071aa0e44c 或者打 +41 33 828 78 88。實測 20
- 27/6/12、6 位、11:00 訂得到\, 要信用卡擔保\, 遲到 10 分
- 鐘收返張枱。Aletsch / Bollywood 自助餐廳唔使訂。\n\n(舊
- 後備)出到就揀 via Lauterbrunnen。仲未出亦可以買 via Grinde
- lwald (Cogwheel railway)\, 價錢一樣\, 落山當日喺 Kleine Scheide
- gg 補返 Kleine Scheidegg→Wengen 嗰一小段(Wengen→Lauterbrunnen 
- STP 全免)。\n\n📝 買嘅時候:出發站 Grindelwald、6 張、折
- 扣證揀 Swiss Travel Pass。6/13 後備飛同一日一次過買埋。\
- n\n⏰ 逐程:Grindelwald 08:17 月台2 → Terminal 08:20 月台1 → E
- iger Express → Eigergletscher → 09:13 月台3(CC 65\, 強制訂位
- 、二等) → 少女峰 09:41 月台3。\n🔴 張飛印嘅係 09:13(Ei
- gergletscher 上車)\, 唔係村站開車時間 —— 差 56 分鐘。
- 酒店 08:00 出門。
+ \n✅ 班次直接揀【08:47 → 10:11】(2026-12-23 由 08:17 改遲
+ 半個鐘)。出發站揀咗村站 Grindelwald\, 訂飛頁就直接列
+ 村站開車時間:07:17 / 07:47 / 08:17 / 08:47 / 09:17。\n🔧 2026-1
+ 2-16 更正:之前寫「要揀 08:46、唔好揀 08:16」係錯 —— 0
+ 7:46 / 08:16 / 08:46 嗰組係出發站揀咗 Grindelwald Terminal 先
+ 會出現。\n\n🔴🔴 另外查多樣:回程「via Lauterbrunnen」
+ 出唔出到班次?\n2026-12-16 實測:揀 via Lauterbrunnen 一定出
+ 「Unfortunately\, no connections are available」。原因係 SBB 同 j
+ ungfrau.ch 都未載入 2027 夏季 Wengernalpbahn 班表(6/1 至 10/20 
+ 整段都冇 Wengen–Kleine Scheidegg 直達)。條線冇封 —— WAB
+  官方營運期係 05.12.26–07.11.27。\n🟢 2026-12-23 已解決:
+ 唔使等 —— 改買【via Grindelwald \, Eiger Express (gondola)】
+ 。SBB 實測 6/12 少女峰 12:15 月台3 → Eigergletscher → Eiger 
+ Express → Terminal 12:21 R61 → Zweilütschinen 12:47 → Lauterbrunn
+ en 13:56\, 全程 1h41\, 唔經壞咗嗰段 WAB\, Terminal→Lauterbrunn
+ en BOB 線 STP 全免\, 零補錢。代價:唔經 Wengen。\n\n🍽️ 
+ 同日順手訂埋山頂飯:Restaurant Crystal(11:00–14:30\, à la car
+ te\, 要訂枱)。網址 guest.foratable.com/restaurants/0cf5a3b3352f847
+ d60efbc071aa0e44c 或者打 +41 33 828 78 88。實測 2027/6/12、6 位
+ 、11:00 訂得到\, 要信用卡擔保\, 遲到 10 分鐘收返張枱
+ 。Aletsch / Bollywood 自助餐廳唔使訂。\n\n(舊後備)出到就
+ 揀 via Lauterbrunnen。仲未出亦可以買 via Grindelwald (Cogwheel 
+ railway)\, 價錢一樣\, 落山當日喺 Kleine Scheidegg 補返 Kleine
+  Scheidegg→Wengen 嗰一小段(Wengen→Lauterbrunnen STP 全免)。\n
+ \n📝 買嘅時候:出發站 Grindelwald、6 張、折扣證揀 Swiss T
+ ravel Pass。6/13 後備飛同一日一次過買埋。\n\n⏰ 逐程:Gri
+ ndelwald 08:17 月台2 → Terminal 08:20 月台1 → Eiger Express → 
+ Eigergletscher → 09:13 月台3(CC 65\, 強制訂位、二等) → 少
+ 女峰 09:41 月台3。\n🔴 張飛印嘅係 09:13(Eigergletscher 上
+ 車)\, 唔係村站開車時間 —— 差 56 分鐘。酒店 08:00 出
+ 門。
 TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jfj-day-20270612@swiss-italy-2027
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Zurich:20270612T083000
+DTEND;TZID=Europe/Zurich:20270612T142300
+SUMMARY:🏔️ 少女峰日 —— 08:30 出門\, 08:47 格林德瓦月
+ 台2
+DESCRIPTION:🏔️ 6/12 少女峰當日時間表 (2026-12-23 定版)\n\n
+ 08:00 起身食早餐\n08:30 酒店出發 (行 5 分鐘落格林德瓦
+ 村站)\n08:47 Grindelwald【月台 2】R61 → Terminal 08:50\n09:16 Ei
+ ger Express 吊車 → Eigergletscher 09:34\n09:43 Eigergletscher【月
+ 台 3】CC65 (強制訂位\, 二等)\n10:11 到少女峰 3\,454m\n\n🔴
+  張飛印嘅係 09:43 (Eigergletscher 上車時間)\, 唔係 08:47!\n
+ 　村站要 08:47 開 —— 差 56 分鐘。唔好睇住張飛嘅鐘
+ 數出門。\n\n10:11–12:00 Sphinx 觀景台 → 冰宮 → 阿萊奇
+ 冰川 (1 個 49 分)\n12:00–13:00 🍽️ Restaurant Crystal (要預
+ 先訂枱 6 位\, 遲到 10 分鐘收返枱)\n13:15 落山【月台 3】
+ 往 Eigergletscher\n14:23 到格林德瓦村站 (1 個 12 分\, 2 次轉
+ 車)\n14:30–15:40 😴 返酒店瞓一個鐘\n\n🫁 點解唔留耐
+ 啲:3\,454m 氧氣得平地六成\, 而且 1 個 24 分由 1\,034m 直
+ 升上去。四個長輩 63–66 歲\, 症狀係待耐咗先浮出嚟。
+ 山頂實際內容行勻約 1.5–2 個鐘 + 食飯 —— 3 個 4 分
+ 夠晒有餘。\n\n🧥 帶:薄羽絨／厚褸、冷帽、手套、頸
+ 巾、長褲、太陽眼鏡、防曬、防滑鞋。山頂 6 月 −5°C 
+ 到 +3°C。\n\n⏱️ 落山半個鐘一班\, 每班 1 個 12 分:13:15
+  → 14:23 ｜ 13:45 → 14:53 ｜ 14:15 → 15:23 ｜ 14:45 → 15:53
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏔️ 15 分鐘後出門 —— 08:47 格林德瓦月台2 (
+ 唔係 Terminal!)
+TRIGGER:-PT15M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍽️ Restaurant Crystal 12:00 —— 遲到 10 分鐘會
+ 收返張枱
+TRIGGER:PT3H20M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚞 13:15 落山 —— 少女峰月台 3\, 往 Eigergletscher
+TRIGGER:PT4H35M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:thunersee-sunset@swiss-italy-2027
 DTSTAMP:20261215T000000Z
-DTSTART;TZID=Europe/Zurich:20270612T164700
-DTEND;TZID=Europe/Zurich:20270612T214000
-SUMMARY:⛵ 圖恩湖 #22 傍晚船 —— 16:47 格林德瓦月台2 出
- 發
-DESCRIPTION:⛵ 6/12 夜晚:BLS #22 Sonnenuntergangsfahrt / Sunset Cruise
- \n(bls-schiff.ch 官方 2027 年船期表\, 2026-12-15 逐欄核實。12
- .6.–19.9. 每日開\, 6/12 係首日)\n\n15:15–16:40 酒店瞓覺\n1
- 6:47 格林德瓦【月台 2】→ Interlaken West 17:33 (46 分鐘)\n
- 　⚠️ 碼頭係 Interlaken West\, 唔係 Interlaken Ost!\n17:35 行
- 去碼頭 Kanalpromenade 1 (車站旁\, 沿運河幾分鐘平路)。18:0
- 0 前到齊\n\n18:10 Interlaken West 開船\n18:35 Neuhaus ｜ 18:48 Lei
- ssigen ｜ 19:05 Merligen ｜ 19:20 Faulensee\n19:32 Spiez ｜ 19:44 Gun
- ten ｜ 19:57 🏰 奧伯霍芬城堡(船上望) ｜ 20:04 Hünibach\n20
- :15 到 Thun 碼頭 (Seestrasse 9\, 車站隔籬)\n\n🔴 20:24 Thun →
-  格林德瓦 21:40 —— 落船得 9 分鐘!\n　20:05 就執好嘢企
- 埋門口。蝕咗下一班 21:27 → 22:40。\n\n🍽️ 船上有正
- 式餐廳(時刻表標 q = Schiffsrestaurant)——晚飯喺船上食。
- \n　要預先訂枱:schiffcatering-thunersee.event.sv-group.com\n🎟
- ️ STP 全包\, 免費上船\, 唔使訂位(原價 CHF 36／人)。\n
- 🚪 想早啲返:19:32 Spiez 落船\, 約 20:50 到格林德瓦——
- 但冇咗奧伯霍芬嗰段。\n\n⚠️ 6 月其實睇唔到日落:圖
- 恩日落 21:24\, 我哋 20:15 已落船。見到嘅係柔和斜光。
+DTSTART;TZID=Europe/Zurich:20270612T154700
+DTEND;TZID=Europe/Zurich:20270612T201000
+SUMMARY:💧 Lauterbrunnen 瀑布小鎮 ＋ 晚飯 —— 15:47 格林德
+ 瓦月台2 出發
+DESCRIPTION:💧 6/12 夜晚:Lauterbrunnen 瀑布小鎮 ＋ 晚飯\n(2026
+ -12-23 重排。原本呢個時段係圖恩湖 #22 傍晚船\, 已經拎
+ 走 —— 見最底。)\n\n14:30–15:40 返酒店瞓一個鐘\n15:47 
+ 格林德瓦【月台 2】→ Lauterbrunnen 16:26 (39 分鐘\, Interlake
+ n Ost 轉一次)\n　半個鐘一班:17 / 47\n\n16:26–19:31 喺村入
+ 面 3 個鐘\, 完全唔趕:\n　📸 Staubbach 瀑布 + Fuhren 步道(
+ 教堂對面過條街\, 行 10 分鐘平路／微落斜)\n　🍽️ 晚
+ 飯 —— 主街 Hotel Oberland / Airtime Café / Flavours\, 唔使訂
+ 枱\n\n19:31 Lauterbrunnen【月台 2】→ 格林德瓦 20:10\n　早
+ 走:18:31 → 19:10 或 19:01 → 19:40 (半個鐘一班\, 01 / 31)\n　
+ 日落 21:24\, 返到仲係光\n\n⚠️ 16:26 瀑布已經入咗崖影(
+ Staubbach 朝東\, 13:40 過正南開始暗)。2026-12-23 你定咗:晏
+ 晝黃昏影到就得\, 唔使追太陽。想要光打正就唔好瞓覺
+ \, 14:23 落到格林德瓦直接轉 14:47 → Lauterbrunnen 15:26。\n\
+ n👵 Carman 姨姨:全日最長一段行路得 10 分鐘平路。唔想
+ 去可以留喺格林德瓦酒店\, 村內 3 分鐘有超市同餐廳。
+ \n\n⛵ 點解拎走圖恩湖船:18:10 嗰班要最遲 17:01 離開 Laut
+ erbrunnen\, 即係村內淨返 35 分鐘\, 瀑布同晚飯都做唔到;
+ 而且 6/13 已經有兩程布里恩茨湖船(經 Giessbach 瀑布);坐
+ 船返到格林德瓦 21:40 太夜。班次留喺行程頁做記錄。
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⛵ 16:47 格林德瓦月台2 出發 → Interlaken West 碼
- 頭(唔係 Ost)
+DESCRIPTION:💧 15:47 格林德瓦月台2 → Lauterbrunnen 16:26 (瀑
+ 布 + 晚飯)
 TRIGGER:-PT20M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🔴 準備落船 —— Thun 20:15 埋岸\, 20:24 開車\, 
- 得 9 分鐘
-TRIGGER:PT3H18M
+DESCRIPTION:🚆 19:31 Lauterbrunnen 月台2 → 格林德瓦 20:10 (早
+ 走:18:31 / 19:01)
+TRIGGER:PT3H29M
 END:VALARM
 END:VEVENT
 END:VCALENDAR
