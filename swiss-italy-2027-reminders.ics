@@ -1527,6 +1527,66 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:riffelsee-20270615@swiss-italy-2027
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Zurich:20270615T074000
+DTEND;TZID=Europe/Zurich:20270615T121500
+SUMMARY:📸 Riffelsee 倒影 ＋ Gornergrat —— 08:00 策馬特開車
+DESCRIPTION:📸 6/15 (週二) Riffelsee 馬特洪峰倒影 ＋ Gornergra
+ t\n(火車 2026-12-23 SBB 查實;太陽角度由 Riffelsee 座標計出)
+ \n\n06:45 起身食早餐 (山頂 0–6°C\, 著厚褸)\n07:40 酒店行
+  5 分鐘去【Gornergrat 站 GGB】—— 喺策馬特火車站對面\,
+  另一間公司\n08:00 🚞 策馬特 → Rotenboden 08:28 (28 分鐘)\
+ n　🔴 坐右邊先影到馬特洪峰\n08:28–08:40 🚶 落 Riffelse
+ e (Riffelseeweg 21 號徑\, 跌 49 米\, 山徑唔係鋪路)\n08:40–09
+ :45 📸 倒影\, 1 個 5 分\n09:45–10:00 🚶 行返上 Rotenboden (
+ 上斜 49 米 @ 2\,800m\, 預足 20 分鐘)\n10:04 🚞 Rotenboden → G
+ ornergrat 10:09\n10:09–11:31 🏔️ Gornergrat 3\,089m 冰川全景 
+ ＋ 3100 Kulmhotel\n11:31 🚞 Gornergrat → 策馬特 12:15\n下午 
+ 🚠 Sunnegga ＋ Leisee (倒影第二次機會)\n\n🧭 馬特洪峰由
+  Riffelsee 望出去係 263° (差唔多正西)\, 我哋影緊佢嘅東
+ 壁。\n☀️ 東壁要朝早太陽:08:00 方位 78°、09:00 方位 89
+ ° —— 正面受光。14:00 之後太陽繞到山背\, 16:00 之後
+ 完全逆光。\n💨 真正決定成敗嘅係風:鏡面倒影要湖面
+ 完全唔郁。高山湖通常朝早靜、10:30 之後起風。我哋 08
+ :40–09:45 食正最靜嗰段。\n🌅 想要玻璃水面就搭頭班 0
+ 7:00 (07:28 到 Rotenboden)\, 但要 05:45 起身。\n\n🧊 要有心
+ 理準備:湖 2\,757m\, 一般六月底至七月初先完全解凍\, 6/1
+ 5 係踩界 —— 可能仲結冰或者蓋雪。\n　出發前 check:
+ ① gornergrat.ch 底部「Webcam Gornergrat」② zermatt.ch 行山徑
+ 狀態睇 Riffelsee Lake Trail Nr. 21 開咗未 ③ AllTrails/IG 最新
+ 相\n🟢 結冰都唔使改行程:結冰蓋雪嘅湖 ＋ 馬特洪峰
+ 一樣靚\, 淨係冇倒影。而且下午 Leisee (2\,232m\, 低 525 米
+ ) 解咗凍機會大好多 —— 倒影我哋有兩次機會。\n🎫 G
+ ornergrat 來回飛有效 10 日\, 6/15 大霧仲可以 6/16 朝早博
+ 多次 (但 11:00 左右要搭車去蘇黎世)。\n\n👵 Carman 姨姨 
+ opt-out:唔好喺 Rotenboden 落車\, 坐多 5 分鐘直上 Gornergrat (
+ 08:33 到)\, 喺 3100 Kulmhotel 坐住等\, 我哋 10:09 上到會合。
+ 來回飛准中途上落\, 唔使補錢。山頂全景仲勁過 Riffelse
+ e。\n👟 要著防滑鞋 —— 山徑碎石\, 6 月中可能有殘雪
+ 。
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📸 出門去 Gornergrat 站 (策馬特火車站對面) —
+ — 08:00 開車\, 坐右邊
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚶 Rotenboden 落車 —— 行 10 分鐘落 Riffelsee。
+ 唔想行就坐多一個站上山頂
+TRIGGER:PT45M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚶 09:45 要行返上 Rotenboden —— 上斜 15–20 分
+ 鐘\, 10:04 開車
+TRIGGER:PT2H5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:first-day-20270613@swiss-italy-2027
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Zurich:20270613T081500
