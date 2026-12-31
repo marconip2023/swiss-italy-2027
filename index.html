@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ITASWIS</title>
 </head>
+<script>document.documentElement.className+=" js";</script>
 <body>
 <style>
   :root {
@@ -398,10 +399,12 @@
   .foot { margin-top: 60px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; color: var(--ink-faint); font-size: .84rem; }
   .foot .brass { color: var(--brass); }
 
-  .reveal { opacity: 0; transform: translateY(14px); }
-  .reveal.in { opacity: 1; transform: none; }
+  /* 2026-12-31：只喺 JS 行到嗰陣先收起（<html class="js">）。
+     JS 一失敗，成版嘢就會永遠隱形。 */
+  .js .reveal { opacity: 0; transform: translateY(14px); }
+  .js .reveal.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) {
-    .reveal { opacity: 1 !important; transform: none !important; }
+    .js .reveal { opacity: 1 !important; transform: none !important; }
     .card { transition: box-shadow .25s ease; }
   }
 </style>
@@ -2476,7 +2479,7 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
     items.forEach(function (el) { io.observe(el); });
   })();
 </script>
