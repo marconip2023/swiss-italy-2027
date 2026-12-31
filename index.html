@@ -311,6 +311,11 @@
   .tip { display: flex; gap: 12px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-top: 12px; box-shadow: var(--shadow); }
   .tip .emo { font-size: 1.2rem; line-height: 1.4; flex: 0 0 auto; }
   .tip .body { font-size: .94rem; color: var(--ink-soft); }
+  /* 2026-12-31 修手機顯示：.tip 本身係 flex（等住 .emo + .body），
+     直接寫文字嘅 tip 會變咗每段各自一個 flex item，迫成窄柱。
+     冇 .body 嗰啲一律當普通 block 處理。.pin 同理，本身係細 badge。 */
+  .tip:not(:has(> .body)) { display: block; font-size: .94rem; color: var(--ink-soft); line-height: 1.6; }
+  .pin:has(table), .pin:has(ul), .pin:has(br) { display: block; font-weight: 500; line-height: 1.65; padding: 12px 14px; border-radius: 12px; }
   .tip .body strong { color: var(--ink); font-weight: 700; }
   .tip .body .hl { color: var(--brass-strong); font-weight: 600; }
   .table-wrap { overflow-x: auto; margin-top: 18px; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
@@ -370,6 +375,25 @@
   .xpand .xbody { padding: 4px 16px 14px; }
   .xpand table.tt { min-width: 0; }
   .xpand .table-wrap { margin-top: 10px; box-shadow: none; }
+  .tip .table-wrap, .pin .table-wrap, .acts li .table-wrap { margin-top: 10px; margin-bottom: 4px; box-shadow: none; background: var(--surface); }
+  /* 右邊仲有嘢 → 出陰影；掃到盡頭自動消失（純 CSS，background-attachment 把戲） */
+  .table-wrap {
+    background:
+      linear-gradient(to right, var(--surface), transparent) 0 0 / 22px 100% no-repeat local,
+      linear-gradient(to left, var(--surface), transparent) 100% 0 / 22px 100% no-repeat local,
+      radial-gradient(farthest-side at 0 50%, rgba(0,0,0,.16), transparent) 0 0 / 11px 100% no-repeat scroll,
+      radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,.16), transparent) 100% 0 / 11px 100% no-repeat scroll;
+  }
+  @media (max-width: 560px) {
+    table.tt { min-width: 420px; font-size: .82rem; }
+    .tt th, .tt td { padding: 9px 10px; }
+    .table-wrap { position: relative; }
+    .table-wrap::before {
+      content: "👉 表格可以左右掃";
+      display: block; font-family: var(--font-mono); font-size: .6rem; letter-spacing: .06em;
+      color: var(--ink-faint); padding: 5px 10px 0; position: sticky; left: 0;
+    }
+  }
 
   .foot { margin-top: 60px; padding-top: 28px; border-top: 1px solid var(--line); text-align: center; color: var(--ink-faint); font-size: .84rem; }
   .foot .brass { color: var(--brass); }
@@ -607,10 +631,10 @@
           <div class="tip">🛒 <b>Klook vs 山腳站買 First 纜車飛（2026-12-14 喺 Klook 實測 2027 年 6 月日期）</b><br>
             ⚠️ <b>更正</b>：我琴日寫「OTA 套唔到 Swiss Travel Pass 折扣」—— <b>錯咗</b>。Klook 有專門嘅「<b>成人（瑞士旅行通行證持有人）</b>」選項，而且 <b>2027 年 6 月已經開咗賣</b>。<br>
             📊 <b>格林德瓦第一峰 ⇄ First 來回，2027 年 6 月，一個人：</b><br>
-            <table class="tt"><tbody>
+            <div class="table-wrap"><table class="tt"><tbody>
               <tr><td class="when">🏔️ <b>山腳站現場買</b><br><small>出示 STP ＋ 護照</small></td><td><b>CHF 40.00</b><br>≈ <b>HK$386</b></td><td>✅ <b>完全唔綁日期</b>——當朝望出窗口先決定<br>✅ 唔使預先畀錢<br>✅ 唔使填任何資料</td></tr>
               <tr><td class="when">🛒 <b>Klook</b><br><small>成人（瑞士旅行通行證持有人）</small></td><td><span class="hl"><b>HK$356</b></span><br><small>零售價 HK$363</small></td><td>✅ <b>平 HK$30／人</b>（6 人慳 HK$180）<br>✅ 有「滿 HK$800 減 HK$100」優惠碼 → 6 張 HK$2,136 合資格，實收約 <b>HK$339／人</b>，6 人共慳 <b>HK$282</b><br>🔴 <b>此憑證只於指定日期有效</b><br>🔴 <b>最晚活動日期前 24 小時</b>先可以免費全額退<br>🔴 落單要畀 <b>STP 票號</b>（所以一定要<b>先買 STP</b>）<br>🔴 檢票時<b>要同時出示 STP 正本</b>，官網原文：否則「您的車票將無效，且退款請求將不被接受」</td></tr>
-            </tbody></table>
+            </tbody></table></div>
             💱 <b>點解 Klook 會平過官方價？</b>佢張「零售價 HK$363 / HK$726」正正係官方 CHF 43.20 / 86.40 用 <b>8.40 HKD/CHF</b> 換出嚟，而家真實匯率係 <b>約 9.65–9.74</b>——即係 Klook 用咗個對我哋有利嘅內部匯率。<br>
             ⭐ <b>順便驗證咗一樣</b>：Klook 個零售價同我哋 2026-12-10 喺 jungfrau.ch 計價機讀到嘅 <b>CHF 86.40 / 43.20</b> 完全對得上 → 我哋嗰組官方數冇讀錯（網上啲攻略寫 CHF 68–72 嗰啲係 2024 年舊價）。<br>
             ⭐ <b>2026-12-14 再查：原來有個做法兩樣都要到 —— <span class="hl">6/13 當日企喺纜車站門口，先用手機喺 Klook 落單</span>。</b><br>
@@ -929,7 +953,7 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             <h3>少女峰 ➔ 午覺 ➔ Staubbach 瀑布黃昏 🏔️😴💧</h3>
             <div class="transport"><span>🚡🚆</span> 格林德瓦 <span class="arw">→</span> 少女峰 <span class="arw">→</span> Eigergletscher <span class="via">（Eiger Express）</span><span class="arw">→</span> 格林德瓦<span class="via">（瞓覺）</span><span class="arw">→</span> Lauterbrunnen <span class="via">（瀑布 ＋ 晚飯）</span><span class="arw">→</span> 格林德瓦</div>
             <details class="xpand" open><summary>🕗 全日時間表一覽（上晝 · 下晝 · 夜晚）</summary>
-            <table class="tt">
+            <div class="table-wrap"><table class="tt">
               <tr><th>時間</th><th>做乜</th><th>備註</th></tr>
               <tr><td class="when" colspan="3"><b>☀️ 上晝 —— 少女峰</b></td></tr>
               <tr><td class="when">08:00</td><td>⏰ 起身、食早餐、執背囊</td><td>外套、太陽眼鏡、防曬、水</td></tr>
@@ -950,7 +974,7 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
               <tr><td class="when">16:26–19:31</td><td>📸 Staubbach 瀑布 ＋ Fuhren 步道 ＋ 村內行 ＋ <b>晚飯</b></td><td><b>3 個 5 分</b>，完全唔趕</td></tr>
               <tr><td class="when"><b>19:31</b></td><td>🚆 Lauterbrunnen <b>月台 2</b> → <b>格林德瓦 20:10</b></td><td>日落 21:24，返到仲光</td></tr>
               <tr><td class="when">~20:15</td><td>🏨 返到酒店</td><td>想早啲返：18:31 → 19:10／19:01 → 19:40</td></tr>
-            </table>
+            </table></div>
             <div class="note">🍽️ <b>今日食兩餐正餐</b>：晏晝喺山頂 Restaurant Crystal（要訂枱），晚飯喺 Lauterbrunnen 村內——Hotel Oberland、Airtime Café、Flavours 嗰幾間都喺主街，唔使訂。<br>⛵ <b>圖恩湖黃昏船（#22）已經唔排喺今日</b>，原因同班次留喺下面紅框做記錄。</div>
             </details>
             <ul class="acts">
@@ -959,11 +983,11 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
               <li>🚡 <b>約 09:05–09:16</b> <b>Eiger Express 吊車</b>（GB 2444）→ <b>Eigergletscher 約 09:23–09:34</b><span class="via">　Terminal 等約 15–26 分鐘：上廁所、買咖啡、影艾格峰北壁。吊車一粒粒不停轉，冇固定班次</span></li>
               <li>🚞 <b>09:43 Eigergletscher 月台 3</b>（CC 65，<b>強制訂位</b>、<b>淨係二等</b>）→ <span class="hl">少女峰 10:11 月台 3</span><span class="via">　全程 1 小時 24 分</span></li>
               <li>✅ <b>訂飛直接揀「08:47 → 10:11」</b>——出發站打 <b>Grindelwald</b>（唔好揀 Grindelwald Terminal），訂飛頁就會<b>直接列村站開車時間</b>，半個鐘一班：
-              <table class="tt"><tr><th>訂飛頁列（出發站＝Grindelwald）</th><th>到少女峰</th><th>酒店出門</th></tr>
+              <div class="table-wrap"><table class="tt"><tr><th>訂飛頁列（出發站＝Grindelwald）</th><th>到少女峰</th><th>酒店出門</th></tr>
               <tr><td class="when">07:47 → 09:11</td><td>09:11</td><td>07:35</td></tr>
               <tr><td class="when">08:17 → 09:41</td><td>09:41</td><td>08:00</td></tr>
               <tr><td class="when"><b>08:47 → 10:11</b> ⭐</td><td><b>10:11</b></td><td><b>08:30</b></td></tr>
-              <tr><td class="when">09:17 → 10:41</td><td>10:41</td><td>09:00</td></tr></table>
+              <tr><td class="when">09:17 → 10:41</td><td>10:41</td><td>09:00</td></tr></table></div>
               <span class="via">🔬 2026-12-23 喺 jungfrau.ch 訂飛頁實測：出發站揀 Grindelwald 之後列出嚟就係 07:17 / 07:47 / 08:17 / <b>08:47</b> / 09:17 / 09:47…，每班 1 個 24 分。</span></li>
               <li>🔴 <b>但有個伏仲喺度：張飛印嘅係 09:43（Eigergletscher 上車），唔係 08:47。</b><br>官網：有訂位嘅話，票面時間係 <b>Eigergletscher 或 Kleine Scheidegg 嘅上車時間</b>，由 Grindelwald 出發要早最少 30 分鐘。<span class="hl">我哋實際差 56 分鐘</span>。<br>👉 <b>落完單記住張飛寫 09:43，但 08:30 就要出門。</b></li>
               <li>🌡️ <b>山頂幾多度？六月大約 −5°C 到 +3°C ——</b> 即係<b>圍住冰點上落</b>。<span class="via">MeteoSwiss 少女峰站 6 月日間高溫約 <b>2°C</b>、低溫約 <b>−4°C</b>；2025 年 6 月月平均 <b>2.6°C</b> 已經係有紀錄以嚟最暖嘅六月（舊紀錄 2003 年 2.2°C）。即係「2 度」已經算熱。</span><br>
@@ -1013,11 +1037,11 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             官網原文：「The time shown on your ticket is <b>not always the departure time from the station where your journey begins</b>. For travellers with a seat reservation, it indicates the <b>boarding time at Eigergletscher or Kleine Scheidegg</b>. If you have purchased tickets from Interlaken Ost, Wilderswil, Lauterbrunnen or <b>Grindelwald</b>, you must <b>depart from these stations at least 30 minutes earlier</b>.」<br>
             👉 我哋係由 <b>Grindelwald</b> 出發、而且<b>一定有訂位</b>（6 月強制），所以兩樣都中。<span class="hl">見到張飛寫 09:43，唔代表 09:43 喺格林德瓦站上車</span>——實際要 08:47 開，早 56 分鐘。<br>
             ✅ <b>2026-12-14 已經喺 SBB 查實咗</b>（2027 年全年時刻表已出，有效期 13.12.2026–11.12.2027）：
-            <table class="tt"><tr><th>Grindelwald 開</th><th>到少女峰</th><th>酒店出門</th><th>訂飛頁列（出發站＝Grindelwald）</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>Grindelwald 開</th><th>到少女峰</th><th>酒店出門</th><th>訂飛頁列（出發站＝Grindelwald）</th></tr>
             <tr><td class="when"><b>07:47</b> 月台 2</td><td><b>09:11</b></td><td>07:35</td><td>07:47 → 09:11</td></tr>
             <tr><td class="when"><b>08:17</b> 月台 2</td><td><b>09:41</b></td><td>08:00</td><td>08:17 → 09:41</td></tr>
             <tr><td class="when"><b>08:47</b> 月台 2 ⭐</td><td><b>10:11</b></td><td><b>08:30</b></td><td><b>08:47 → 10:11</b></td></tr>
-            <tr><td class="when"><b>09:17</b> 月台 2</td><td><b>10:41</b></td><td>09:00</td><td>09:17 → 10:41</td></tr></table>
+            <tr><td class="when"><b>09:17</b> 月台 2</td><td><b>10:41</b></td><td>09:00</td><td>09:17 → 10:41</td></tr></table></div>
             <span class="via">🔧 <b>2026-12-16 更正：</b>之前寫「訂飛頁列嘅係 Terminal 時間、要揀 08:46」——<b>錯咗</b>。出發站打 <b>Grindelwald</b>（村站）訂飛頁就列村站時間，直接揀 <b>08:17</b> 就啱；07:46 / 08:16 / 08:46 嗰組係出發站揀咗 Grindelwald Terminal 先會出現。</span><br>
             逐程（我哋坐嗰班）：<b>Grindelwald 08:47</b>（R 61，月台 2）→ Terminal 08:50 月台 1 → <b>Eiger Express</b> → Eigergletscher → <b>09:43 月台 3</b>（CC 65，強制訂位、二等）→ <b>少女峰 10:11</b>。<br>
             🔴 <span class="hl">張飛印嘅係 09:43，村站要 08:47 出發 —— 差 56 分鐘</span>，比官網講嘅「30 分鐘」仲要早。<br>
@@ -1025,12 +1049,12 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             <div class="pin">🔴🔴 <b>2026-12-16 查到：而家揀「via Lauterbrunnen」一定出「Unfortunately, no connections are available」。</b><br>
             <b>唔係你撳錯，亦唔係賣曬。</b> 係 <b>SBB 同 jungfrau.ch 都未載入 2027 年夏季嘅 Wengernalpbahn（WAB）班表</b>。<br>
             🔬 <b>我點樣查實</b>（全部喺 SBB 行過）：
-            <table class="tt"><tr><th>查咩</th><th>結果</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>查咩</th><th>結果</th></tr>
             <tr><td class="when">Lauterbrunnen → 少女峰<br>2026/12/19</td><td>✅ 正常，07:30 / 08:00 / 08:30…</td></tr>
             <tr><td class="when">Lauterbrunnen → 少女峰<br>2027/6/12</td><td>❌ no connections</td></tr>
             <tr><td class="when">Wengen → Kleine Scheidegg<br><b>5/31 及之前</b></td><td>✅ 直達 CC63，<b>22 分鐘</b></td></tr>
             <tr><td class="when">Wengen → Kleine Scheidegg<br><b>6/1 – 10/20</b></td><td>🔴 <b>冇直達</b>，要兜 Männlichen 吊車 1 個 12 分</td></tr>
-            <tr><td class="when">Wengen → Kleine Scheidegg<br><b>11/20</b></td><td>✅ 直達返</td></tr></table>
+            <tr><td class="when">Wengen → Kleine Scheidegg<br><b>11/20</b></td><td>✅ 直達返</td></tr></table></div>
             👉 個窿由 <b>6月1日</b> 開始、到 <b>10月底</b> 完——<span class="hl">啱啱就係成個夏季</span>。冬季班表載咗（去到 5/31），夏季嗰份未入。<br>
             ✅ <b>條線冇封。</b> WAB 官方營運期白紙黑字：<b>Wengen – Kleine Scheidegg 係 05.12.26 – 07.11.27</b> 連續行，6/12 正常營運。<br>
             🟢 <b>對我哋嘅實際影響：暫時冇。</b> 少女峰飛本來就押後等新信用卡——等夏季班表出咗，「via Lauterbrunnen」自然就揀得返。<br>
@@ -1042,9 +1066,9 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
 
             <div class="tip">🍽️ <b>2026-12-23 查實：山頂食飯 —— Restaurant Crystal 要訂枱，而家已經訂得 2027/6/12</b><br>
             少女峰山頂有幾間食肆，<b>只有一間要訂</b>：
-            <table class="tt"><tr><th>邊間</th><th>訂唔訂</th><th>時間</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>邊間</th><th>訂唔訂</th><th>時間</th></tr>
             <tr><td><b>Restaurant Crystal</b><br><span class="note">à la carte，坐低食</span></td><td>⭐ <b>要訂</b><br><span class="note">網上訂得</span></td><td><b>11:00–14:30</b><br><span class="note">全年 365 日</span></td></tr>
-            <tr><td>Aletsch / Bollywood / Crystal 自助區</td><td>✅ <b>唔使訂</b><br><span class="note">自助餐廳，有位就坐</span></td><td>跟火車營運時間</td></tr></table>
+            <tr><td>Aletsch / Bollywood / Crystal 自助區</td><td>✅ <b>唔使訂</b><br><span class="note">自助餐廳，有位就坐</span></td><td>跟火車營運時間</td></tr></table></div>
             ✅ <b>實測：2027年6月12日、6 位 —— 訂得到，入到落單頁。</b> 時段由 <b>11:00 到 14:45，每 15 分鐘一個</b>。<br>
             ⭐ <b>我哋訂 12:00</b>（10:11 到山頂，先行 Sphinx ＋ 冰宮，1 個 49 分；食完 13:15 落山）。<br>
             🔗 <b>訂枱網址</b>：<code>guest.foratable.com/restaurants/0cf5a3b3352f847d60efbc071aa0e44c</code>（jungfrau.ch 官網「Reserve a table」跳過去嗰個）<br>
@@ -1056,31 +1080,31 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
 
             <div class="tip">🎉 <b>2026-12-23 解決咗：改坐 Eiger Express 落山，一樣 12:56 到 Lauterbrunnen 影到瀑布。</b><br>
             喺 SBB 直接查 <b>少女峰 → Lauterbrunnen、2027年6月12日</b>，<span class="hl">有班次出到</span>——因為呢條路<b>完全唔經壞咗嗰段 WAB（Wengen–Kleine Scheidegg）</b>：
-            <table class="tt"><tr><th>時間</th><th>一程</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>時間</th><th>一程</th></tr>
             <tr><td class="when">11:15</td><td>🚞 少女峰 <b>月台 3</b>　CC 65 1548 → <b>Eigergletscher 11:41</b>（月台 3）<span class="note">　強制訂位、二等</span></td></tr>
             <tr><td class="when">11:50</td><td>🚡 Eigergletscher　<b>Eiger Express 吊車</b> → <b>Grindelwald Terminal 12:08</b><span class="note">　轉車 9 分鐘</span></td></tr>
             <tr><td class="when">12:21</td><td>🚆 Grindelwald Terminal <b>月台 1</b>　R 61 246 往 Interlaken Ost → <b>Zweilütschinen 12:39</b>（月台 1CD）<span class="note">　轉車 13 分鐘</span></td></tr>
-            <tr><td class="when">12:47</td><td>🚆 Zweilütschinen <b>月台 1AB</b>　R 62 161 → <span class="hl">Lauterbrunnen 12:56</span>（月台 2）<span class="note">　轉車 8 分鐘，同一個月台換邊</span></td></tr></table>
+            <tr><td class="when">12:47</td><td>🚆 Zweilütschinen <b>月台 1AB</b>　R 62 161 → <span class="hl">Lauterbrunnen 12:56</span>（月台 2）<span class="note">　轉車 8 分鐘，同一個月台換邊</span></td></tr></table></div>
             ⭐ <b>呢條線解決咗「via Lauterbrunnen 揀唔到」嘅問題</b>——同一張少女峰飛、同一條 Eiger Express 線，去到 Lauterbrunnen 唔使等夏季班表。<br>
             💰 <b>唔使補錢。</b> 少女峰張飛 cover 到 少女峰 → Eigergletscher → Terminal → 格林德瓦；<b>Terminal → Zweilütschinen → Lauterbrunnen 全程係 BOB 線，STP 100% 免費</b>。比舊後備（補 CHF 16）仲抵。<br>
             🔴 <b>代價：冇咗 Wengen 嗰段。</b> 呢條路唔經 Wengen，所以<b>崖上小鎮係坐喺車上都望唔到</b>。原本個排法係「經過 Wengen 坐住望」——鍾意嗰段景就要等 via Lauterbrunnen 出返。<br>
             ⏱️ <b>逐半個鐘一班，每班 1 個 41 分</b>（2026-12-23 喺 SBB 查足）：<br>
             　11:15 → 12:56　·　11:45 → 13:26　·　12:15 → 13:56　·　12:45 → 14:26　·　13:15 → 14:56　·　13:45 → 15:26<br>
             🔁 <b>但最後我哋冇行呢條直落 Lauterbrunnen 嘅路。</b> 2026-12-23 改咗做：<span class="hl">13:15 落山 → 格林德瓦村站 14:23 → 返酒店瞓一個鐘 → 15:47 先去 Lauterbrunnen（16:26 到）</span>。同一條 Eiger Express 線，淨係中途落車瞓覺。
-            <table class="tt"><tr><th>少女峰開</th><th>到格林德瓦村站</th><th></th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>少女峰開</th><th>到格林德瓦村站</th><th></th></tr>
             <tr><td class="when"><b>13:15</b></td><td><b>14:23</b></td><td>⭐ 而家排緊</td></tr>
             <tr><td class="when">13:45</td><td>14:53</td><td>✅ SBB 查實</td></tr>
             <tr><td class="when">14:15</td><td>15:23</td><td>✅ SBB 查實</td></tr>
-            <tr><td class="when">14:45</td><td>15:53</td><td>✅ SBB 查實</td></tr></table>
+            <tr><td class="when">14:45</td><td>15:53</td><td>✅ SBB 查實</td></tr></table></div>
             <span class="note">每班 <b>1 個 12 分</b>、2 次轉車。13:15 嗰班係按同一個半點班表推算（13:15 由少女峰開呢個時間 SBB 查 Lauterbrunnen 方向時見過，間距同時長都一致），落單前再對一次。</span><br>
             🧾 訂飛頁揀 <b>「via Grindelwald — Eiger Express (gondola)」</b>。<span class="note">SBB 列無折扣全程 from CHF 64.70，我哋唔使畀（有 STP ＋ 少女峰飛）。</span></div>
 
             <div class="pin">🔬 <b>2026-12-23 喺 jungfrau.ch 訂飛頁<u>本身</u>再查實一次</b>（之前係靠 SBB 推斷，今次直接喺訂飛流程行）<br>
             每次都係：出發站 <b>Grindelwald</b> → 班次 <b>08:17 → 09:41</b> → 「Plan individual itinerary (return journey)」→ 揀 <b>via Lauterbrunnen</b>：
-            <table class="tt"><tr><th>日期</th><th>via Lauterbrunnen 回程</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>日期</th><th>via Lauterbrunnen 回程</th></tr>
             <tr><td class="when"><b>5月31日</b>（一）</td><td>✅ <b>出到足足 12 班</b>：11:45→14:10、12:15→14:40、12:45→15:10 … 17:15→19:40（每班 2 個 25 分）</td></tr>
             <tr><td class="when"><b>6月1日</b>（二）</td><td>🔴 <b>Unfortunately, no connections are available</b></td></tr>
-            <tr><td class="when"><b>6月22日</b>（二）<span class="note">現時最遠可買</span></td><td>🔴 <b>一樣冇</b>——即係<span class="hl">成個開放範圍入面，6月冇一日揀得到</span></td></tr></table>
+            <tr><td class="when"><b>6月22日</b>（二）<span class="note">現時最遠可買</span></td><td>🔴 <b>一樣冇</b>——即係<span class="hl">成個開放範圍入面，6月冇一日揀得到</span></td></tr></table></div>
             👉 <b>斷層就卡喺 5月31日／6月1日中間，一日之差</b>，同 SBB 嗰邊查到嘅完全一致。兩個系統同一日斷 ＝ <b>夏季資料未入</b>，唔係真有封線。<br>
             ✅ <b>好消息：08:17 → 09:41 嗰班一直都喺度</b>，5/31 同 6 月全部日子都列得出，<b>去程冇問題</b>，淨係回程條支線未出。</div>
 
@@ -1113,11 +1137,11 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             <b>🎯 真正嘅價值：補到一個預報補唔到嘅窿</b><br>
             　預報講 6/12 靚，結果上到 3,454m 山頂<b>灰濛濛乜都睇唔到</b> —— 呢個情況<b>單買一張係冇得救</b>（當日唔退得、第二日冇飛）。買兩張就淨係「聽日再上一次」。<br>
             <b>📋 四個情況點行</b>
-            <table class="tt"><tr><th>6/11 晚見到</th><th>做咩</th><th>結果</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>6/11 晚見到</th><th>做咩</th><th>結果</th></tr>
             <tr><td class="when">6/12 靚 ☀️</td><td>乜都唔使郁。6/12 上山，<b>當晚 21:59 前退 6/13</b></td><td>✅ 少女峰 ＋ 6/13 照去 First，退返 HK$11,350</td></tr>
             <tr><td class="when">6/12 差、6/13 靚</td><td><b>6/11 21:59 前退 6/12</b>（6/13 嗰張已經喺手，<b>唔使搶</b>）</td><td>✅ 6/13 上山；6/12 改做圖恩湖城堡日；犧牲 First（當日先買，冇蝕）</td></tr>
             <tr><td class="when">兩日都差 ☁️☁️</td><td>6/11 21:59 退 6/12、6/12 21:59 退 6/13</td><td>✅ <b>兩張全額退晒，一蚊唔蝕</b></td></tr>
-            <tr><td class="when">⭐ 預報靚、上到山頂先灰</td><td><b>乜都唔使做</b>，聽日 6/13 再上多次</td><td>✅ 呢個就係買兩張唯一救得到嘅情況</td></tr></table>
+            <tr><td class="when">⭐ 預報靚、上到山頂先灰</td><td><b>乜都唔使做</b>，聽日 6/13 再上多次</td><td>✅ 呢個就係買兩張唯一救得到嘅情況</td></tr></table></div>
             💰 <b>要壓幾多錢？</b> 12/14 買 6/12（CHF 1,176 ≈ HK$11,350）＋ 12/15 買 6/13（同價）＝ <b>壓住約 HK$22,700</b>，直到 6/12 晚退咗一張，<b>幾日後返返 HK$11,350</b>。即係多壓一份錢大約<b>半年</b>。除此之外<span class="hl">冇任何額外成本 —— 兩張都係免費全額退</span>。<br>
             📝 <b>6/13 嗰張要買成一模一樣</b>：出發站 <b>Grindelwald</b>（唔好揀 Terminal）、班次 <b>08:47 → 10:11</b>、6 個人、折扣證揀 <b>Swiss Travel Pass</b>、回程 <b>via Grindelwald — Eiger Express (gondola)</b>。<br>
             ⚠️ <b>兩樣我查唔到、要你落單時自己睇：</b><br>
@@ -1163,7 +1187,7 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             <div class="transport"><span>🚠⛵</span> First <span class="arw">→</span> Interlaken Ost <span class="arw">船→</span> Iseltwald <span class="arw">→</span> Giessbach <span class="arw">→</span> 布里恩茨</div>
             <ul class="acts">
               <li><details class="xpand" open><summary>🕗 <b>全日時間表一覽</b>（上晝 First · 下晝 布里恩茨湖）</summary>
-              <table class="tt">
+              <div class="table-wrap"><table class="tt">
               <tr><th>時間</th><th>做乜</th><th>備註</th></tr>
               <tr><td class="when" colspan="3"><b>🏔️ 上晝 —— First Cliff Walk</b></td></tr>
               <tr><td class="when">07:50</td><td>⏰ 起身食早餐</td><td>⚠️ 今日星期日，<b>超市全日關門</b>，食物靠 Day 1 買定</td></tr>
@@ -1186,7 +1210,7 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
               <tr><td class="when">15:20–16:25</td><td>🪵 布里恩茨木雕村、湖邊</td><td>一個鐘，平路</td></tr>
               <tr><td class="when"><b>16:37</b></td><td>🚆 布里恩茨 <b>月台 1</b> → Interlaken Ost 轉車 → <b>格林德瓦 17:40</b></td><td>1 個 3 分，轉一次。半個鐘一班（:02 / :37）</td></tr>
               <tr><td class="when">~17:50</td><td>🍳 返到酒店煮飯</td><td>日落 21:22，返到仲好光</td></tr>
-              </table>
+              </table></div>
               <div class="note">✅ 火車、巴士、纜車時間 <b>2026-12-23 喺 SBB 再查實一次</b>（2027/6/13 週日）：First 10:39 → Interlaken Ost 11:54 全程 1 個 15 分，SBB 自己串埋「吊車 ＋ 巴士 ＋ 火車」畀你。⛵ 船期由 <b>BLS 2027 年船期表</b>（夏季 15.5.–10.10.，每日行）逐欄核返。</div>
               </details></li>
               <li><b>09:05</b> 上到 <b>Grindelwald First</b>（2,166m）——<b>六個人一齊行 Cliff Walk 懸崖步道</b>，唔分組<br><span class="via">🚠 六人吊車，中途經 Bort（1,570m）同 Schreckfeld（1,955m）兩個站，全程約 25 分鐘</span></li>
@@ -1205,11 +1229,11 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             </ul>
             <div class="tip">🚌 <b>2026-12-23 查實：去 First 唔使行路，有巴士。</b><br>
             之前寫「行 8 分鐘去 Firstbahn 山腳站」——其實 <b>格林德瓦火車站門口有巴士直接去 Firstbahn，3 分鐘</b>。SBB 自己就係咁串:
-            <table class="tt"><tr><th>去程</th><th></th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>去程</th><th></th></tr>
             <tr><td class="when">08:25</td><td>🏨 酒店行 <b>5 分鐘</b>（290 米）去 <b>Grindelwald, Bahnhof</b></td></tr>
             <tr><td class="when"><b>08:32</b></td><td>🚌 巴士 → <b>Grindelwald, Firstbahn 08:35</b><span class="note">　3 分鐘</span></td></tr>
             <tr><td class="when">08:40</td><td>🚶 行 <b>100 米</b>（5 分鐘）入纜車站 → 🚠 上車</td></tr>
-            <tr><td class="when"><b>09:05</b></td><td>🏔️ 到 <b>First 2,166m</b></td></tr></table>
+            <tr><td class="when"><b>09:05</b></td><td>🏔️ 到 <b>First 2,166m</b></td></tr></table></div>
             🚏 <b>巴士 B121 / B122 / B123 / B124 全部都停 Firstbahn</b>，站頭喺火車站門口。<b>唔同線用唔同月台字母</b>（B123 喺 Stop E、B124 喺 Stop F、返程喺 Stop B），<span class="hl">睇電子牌，唔好死記</span>。<br>
             🕗 Bahnhof 開出（2027/6/13 週日）：<b>07:46 · 07:53 · 08:14 · 08:16 · 08:23 · 08:32 · 08:44</b>…<br>
             🎫 <b>纜車頭班約 08:00</b>（SBB 第一班串得到嘅係 07:46 巴士 → First 08:25）。<br>
@@ -1218,10 +1242,10 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
 
             <div class="tip">⏱️ <b>2026-12-23 執返靚：First 可以留多 24 分鐘。</b><br>
             舊版排 <b>10:15 落山</b>（怕趕唔切 11:17 嗰班火車）。而家 SBB 查實成條鏈：
-            <table class="tt"><tr><th>時間</th><th>一程</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>時間</th><th>一程</th></tr>
             <tr><td class="when"><b>10:39</b></td><td>🚡 First　GB 2440 吊車 → <b>Grindelwald (Firstbahn) 11:04</b><span class="note">　25 分鐘</span></td></tr>
             <tr><td class="when">11:09</td><td>🚌 Grindelwald, Firstbahn　B 121 → <b>Grindelwald, Bahnhof 11:12</b>（Stop B）<span class="note">　行 100 米轉巴士</span></td></tr>
-            <tr><td class="when"><b>11:17</b></td><td>🚆 Grindelwald <b>月台 2</b>　R 61 242 → <span class="hl">Interlaken Ost 11:54</span>（月台 2B）<span class="note">　行 89 米，5 分鐘轉車</span></td></tr></table>
+            <tr><td class="when"><b>11:17</b></td><td>🚆 Grindelwald <b>月台 2</b>　R 61 242 → <span class="hl">Interlaken Ost 11:54</span>（月台 2B）<span class="note">　行 89 米，5 分鐘轉車</span></td></tr></table></div>
             ⭐ <b>即係話 Cliff Walk 由 1 個 10 分變 1 個 34 分</b>，一樣接到 12:07 嗰班船。<br>
             🔴 <b>唯一要留意：11:12 落巴士、11:17 開車，得 5 分鐘。</b> 兩個站都喺火車站同一個廣場、89 米平路，但七個人唔好磨蹭。<br>
             🟢 <b>想鬆啲就 10:09 落山</b>——11:12 之前就到咗車站，仲可以喺 <b>Bort（1,570m）</b>落車坐低望艾格峰，或者車站飲杯嘢。代價係 First 山頂少 30 分鐘。<br>
@@ -1272,7 +1296,7 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             <h3>Gornergrat · Riffelsee 倒影 📐📸</h3>
             <div class="transport"><span>🚞📸</span> 策馬特 <span class="arw">→</span> Rotenboden <span class="via">（Riffelsee 倒影）</span><span class="arw">→</span> Gornergrat 3,089m <span class="arw">→</span> 策馬特 <span class="arw">→</span> Sunnegga <span class="via">（Leisee）</span></div>
             <details class="xpand" open><summary>🕗 全日時間表一覽（Riffelsee · Gornergrat · Sunnegga）</summary>
-            <table class="tt">
+            <div class="table-wrap"><table class="tt">
               <tr><th>時間</th><th>做乜</th><th>備註</th></tr>
               <tr><td class="when" colspan="3"><b>📸 上晝 —— Riffelsee 倒影</b></td></tr>
               <tr><td class="when">06:45</td><td>⏰ 起身食早餐</td><td>山頂 0–6°C，著返厚褸</td></tr>
@@ -1291,7 +1315,7 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
               <tr><td class="when">14:15</td><td>🚠 地底纜車 <b>5 分鐘</b> → Sunnegga 2,288m</td><td>冇班次、冇訂位，到就上</td></tr>
               <tr><td class="when">14:30–16:30</td><td>🏞️ <b>Leisee</b>（接駁纜車 3 分鐘直達湖邊）、黑面羊</td><td>⭐ <b>倒影第二次機會</b>，海拔低 500 米</td></tr>
               <tr><td class="when">~17:30</td><td>🧀 返村，夜晚食<b>芝士火鍋</b></td><td>瑞士最後一晚。日落 21:21</td></tr>
-            </table>
+            </table></div>
             <div class="note">✅ 火車時間 <b>2026-12-23 喺 SBB 查實</b>（2027/6/15 週二）。太陽角度由 Riffelsee 座標（46.0°N / 7.76°E）計出。</div>
             </details>
             <ul class="acts">
@@ -1304,12 +1328,12 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             <div class="tip">📸 <b>2026-12-23 計實：Riffelsee 倒影要幾點去</b><br>
             🧭 <b>馬特洪峰由 Riffelsee 望出去係 263°（即係差唔多正西），距離 8.1 公里。</b> 即係話我哋企喺湖東邊向西影，<b>見到嘅係佢嘅東壁</b>。<br>
             ☀️ <b>東壁要早上嘅太陽先打得着。</b> 2027/6/15 實算：
-            <table class="tt"><tr><th>時間</th><th>太陽方位</th><th>東壁</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>時間</th><th>太陽方位</th><th>東壁</th></tr>
             <tr><td class="when">07:00</td><td>69°</td><td>☀️☀️ 低角度側光，最有立體感</td></tr>
             <tr><td class="when"><b>08:00–09:00</b></td><td><b>78–89°</b></td><td>⭐ <b>我哋喺度嗰陣。正面受光</b></td></tr>
             <tr><td class="when">11:00</td><td>114°</td><td>☀️ 仲照住，但開始平</td></tr>
             <tr><td class="when">14:00</td><td>198°</td><td>🌓 太陽繞到山後面</td></tr>
-            <tr><td class="when">16:00 之後</td><td>246°+</td><td>🌑 <b>逆光，東壁全黑</b></td></tr></table>
+            <tr><td class="when">16:00 之後</td><td>246°+</td><td>🌑 <b>逆光，東壁全黑</b></td></tr></table></div>
             💨 <b>但真正決定成敗嘅唔係太陽，係風。</b> 鏡面倒影要湖面<b>完全唔郁</b>。高山湖嘅風<b>通常朝早靜、10:30 之後起</b>——攝影指南一律寫「<b>10:30 前</b>」。我哋 <b>08:40–09:45</b> 喺湖邊，<span class="hl">食正最靜嗰段</span>。<br>
             🌅 <b>想要玻璃水面就搭頭班 07:00</b>（07:28 到 Rotenboden，07:40 到湖邊）。太陽方位 69°、高度 12°，<b>低角度斜光 ＋ 幾乎零風</b>，係全日最靚。代價：<b>05:45 起身</b>。<br>
             ❌ <b>下午去就唔使諗</b>——風起咗，而且太陽繞到山背面，影出嚟係一舊黑影。</div>
@@ -1343,12 +1367,12 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             <div class="pin">🎟️ <b>6/15 冇一樣嘢訂得位——連 Gornergrat 都冇。</b>（2026-12-08 查實官網）<br>Gornergrat 官方 FAQ 寫明「<b>It is not possible to reserve a specific seat</b>」。得一個叫 <b>Priority Boarding</b> 嘅嘢：<b>CHF 10／人</b>（唔打折），開車前可以<b>早 3 分鐘入車廂揀位</b>，<span class="hl">淨係上山果程有，落山冇</span>，每班車限量、<b>綁死嗰班車、唔退唔轉</b>，開車前 10 分鐘閂閘。<br>👉 <b>值唔值？</b> 六個人 CHF 60 ≈ HK$580 買「三分鐘」。上山<b>坐右邊</b>先影到馬特洪峰，想四位長輩一定有右邊位、又唔使同人逼，就買；接受隨緣就慳返。<b>朝早第一兩班車最逼</b>，如果訂咗早場就最值。<br>🚠 <b>Sunnegga 地底纜車冇訂位</b>——5 分鐘、密集班次，到站買飛就上。<br>🧾 <b>Gornergrat 來回 CHF 69、Sunnegga 來回 CHF 18</b>（🔧 2026-12-17 更正：喺官網訂飛頁揀實 <b>2027年6月15日</b>，落單選項列明 <b>Swiss Travel Pass / Swiss Half Fare Card ＝ CHF 69.00 來回</b>，全票 CHF 138；之前寫 CHF 66 係舊價。Sunnegga 2027 夏季全票 CHF 36）——兩間官網都明文寫住 <b>「GA、半價卡、Swiss Travel Pass：50%」</b>，同半價卡一樣價。<br>⚠️ 兩間都有「下午票」平 20%（Gornergrat／Rothorn），但官網寫明<span class="hl">唔可以同 GA、半價卡、Swiss Travel Pass 疊用</span>，而且我哋朝早上山，用唔着。<span class="hl">兩樣都唔喺 STP 全包範圍，要即場另外買</span>；6/15 全日喺策馬特山上，張 STP 當日基本上用唔着。</div><div class="pin">✅ <b>2026-12-31 已解決 —— 唔使再等直通 EC，改走 Lugano ＋ 米蘭轉車，SBB 當一張飛賣（<a href="#d7">睇 Day 7</a>）。</b><span class="note">以下係 12/22 嘅調查記錄，保留。</span><br>
 🔴🔴 <b>2026-12-22 實測：蘇黎世 → 威尼斯「直通 EC」喺 SBB 揀唔到。</b><br>
 喺 SBB 用 <b>Zürich HB → Venezia S. Lucia</b> 逐日試，直通車（EC「Direction Venezia S. Lucia」，蘇黎世中央站月台 8 開）係咁樣：
-<table class="tt"><tr><th>日期</th><th>直通 EC</th></tr>
+<div class="table-wrap"><table class="tt"><tr><th>日期</th><th>直通 EC</th></tr>
 <tr><td class="when">10.05.2027</td><td>✅ <b>08:33 月台 8，0 轉車</b>，Supersaver CHF 55 起</td></tr>
 <tr><td class="when"><b>31.05.2027</b></td><td>✅ 仲有</td></tr>
 <tr><td class="when"><b>01.06.2027</b></td><td>🔴 冇咗</td></tr>
 <tr><td class="when">02.06 · 06.06 · 11.06 · 12.06 · <b>17.06</b></td><td>🔴 全部冇</td></tr>
-<tr><td class="when">20.11.2027</td><td>🔴 一樣冇（連去米蘭嘅直通車都冇）</td></tr></table>
+<tr><td class="when">20.11.2027</td><td>🔴 一樣冇（連去米蘭嘅直通車都冇）</td></tr></table></div>
 👉 <b>斷點喺 5月31日／6月1日之間——同 Wengernalpbahn 嗰個窿一模一樣嘅日子。</b>兩條線喺同一日斷，<span class="hl">最大機會係 SBB 嘅 2027 夏季國際班次資料未入齊</span>，唔係真係取消咗。<br>
 🔎 <b>查過真係有嘅工程，冇一個係 6月17日</b>：Simplon 線（Brig–Domodossola–米蘭）<b>24.5–22.7.2027</b> 封（我哋原本嗰程 Visp→米蘭就係死喺呢度）；Chiasso–米蘭 <b>6–27.8.2027</b> 施工。<b>6/17 兩樣都唔中。</b><br>
 ⚠️ <b>但而家買飛會買錯嘢。</b>SBB 今日肯賣 6/17 嘅飛，不過佢排出嚟嘅係：<br>
@@ -1356,18 +1380,18 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
 🔴 六個人連行李喺米蘭中央站轉車<b>得 18 分鐘</b>、Bologna <b>得 19 分鐘</b>——Saver 綁死班次，蝕咗一程就全散。<br>
 👉 <b>當時嘅結論係「等」。</b><br>🟢 <b>2026-12-31 更新：唔使等喇。</b> 唔好買 SBB 自己排嗰條 09:05（轉三次、米蘭得 18 分鐘轉車）。<span class="hl">改買 07:33 嗰條</span>：蘇黎世 → Lugano（EC 13，零轉車）→ 米蘭中央站（RE80，零轉車），<b>SBB 當一張飛賣，from CHF 42.60，得一次轉車而且有 34 分鐘</b>；米蘭 → 威尼斯另外買 Italo 8983。詳情喺 Day 7。</div>
 <div class="pin">🎟️ <b>6/14 格林德瓦 → 策馬特：訂位係呢兩程</b>（2026-12-22 SBB 實測 09:17 嗰班）<br>
-<table class="tt"><tr><th>程</th><th>訂位</th></tr>
+<div class="table-wrap"><table class="tt"><tr><th>程</th><th>訂位</th></tr>
 <tr><td class="when">R 61 234　格林德瓦 09:17 月台 2 → Interlaken Ost 09:54 月台 2B</td><td>冇訂位</td></tr>
 <tr><td class="when"><b>IC 815　Interlaken Ost 09:59 月台 7 → Spiez 10:22 月台 2</b></td><td>✅ 可訂位</td></tr>
 <tr><td class="when"><b>IC 963　Spiez 10:38 月台 3 → Visp 11:04 月台 7</b></td><td>✅ 可訂位</td></tr>
-<tr><td class="when">R 41 229　Visp 11:09 月台 3 → 策馬特 12:14 月台 5</td><td>冇訂位</td></tr></table>
+<tr><td class="when">R 41 229　Visp 11:09 月台 3 → 策馬特 12:14 月台 5</td><td>冇訂位</td></tr></table></div>
 ⚠️ <b>唔好揀 10:17 嗰班</b>（Interlaken Ost 10:59 → Visp 12:04 → 策馬特 13:14）：SBB 喺嗰幾班標咗 <b>「Limited luggage space」</b>，09:17 嗰班冇。六個喼，差好遠。</div>
 <div class="pin">✅ <b>2026-12-17 實測：Gornergrat 2027年6月15日嘅飛，而家已經買得。</b><br>
 官網訂飛日曆<b>一直開到 2028 年</b>，揀 15.06.2027、Zermatt → Gornergrat、來回，即刻出價：
-<table class="tt"><tr><th>票種（來回）</th><th>2027夏季</th><th>對比 2026冬季</th></tr>
+<div class="table-wrap"><table class="tt"><tr><th>票種（來回）</th><th>2027夏季</th><th>對比 2026冬季</th></tr>
 <tr><td class="when">全票</td><td><b>CHF 138.00</b></td><td>CHF 102.00</td></tr>
 <tr><td class="when"><b>Swiss Travel Pass / 半價卡</b> ⭐</td><td><b>CHF 69.00</b></td><td>CHF 51.00</td></tr>
-<tr><td class="when">小童 6–16</td><td>CHF 69.00</td><td>—</td></tr></table>
+<tr><td class="when">小童 6–16</td><td>CHF 69.00</td><td>—</td></tr></table></div>
 👉 <b>6 人 × CHF 69 ＝ CHF 414 ≈ HK$3,996。</b> 夏季比冬季貴 35%，同少女峰一樣係季節價。<br>
 🎫 <b>但唔使急住買</b>——<span class="hl">來回飛有效期 10 日</span>（官網原文：A return ticket to the Gornergrat is valid for ten days. You can start your journey at any time during this period）。我哋 6/14 到、6/16 走，<b>到咗策馬特即刻買，邊日天氣好邊日用</b>，比而家網上落單彈性大好多。<br>
 🚫 <b>天氣差唔係退款理由</b>（官網：the ticket includes the train journey, but not the weather）。真係要退<b>每張扣 CHF 10</b>，而且要證明冇用過;淨係改日期、改錯資料就<b>全額退返、唔扣</b>。<br>
@@ -1375,11 +1399,11 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
 <div class="pin">🔧 <b>維修封線幾時？官方未公布 2027 夏季，但往績係 11 月初。</b>（2026-12-17 查實）<br>
 官網「Seasonal Timetables」目前<b>只列到 2027年3月29日</b>——<span class="hl">2027 夏季班表仲未出</span>（同 Wengernalpbahn 一樣）。<br>
 📅 但同一版列咗 2026 年嘅安排，可以睇到規律：
-<table class="tt"><tr><th>期間</th><th>班次</th></tr>
+<div class="table-wrap"><table class="tt"><tr><th>期間</th><th>班次</th></tr>
 <tr><td class="when">20.04.2026 – 01.11.2026</td><td>24 分鐘一班，08:00 起（首班 07:00）</td></tr>
 <tr><td class="when"><b>02.11.2026 – 14.11.2026</b></td><td>🔴 <b>Service suspended due to construction work — 完全冇車</b></td></tr>
 <tr><td class="when">15.11.2026 – 27.11.2026</td><td>48 分鐘一班</td></tr>
-<tr><td class="when">28.11.2026 – 29.03.2027</td><td>24 分鐘一班，08:24 起</td></tr></table>
+<tr><td class="when">28.11.2026 – 29.03.2027</td><td>24 分鐘一班，08:24 起</td></tr></table></div>
 ✅ <b>維修期係 11 月頭嘅兩個星期</b>——淡季、唔係六月。而且 <b>4 月中到 11 月頭係全季最密班次（24 分鐘一班）</b>，我哋 6/15 正正喺呢段。<br>
 ⚠️ <b>仍然要做</b>：2027 夏季班表出咗（估計春季）再查一次首班車時間同有冇臨時封線。已經寫入每月查位提醒。</div>
 <div class="pin">🎁 6 月日落夜到 <b>21:21</b>，本來空咗嘅下午啱啱好補返 Sunnegga。朝早 Riffelsee 撞大風，下午 Leisee 仲可以再試一次</div>
@@ -1458,10 +1482,10 @@ https://marconip2023.github.io/swiss-italy-2027/</pre>
             </ul>
             <div class="tip">🎉 <b>2026-12-31 解決咗：蘇黎世 → 威尼斯有得行，而且 SBB 當一張飛賣。</b><br>
             直達 EC 由 6月1日起喺系統消失咗（2026-12-22 實測，見 Day 5 紅框）。而家呢條路線<b>三程全部喺 SBB 查實</b>：
-            <table class="tt"><tr><th>時間</th><th>一程</th><th>買邊度</th></tr>
+            <div class="table-wrap"><table class="tt"><tr><th>時間</th><th>一程</th><th>買邊度</th></tr>
             <tr><td class="when"><b>07:33</b></td><td>🚄 蘇黎世中央站 <b>月台 7</b>　<b>EC 13</b>（Direction Como S. Giovanni）→ <b>Lugano 09:28 月台 2</b><span class="note">　1 個 55 分，零轉車，有餐車</span></td><td rowspan="2">🇨🇭 <b>SBB 一張飛</b><br><span class="note">from CHF 42.60</span></td></tr>
             <tr><td class="when"><b>10:02</b></td><td>🚆 Lugano <b>月台 1</b>　<b>RE 25515</b>（RE80）→ <b>米蘭中央站 11:16</b><span class="note">　1 個 14 分，零轉車</span></td></tr>
-            <tr><td class="when"><b>12:34</b></td><td>🚄 米蘭中央站　<b>Italo 8983</b> → <span class="hl">威尼斯 Santa Lucia 15:03</span><span class="note">　2 個 29 分</span></td><td>🇮🇹 <b>Italo 另外買</b></td></tr></table>
+            <tr><td class="when"><b>12:34</b></td><td>🚄 米蘭中央站　<b>Italo 8983</b> → <span class="hl">威尼斯 Santa Lucia 15:03</span><span class="note">　2 個 29 分</span></td><td>🇮🇹 <b>Italo 另外買</b></td></tr></table></div>
             ⭐ <b>最重要嗰樣：SBB 將「蘇黎世 → 米蘭中央站」整條當一張飛賣</b>（07:33 → 11:16，3 個 43 分，1 次轉車，<b>from CHF 42.60</b>）。<br>
             　👉 即係話 <b>Lugano 嗰次轉車有 SBB 嘅接駁保障</b>——EC 誤點接唔到 RE80，SBB 免費安排下一班（<b>一個鐘一班</b>）。唔使自己砌兩張飛孭風險。<br>
             💰 <b>CHF 42.60 × 6 ≈ CHF 256 ≈ HK$2,470</b>。舊方案估直達 EC Saver CHF 76／人（6 人 ≈ HK$4,400）——<span class="hl">反而平咗</span>。<br>
